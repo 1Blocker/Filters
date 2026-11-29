@@ -295,6 +295,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .getsendmail.com/p/$image
 .gif?Log=
 .gif?mpe=*&mpn=
+.gif?puid=
 .gif?stat=open
 .goodwell18.com/track/
 .google-analytics.com%2F*
@@ -4413,6 +4414,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||cdn.dynamicyield.com/api/$script,domain=washingtonexaminer.com
 @@||cdn.engagement.coremedia.cloud^$domain=flytap.com
 @@||cdn.evgnet.com/beacon/homedepotofcainc/engage/scripts/evergage.min.js$script,domain=homedepot.ca
+@@||cdn.evgnet.com/beacon/pvrltd/pvr_prod/scripts/evergage.min.js$script,domain=inoxmovies.com
 @@||cdn.ex.co/content/$xhr
 @@||cdn.ex.co^$image,media,domain=independent.co.uk|standard.co.uk
 @@||cdn.facil-iti.app/tags/faciliti-tag.min.js$script,domain=apec.fr|kyoto.travel
@@ -5851,6 +5853,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||wlne.images.worldnow.com/ads/*.png$image,domain=abc6.com
 @@||wondrium.com/static/version1632408975/frontend/Wondrium/default/en_US/js/analytics.js$script,1p
 @@||worker.clerkprod-cloudflare.net^$xhr,domain=qiwi.gg
+@@||workingclassheroes.co.uk/gtg-tm/gtm.js$~third-party
 @@||worldsurfleague.com/js/videojs8/nuevo/plugins/videojs-contrib-ads.min.js^$script,1p
 @@||wp.com/*/wp-content/plugins/master-slider/public/assets/css/blank.gif$image,domain=hearthstone-decks.net
 @@||wpfc.ml/b.gif$image,domain=holybooks.com
@@ -6159,6 +6162,7 @@ farmersjournal.ie##+js(set-local-storage-item, /^_vid_(lr|t)$/, $remove$)
 fcportables.com,filecatchers.com##+js(no-fetch-if, body:\\u)
 fcportables.com,filecatchers.com##+js(no-fetch-if, method:POST body:/detect|trigger/)
 fcportables.com,filecatchers.com##+js(no-xhr-if, body:\u)
+fcportables.com,filecatchers.com##+js(nostif, [native code])
 fedex.com##+js(set-local-storage-item, fdx_enable_new_detail_page, true)
 filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
 fileditchfiles.me##+js(no-fetch-if, method:POST body:/pageview|engagement/)
@@ -12056,6 +12060,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ahuvjy.design-market.fr^
 ||ahzqgr.au-sonpo.co.jp^
 ||ahzygy.thesteelshop.com^
+||ai-watch.live/__l5e/trackevents
 ||ai.idg.se^
 ||ai.mist.com^
 ||ai.net.anwalt.de^
@@ -12556,6 +12561,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||analytics.app.funnelish.com^
 ||analytics.argeton.com^
 ||analytics.arunraghavan.net^
+||analytics.aryplus.tv^
 ||analytics.asml.com^
 ||analytics.atlas5.co^
 ||analytics.atom.com^
@@ -23407,7 +23413,6 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fcmatch.google.com^
 ||fcmatch.youtube.com^
 ||fcnqkw.xeroshoes.com^
-||fcportables.com/p4on3l/
 ||fcpszk.telestream.net^
 ||fcs.ovh^$third-party
 ||fcswcx.cyrillus.fr^
@@ -23521,7 +23526,6 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fiksu.com^$third-party
 ||filament-stats.herokuapp.com^
 ||filbrandtco.actonservice.com^
-||filecatchers.com/k5yy6w/
 ||fileditchfiles.me/api/plausible
 ||filemobile.actonservice.com^
 ||files.envoke.com^*_nvk_tracking.js
@@ -25521,6 +25525,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
 ||gog.com/productcard/users/activity/log
 ||gogaej.momastore.jp^
+||gogoanime.is/anclytic-ajax
 ||gogofunding.actonservice.com^
 ||gogovapps.actonservice.com^
 ||goingup.com^$third-party
@@ -29467,6 +29472,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||kieskeurig.nl/collect
 ||kieskeurig.nl/track-
 ||kighmh.nelson.nl^
+||kiiitv.com/*/*/*/*/*/*/*?v=*-*-*-*-$1p
 ||kijimea.it/javascript/script.js
 ||kiki.rireetchansons.fr^
 ||kikoe.aisei.co.jp^
@@ -29625,6 +29631,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||kroger.com/clickstream/
 ||kropka.onet.pl^
 ||krskux.newhaircaps.com.br^
+||krushmedia.com^$third-party
 ||krxd.net^
 ||ksamarketing.sedgwick.com^
 ||kspotson.de^
@@ -38673,7 +38680,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||petametrics.com/*/__activity.
 ||petametrics.com/*/activity
 ||petametrics.com/*/modal
-||petametrics.com^$third-party,domain=~meidasnews.com|~telegraph.co.uk|~thestreet.com
+||petametrics.com^$third-party,domain=~athlonsports.com|~meidasnews.com|~telegraph.co.uk|~thestreet.com
 ||petametrics.com^$~script
 ||petitechili.com^
 ||pets.channeladvisor.com^
@@ -51617,6 +51624,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||temu.com/api/adx/
 ||tend.io^$third-party
 ||tendertest.com^
+||tenfashions.com^
 ||tengointernet.actonservice.com^
 ||tenhourweek.com^
 ||tenilstats.turner.com^
@@ -59236,6 +59244,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||youborafds01.com^
 ||youboranqs01.com^
 ||youcandrawanything.com^
+||yougamma.com^
 ||youjizzlive.com/api/metrics
 ||youku.com/log/
 ||youle55.com^$third-party
