@@ -787,6 +787,7 @@ $script,third-party,domain=lafa-site.com
 /.s/src/282bde48fz.js
 /.s/src/5bs387qwpyw73.js
 /.s/src/a3gj754wp9t73.js
+/.s/src/adv_scripts/*
 /.s/src/aw3bg1vw57wwpi.js
 /.s/src/crit_image.js
 //oyy.ru^$third-party
@@ -828,6 +829,7 @@ $script,third-party,domain=lafa-site.com
 /Rotator/ads/*
 /TeaserBlock.site.js
 /\.s\/src\/[a-z0-9]*.js/$domain=plasma.3dn.ru
+/\.ucoz\.[a-z]+\/\?[a-zA-Z0-9%]+$/$script,subdocument,~third-party,domain=ucoz.net|ucoz.org|ucoz.ru|ucoz.com|ucoz.ua
 /^https:\/\/[a-z]+\.[a-z]+\.com\/api-integration\/[a-z]+\?[a-z]+=[a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9]-/
 /^https:\/\/vveu.[a-z0-9]+\.[a-z]+\/.*\/[a-z0-9]+\.[a-z][a-z][a-z]$/$xmlhttprequest,other,media,third-party
 /^https:\/\/vveu.[a-z0-9]+\.[a-z]+\/.*\/[a-z0-9]+\.[a-z][a-z][a-z][?&]/$xmlhttprequest,other,media,third-party
@@ -3406,6 +3408,7 @@ balticlivecam.com#%#//scriptlet("prevent-setTimeout", "isAdsBlock", "5000")
 ban_click
 banana.by###content > div.content_right > div.simple_block:last-child
 banana.by,news.sportbox.ru,sport-xl.org,thg.ru,football24.ru##.right_banner
+bananastreet.ru#%#//scriptlet('prevent-fetch', '/audio-ads/manifest')
 banco.az#?#.main-news > div.col-4:has(> div[class^="banner-"])
 bankbinlist.com###overlay
 bankchart.com.ua#$#.out-on { padding-top: 0 !important; }
@@ -4081,6 +4084,7 @@ compress.ru##.right-sidebar
 compress.ru##div[class^="baner-top"]
 computerhistory.org#?#div[class^="three-column-grid"] > div[class] > h3:contains(Sign Up)
 computerhistory.org#?#div[class^="three-column-grid"] > div[class] > p:has(> a[href$="/subscribe-aoc"])
+computerra.ru##.banner-top--ads
 computerra.ru##.item-ban
 computerra.ru#$#body { background: transparent!important; }
 computerra.ru,avtovzglyad.ru##.banner__top
@@ -14459,6 +14463,7 @@ zz.te.ua##div[class^="advads"]
 ||camelbigboss.com^
 ||camelot.multilocal.ru/22.gif
 ||camelot.multilocal.ru/blogds.gif
+||campaigns.computerra.ru/uploads/
 ||capliman.com^$third-party
 ||car.ru/|$~third-party,xmlhttprequest
 ||car.ru^*/|$~third-party,xmlhttprequest

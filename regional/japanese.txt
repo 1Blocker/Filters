@@ -609,6 +609,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 520call.me,video.520cc.cc###inplayer
 5656-onepiece.seesaa.net##.side--right
 5app-ch.com##.widget_custom_html.single-top
+5ch.io##.board-ad
 5ch.io##div[style="width: 73%; margin: 0.5em auto 0.75em 320px; padding: 0.75em; min-height: 272px; border: 1px solid black; background-color: #ccffcc; border-radius: 0.75em / 0.75em;"]
 5chan.jp##.matomelabel
 5chan.jp##.socialandbanner
@@ -968,6 +969,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||hpplus.jp/ogp/image/ad/$image,~third-party
 @@||hs-exp.jp/ads/$image,font,~third-party
 @@||hs-exp.jp^$generichide
+@@||i-mobile.co.jp^$xmlhttprequest,domain=fjkcircle2.cfbx.jp
 @@||i.daily.jp/Koukoku/Images/2026_tigers_slogan400x222.webp
 @@||i.daily.jp/Koukoku/Images/ds_noimage.jpg$domain=daily.co.jp
 @@||i.daily.jp/Koukoku/Images/vsc_logo900x136.png
@@ -1668,6 +1670,7 @@ anime-cosplay.com,bangalog.com,bijual.com,futatsutomoe.com,indiesj.com,or-hell.c
 anime-japan.jp###ad_block_center
 anime-japan.jp##.side_ad__inner
 anime-japan.net,anime-movie.net,blog-mmo.com,gjpw.net,janken-pon.net,nari-kiri.com,p-kin.net,v-kei.net,yamatoblog.net##.article:has(#ninja-blog-inactive)
+anime-news.net##.afc_popup
 anime-ranking.net,atgj.net,game-waza.net,gjgd.net,gjpw.net,go-th.net,guhaw.com,kagome-kagome.com,koushijima.com,mangalog.com,mogtas.net,or-hell.com,sakeblog.net,satsumablog.com,side-story.net,syoyu.net,v-kei.net,visualshoxx.net##.entry:has(#ninja-blog-inactive)
 anime-rating.com##.pochipp-box + p:has(> span.marker-under-red)
 anime-report.com##.EntryContainerExt:has(#ninja-blog-inactive)
@@ -2775,6 +2778,7 @@ chanto.jp.net##div[class^="geniee_"]
 chanto.jp.net##div[data-cptid]
 chanto.jp.net##div[style$="width: 970px; height: 250px"]
 chaos-giga.com###custom_html-39
+chaos-giga.com##.dmm_product_card
 chaos-giga.com##.dmm_table
 chaos-giga.com##.dmm_table + hr
 chaos2ch.com##.plugin-memo:has(> div.side > div > a[href*="://www.amazon.co.jp/"][target="_blank"] > img)
@@ -3517,6 +3521,8 @@ doujinnote.com,trend-answer.com#$#.pum-open { overflow: auto !important; }
 doujinonsei.jp#?#.plugin_right > div > div.plugin-freearea > a[rel$="sponsored"]:upward(3)
 doujinsokuhou45.com##.article-body > div[align="center"] > b > span[style="font-size: 125%;"]
 doumori.com,mario2-3ds.net,mario-wiiu.net,mario3d-wiiu.net##.splink
+doureview.com,eronetagazou.com,toolmania.info###text-64
+doureview.com,fromcocoro.com,urapo.net,hhmanga.com,mihomiho0109.com,ibiza-games.jp,rittsun.com,umaroidblog.com,lifematome.blog,gadget.phileweb.com,shootingbar-ea.jp,lovinyou.site,wp-etc.navich.net,fruit01.xyz,bonjour-anne.jp,driverwork.xyz,kanonway.link,bibilab.jp,bkrb.net,boukenki.info,comicin.jp,culture-school.top,hs-math.komaro.net,katsudonrecords.com,kcsf-eco-ap.jp,m-raft.info,nana-trading.com,naruto-mon.jp,oni-on-design.com,popnews.info,senmonsyoku.top,shinise.tv,shinsengumi.link,tentacles.biz,thedebu.com,vegetables01.xyz,xn--r8jwklh769h2mc880dk1o431a.com,ikikatadatabase.com,p3fan.com,followcheck.itby.net,vapejp.net,virtualgorillaplus.com,rawdd.com,k-daidokoro.com,campify.jp,appl-y.com,l-media.tokyo,bunkai.biz###text-2
 dousyoko.net##.banner_ws1
 dousyoko.net##.floatbox1
 dousyoko.net##.floatbox2
@@ -3869,7 +3875,6 @@ eromovie-s.com###main > div[style="text-align: center;font-size: 16px;line-heigh
 eromovie-s.com##div[style="width:300px;margin:20px auto 10px auto;text-align:center;"]
 eromovie-s.com#$#.movie-watch { display: block !important; }
 eronetagazou.com,jiwasoku.com##[id^="koukokuleftu"]
-eronetagazou.com,toolmania.info###text-64
 eropasture.com###list-wrap
 eropasture.com##a[href*="/?cnv="]
 eropuru.com##.element_ad_box
@@ -4165,7 +4170,7 @@ fiveslot777.com###extra div.plugin-memo
 fiveslot777.com###sub div.plugin-memo:nth-last-of-type(-n+4)
 fiveslot777.com##.pager ~ center > table
 fiveslot777.com#?#.article-body > span[style^="font-size:"] + table:has(> tbody > tr > td > a[href^="https://www.amazon.co.jp/gp/product/"])
-fjkcircle2.cfbx.jp#%#//scriptlet('prevent-fetch', 'adm.shinobi.jp')
+fjkcircle2.cfbx.jp#%#//scriptlet('prevent-fetch', '/adm\.shinobi\.jp|i-mobile\.co\.jp/')
 flashff-blog.com##aside > div[style]:has(> div.smanone > p > a[href^="https://www.dlsite.com/"])
 fm.sekkaku.net##div[align="center"][style="font-size:12px;"] > a[target="_blank"]
 fm.sekkaku.net##div[align="center"][style="margin-top:60px; font-size:10px;"] > br
@@ -4277,7 +4282,6 @@ fril.jp##.footerAdOuter
 fril.jp##.googleAdsense-box
 fril.jp##.googleAdsense-head-pc
 fril.jp,mercari.com,yahoo.co.jp##.furima-assist-ad-wrapper
-fromcocoro.com,urapo.net,hhmanga.com,mihomiho0109.com,ibiza-games.jp,rittsun.com,umaroidblog.com,lifematome.blog,gadget.phileweb.com,shootingbar-ea.jp,lovinyou.site,wp-etc.navich.net,fruit01.xyz,bonjour-anne.jp,driverwork.xyz,kanonway.link,bibilab.jp,bkrb.net,boukenki.info,comicin.jp,culture-school.top,hs-math.komaro.net,katsudonrecords.com,kcsf-eco-ap.jp,m-raft.info,nana-trading.com,naruto-mon.jp,oni-on-design.com,popnews.info,senmonsyoku.top,shinise.tv,shinsengumi.link,tentacles.biz,thedebu.com,vegetables01.xyz,xn--r8jwklh769h2mc880dk1o431a.com,ikikatadatabase.com,p3fan.com,followcheck.itby.net,vapejp.net,virtualgorillaplus.com,rawdd.com,k-daidokoro.com,campify.jp,appl-y.com,l-media.tokyo,bunkai.biz###text-2
 front-row.jp##.after-btn-fb-nice-ad-pc
 fruitfulenglish.com##div[class^="ads_area"]
 ftbucket.info###dmm-ad-widget
@@ -4670,6 +4674,7 @@ genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45b
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[href*="amzn.to" i]:not(.aedr-form__purchase[href="https://amzn.to/4g4yOhg"])
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[href*="link.amazon" i]
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[id*="-sale"]
+genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##[id^="ypc-"]
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##a:has(img[src^="https://m.media-amazon.com" i])
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com##a[rel*="sponsored"]:not(.aedr-form__purchase[href="https://amzn.to/4g4yOhg"])
 genshin-soku.com,monhan-soku.com,xn--gckdevd5myivf.site,xn--o9j0bk1l6d1bnv1as45bb2j.com,yamiisoku.com#%#//scriptlet('json-prune', 'html')
@@ -6917,8 +6922,8 @@ mfujin.blog.jp##.page-article-side > div.plugin-memo:first-child
 mfujin.blog.jp##.page-article-side > div.plugin-popular_articles_with_image + div.plugin-memo
 mfujin.blog.jp#?##more > div[align="center"]:has(> table table a[rel*="sponsored"])
 mhmatome.com###text-23 > div.textwidget > div.wd_title_rss + p
+mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com##.widget-below-comment-form
 mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com,seikyuresyasokuho.com,teyvatsokuho.com##.widget-index-top div[style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"]
-mhosokuho.com,mugendaianantasokuho.com,ntesokuho.com,womanlife.online##.widget-below-comment-form
 mhosokuho.com,ntesokuho.com,seikyuresyasokuho.com,teyvatsokuho.com##.widget-sidebar-standard > div > a[href^="https://link.amazon"]
 mhw-blog.com##.bnr-fixed
 mhwsmatome.com##.article-footer > div.widget_text
@@ -8022,6 +8027,7 @@ ore-nijigazo.com##.adBox_inNews
 orefolder.jp##.custom-html-widget:has(a[href^="https://www.amazon.co.jp/dp/"])
 orefolder.jp##div[style$="min-height:175px;"]
 oreno3d.com###full-size-ol
+orenoraresne.com###text-100
 orenoraresne.com###text-110
 orenoraresne.com###text-111
 orenoraresne.com###text-58
@@ -8032,9 +8038,13 @@ orenoraresne.com###text-76
 orenoraresne.com###text-77
 orenoraresne.com###text-83
 orenoraresne.com###text-86
+orenoraresne.com###text-96
+orenoraresne.com###text-97
+orenoraresne.com##.entry-content > div.wp-block-image:has(> figure > a.no-icon)
+orenoraresne.com##.entry-content > figure > a.no-icon[href^="https://px.a8.net"]
+orenoraresne.com##.entry-content > figure > a.no-icon[href^="https://www.amazon.co.jp"]
 orenoraresne.com##img[width="728"][height="410"]
 orenoraresne.com##img[width="728"][height="410"] + noscript + figcaption
-orenoraresne.com#?#.entry-content > div.wp-block-image:has(> figure > a.no-icon)
 orenoraresne.com,otakaranet.com###text-78
 orenoraresne.com,xn--glay-yn4c8b9a8lo661apz3h.com,yomogame252.com###text-81
 oreteki-design.com###text-122
@@ -8639,7 +8649,7 @@ refind2ch.org#?#.list-group > tr:has(> td[style="text-align:center"] > div[style
 reflexions.jp##div[id^="rflxAdBaner"]
 reflexions.jp##div[id^="rflxAdBaner"] ~ hr
 reibun.biz,atodeyo.com,minyu-net.com,cyclesports.jp,precious.jp,creatorzine.jp,pointi.jp,townnews.co.jp,point-game.jp,azby.fmworld.net,adult-machiko.com,newsoku.blog,nikkan-gendai.com,ceron.jp,kids.gakken.co.jp,5chan.jp,toyokeizai.net,twpf.jp,chunichi.co.jp,tokyo-np.co.jp,minpo.jp##.pr
-reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp,womanlife.online##.widget-single-content-middle
+reibuncnt.jp,oni-oroshi.com,romptn.com,moqlog.jp,dorama9.com,english-speaking.jp,fantage.co.jp##.widget-single-content-middle
 reikawatanabe.com,taisy0.com##.c_linkto:has(> .adsbygoogle)
 relazo.net##.wider:has(> div[style] > script[data-src^="//j.microad.net/js/"])
 relazo.net##div[style*="height:250px;"]
@@ -9765,6 +9775,8 @@ trilltrill.jp##.personalityQuiz-GAM
 trilltrill.jp##.sideBar-AffiliateBanner
 trilltrill.jp##.sideBar-GAM
 trilltrill.jp##.sideBar-GAM_Middle
+trip-partner.jp##.bI > a[rel="nofollow noopener"] > img
+trip-partner.jp##.fQ:has(> p > a[href^="https://cv-measurement.com/ad/"])
 tripeditor.com##.ad-h-resp
 tripeditor.com##.post_ads_box
 tripeditor.com,mag2.com##.relatedAdBox
@@ -10361,9 +10373,6 @@ woman.mynavi.jp#?#.p-aside-section > div[id^="div-gpt-ad-"]:upward(1)
 woman.nikkei.com##.l-section > ul.p-articleList > li:has(> div[id^="div-gpt-ad"])
 woman.nikkei.com##.p-articleAdList
 woman.nikkei.com##.ranking + div.dag_banner + section.l-asideSection
-womanlife.online##div[id^="woman-"]
-womanlife.online#?#h3:has(+ div[id^="woman-"])
-womanlife.online,anime-news.net##.afc_popup
 wood-museum.net##.contentes_banner_2
 wood-museum.net##.contents_ads_relation
 wood-museum.net##.top_bottom_banner_box
@@ -10551,7 +10560,7 @@ yama.minato-yamaguchi.co.jp###columnnews-container + div:not([class]) > a[style=
 yama.minato-yamaguchi.co.jp##.PRBOX
 yama.minato-yamaguchi.co.jp##.texad
 yama.minato-yamaguchi.co.jp##.texmongon
-yamadadenkipoint.com,moez-m.com,xn--f6q12aj29i.com,shicony.com,nihongoka.com,saitamarket.com,womanlife.online##.widget-single-content-bottom
+yamadadenkipoint.com,moez-m.com,xn--f6q12aj29i.com,shicony.com,nihongoka.com,saitamarket.com##.widget-single-content-bottom
 yamagata-np.jp###ad_unit300
 yamagata-np.jp##.ad_pc_rectangle
 yamagata-np.jp##.ad_sp_rectangle
@@ -10573,6 +10582,7 @@ yamiisoku.com###ymsa-left
 yamiisoku.com##.antt-side-ad
 yamiisoku.com##.custom-html-widget > a[href^="https://link.amazon/"]
 yamiisoku.com##.gs-widget:has(> div > a[href^="https://amzn.to"])
+yamiisoku.com##.is-pr
 yaraon-blog.com###mytextwidget-33
 yaraon-blog.com###mytextwidget-36
 yaraon-blog.com###mytextwidget-37
@@ -11787,6 +11797,7 @@ zyuken.net,syosetu.org,erogamescape.org,erogamescape.dyndns.org,golfdigest.co.jp
 ||marine-net.com/marine-site/user_image/*_fil_banner
 ||market.laxd.com/embed/rb/sevices?$domain=video.laxd.com
 ||matome.response.jp/uploads/image_manager/
+||matomeantena.com/*.json|$xmlhttprequest
 ||matomedane.jp/js/adv/
 ||mbada.nan.co.jp^
 ||mbadv.nan.co.jp^
@@ -11954,6 +11965,7 @@ zyuken.net,syosetu.org,erogamescape.org,erogamescape.dyndns.org,golfdigest.co.jp
 ||pics.dmm.co.jp/digital/$domain=chat.shalove.net|urapic.com|roshutu-shuuti.net|i-bbs.sijex.net|m.erosoku.biz|yaruo18book.com|2ji.pink|yaruobook.com|bishatti.com|erotopi.com|ftbucket.info
 ||pics.dmm.com/af/$third-party
 ||pics.dmm.com/freegame/app/$image,third-party,domain=~dmm.co.jp
+||pics.dmm.com/mono/$domain=ftbucket.info
 ||pics.premoa.co.jp/photo/Feature/affiliate/$third-party,domain=~pokema.net
 ||pics.premoa.co.jp/photo/Feature/ls/234_60.jpg
 ||pinkylip.net/wp-content/uploads/2024/03/suppin.jpg

@@ -2028,7 +2028,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /insights/reportEvent/*
 /insitemetrics/uRMJ/ujutilv2sll.js
 /instantpage.js
-/instart.js
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
@@ -3316,7 +3315,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /tc_imp.gif?
 /tccl.min.js
 /tck/gif/*
-/teal-comscore-
 /teal-gcianalytics-
 /tealeaf.min.js
 /tealeaftarget?
@@ -3441,6 +3439,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /track_pixel?
 /track_proxy?
 /track_stat?
+/track_ua.gif?
 /track_video.php?id=
 /track_visit.js
 /track_visit?
@@ -3475,7 +3474,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /tracking/airdog
 /tracking/common.html
 /tracking/cookies?
-/tracking/digitaldata.js
 /tracking/email.php
 /tracking/events/*
 /tracking/events?
@@ -3502,13 +3500,10 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /trackingCode-
 /trackingCode.js
 /trackingDTM.js
-/trackingEventsBlocks/*
-/trackingFooter.js
 /trackingGA.js
 /trackingImpression/*
 /trackingTools.
 /trackingVtm.js
-/tracking_id_
 /tracking_pixel
 /tracking_unitary/*
 /trackingcookies.
@@ -3824,7 +3819,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /wup?cid=
 /wutime-adblocktracker/*
 /wwwcount.cgi?
-/wxhawkeye.js
 /wysistat.js
 /x.gif?
 /x0k461/e6c1b/xc9
@@ -3923,6 +3917,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
+://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://e.*/open?$image
 ://edge-client/$domain=barrons.com
@@ -5146,6 +5141,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||media.sailthru.com/composer/images$image,domain=link.square-enix-games.com
 @@||media2.intoday.in/aajtak/$script,domain=aajtak.intoday.in|indiatoday.intoday.in
 @@||mensjournal.com.cdn.ezoic.net^$domain=mensjournal.com
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||merlincdn.net^*/common/images/spacer.gif$image,domain=turkcell.com.tr
 @@||message-fra.sp-prod.net^$script,xhr,domain=manager-magazin.de
 @@||metacritic.com/js/omniture/uuid.js$script,1p
@@ -6159,10 +6155,7 @@ fap18.net,xxxmom.net,fuck55.net,gofucker.com,sexu.tv,vid123.net,babe8.net,beeg.p
 farmersjournal.ie##+js(remove-cookie, _vid_t)
 farmersjournal.ie##+js(rmnt, script, /detect|FingerprintJS/)
 farmersjournal.ie##+js(set-local-storage-item, /^_vid_(lr|t)$/, $remove$)
-fcportables.com,filecatchers.com##+js(no-fetch-if, body:\\u)
-fcportables.com,filecatchers.com##+js(no-fetch-if, method:POST body:/detect|trigger/)
-fcportables.com,filecatchers.com##+js(no-xhr-if, body:\u)
-fcportables.com,filecatchers.com##+js(nostif, [native code])
+fcportables.com,filecatchers.com##+js(rmnt, script, "'00000'")
 fedex.com##+js(set-local-storage-item, fdx_enable_new_detail_page, true)
 filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
 fileditchfiles.me##+js(no-fetch-if, method:POST body:/pageview|engagement/)
@@ -7072,7 +7065,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||9kkjfywjz50v.www.eventus.io^
 ||9kvnwwkj.pandasuite.io^
 ||9l3cr6dvk2kb.adaptive.marketing^
-||9news.com/*/*/*/db/*/*/*/*?v=*-*-*-*-$1p
+||9news.com/*?v=*-*-*-*-$1p,script
 ||9nl.eu^$third-party
 ||9uim1pc4ej4n.ru.themoneytizer.com^
 ||9w2zed1szg.execute-api.us-east-1.amazonaws.com^
@@ -16997,6 +16990,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdnplanet.com/static/rum/rum.js
 ||cdnral.com^
 ||cdns.brsrvr.com^
+||cdnweb.aoscdn.com/wxhawk.js
 ||cdnwidget.com^
 ||cdp.cifinancial.com^
 ||cdp.howtotrade.com^
@@ -29472,7 +29466,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||kieskeurig.nl/collect
 ||kieskeurig.nl/track-
 ||kighmh.nelson.nl^
-||kiiitv.com/*/*/*/*/*/*/*?v=*-*-*-*-$1p
+||kiiitv.com/*?v=*-*-*-*-$1p,script
 ||kijimea.it/javascript/script.js
 ||kiki.rireetchansons.fr^
 ||kikoe.aisei.co.jp^
@@ -50171,6 +50165,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||support.panasonic.eu^
 ||support.ricoh.de^
 ||support.ricoh.fr^
+||support.roku.com/api/1.0/uma
 ||support2.flex.com^
 ||support3.flex.com^
 ||supportwaves.com^
