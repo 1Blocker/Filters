@@ -1923,6 +1923,7 @@ $script,third-party,domain=lafa-site.com
 @@||api.rnet.plus//Scripts/embed.min.js$domain=shakko.ru|mirovich.media|livejournal.com
 @@||api.yadoma.tv/ads_view.php^
 @@||apkcube.com^$generichide
+@@||app.mail.ru^$generichide
 @@||appleinsider.ru/advertisment/
 @@||aptekalab.com/files/products/adlens-
 @@||artbanner.com.ua^$domain=artbanner.com.ua
@@ -2036,7 +2037,6 @@ $script,third-party,domain=lafa-site.com
 @@||dxport.ru/none-reklama
 @@||dzyannica.by/sites/default/files/files/files/Reclama/$image
 @@||e-news.su^$generichide
-@@||e.mail.ru^$generichide
 @@||ebalovo.adult^$generichide
 @@||ebalovo.porn^$generichide
 @@||ek.ua/mtools/dot_output/mui_review.php$document
@@ -2628,7 +2628,6 @@ $script,third-party,domain=lafa-site.com
 @@||weather.com/daybreak-today/assets/peel1.ext.df9c55.js$domain=weather.com
 @@||webadvert.ru^$~third-party
 @@||wedding-magazine.ru/static/images/
-@@||wejhrtlhjkltvicuiuyd.b-cdn.net/ads/ads.js
 @@||wg-gesucht.de/js/adsbygoogle.*.js
 @@||whiskas.ru/banner/
 @@||widget.getwhelp.com/init.js$domain=baktelecom.az
@@ -3103,6 +3102,12 @@ app-s.ru#?##sidebar > div.sidebar_block:has(> div[id^="yandex_rtb"])
 app-s.ru#?##sidebar > div.sidebar_block:has(> ins.adsbygoogle)
 app-time.ru##.native-application
 app-time.ru##.wrapper_screen_bg
+app.mail.ru,octavius.mail.ru##.js-banner-wrapper-container > div.trg-b-container
+app.mail.ru,octavius.mail.ru##.js-banner-wrapper-container > div.trg-b-img-wrap
+app.mail.ru,octavius.mail.ru##.llc__container > div.llc__content + div[class]
+app.mail.ru,octavius.mail.ru#$#.letter-list-item-adv__container:not([style]) { height: 0 !important; opacity: 0 !important; }
+app.mail.ru,octavius.mail.ru#$#html.mobile .letter-list_topline-touch { margin-top: var(--vkui--octavius_size_portal-menu_height--regular, 0) !important; }
+app.mail.ru,octavius.mail.ru#$?#html.mobile .letter-list__react div.ReactVirtualized__Grid__innerScrollContainer { margin-top: var(--vkui--octavius_size_portal-menu_height--regular); }
 app2top.ru##.backgroundmain
 app2top.ru##.post__body_right div.textwidget > noindex > a[target="_blank"] > img
 app2top.ru##.right_sidebar div.textwidget > noindex > a[target="_blank"] > img
@@ -4664,6 +4669,9 @@ dzen.ru#$#body { overflow: auto !important; }
 dzen.ru#%#//scriptlet('abort-on-property-read', 'yaads')
 dzen.ru#%#//scriptlet('remove-cookie', '/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/')
 dzen.ru,auto.ru,avito.ru,baby.ru,businessman.ru,dni.ru,e1.ru,echo.msk.ru,fb.ru,forexpf.ru,gismeteo.by,gismeteo.kz,gismeteo.md,gismeteo.ru,gorodrabot.ru,infoniac.ru,it-tehnik.ru,kakprosto.ru,kinopoisk.ru,liveinternet.ru,mathb-ege.sdamgia.ru,mk.ru,nkj.ru,ohotniki.ru,oko-planet.su,otzovik.com,razlozhi.ru,sdamgia.ru,syl.ru,vz.ru#%#//scriptlet('remove-cookie', '/blcrm|bltsr|zmFQeXtI|JPIqApiY|computer/')
+dzen.ru,sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
+dzen.ru,sportsdzen.ru#%#//scriptlet('set-constant', 'navigator.webdriver', 'true')
+dzen.ru,sportsdzen.ru#%#//scriptlet('trusted-set-constant', '__loaderType', 'retailMedia')
 dzr.by##.advertisements
 dzr.by##.custom-html-widget > a[rel="noopener"] > img
 dzyannica.by##a[href="https://pinskdrev.by/"] > img
@@ -4671,12 +4679,6 @@ e-flash.com.ua###Reclama
 e-news.su#?##dle-content > div[class="side-block decor related"]:has(> div.side-b-t:contains(Реклама))
 e-xecutive.ru##.js-intrusive--wrap
 e.mail.ru##.layout__column_right:has(> div > div.advert-column)
-e.mail.ru,octavius.mail.ru##.js-banner-wrapper-container > div.trg-b-container
-e.mail.ru,octavius.mail.ru##.js-banner-wrapper-container > div.trg-b-img-wrap
-e.mail.ru,octavius.mail.ru##.llc__container > div.llc__content + div[class]
-e.mail.ru,octavius.mail.ru#$#.letter-list-item-adv__container:not([style]) { height: 0 !important; opacity: 0 !important; }
-e.mail.ru,octavius.mail.ru#$#html.mobile .letter-list_topline-touch { margin-top: var(--vkui--octavius_size_portal-menu_height--regular, 0) !important; }
-e.mail.ru,octavius.mail.ru#$?#html.mobile .letter-list__react div.ReactVirtualized__Grid__innerScrollContainer { margin-top: var(--vkui--octavius_size_portal-menu_height--regular); }
 e1.ru##.au-labels
 e1.ru##.e1-main-fixed-banner
 e1.ru##.e1-main-left-column__wrap > div.main-news-block + div[class*="_"]
@@ -7000,10 +7002,6 @@ kinozadrot.net##.full.film-item > div[align="center"] > div[style^="background"]
 kinozadrot.net#$#body.brending { padding-top:180px!important; }
 kinozz.club##.banner-under
 kinozz.club##.nakladka
-kinzhal.media##.bnr-bottom
-kinzhal.media##.bnr-top
-kinzhal.media#?#.article-content > div.is-layout-constrained:has(> div.wp-block-group__inner-container > p > a[href^="https://practicum.yandex.ru/"])
-kinzhal.media#?#.article-content > div.wp-block-group:has(> div.wp-block-group__inner-container > h2:contains(Рекламное сообщение))
 kirishi.ru##a[href^="http://www.kirishi.ru/?m=adv&"]
 kirov-portal.ru###inner > div[style="background-color: #fff; padding: 24px; border-bottom: 2px solid #bbbdbf;"]
 kirov-portal.ru##div[itemtype="http://schema.org/NewsArticle"] > div[style^="margin-top:24px;"]
@@ -8548,7 +8546,7 @@ news.mail.ru##.rb-slot
 news.mail.ru##aside div[class]:has(> div:empty:only-child)
 news.mail.ru##div[class]:has(> div[data-rb-slot]:only-child)
 news.mail.ru#?#.cols__wrapper > .js-module:has(> div[class] > div.text:contains(Партнерские материалы))
-news.mail.ru,e.mail.ru,octavius.mail.ru#%#//scriptlet('abort-on-stack-trace', 'Promise', 'onSlotRender')
+news.mail.ru,app.mail.ru,octavius.mail.ru#%#//scriptlet('abort-on-stack-trace', 'Promise', 'onSlotRender')
 news.meta.ua##.banner-img
 news.meta.ua##small[style^="display:block;"]
 news.ngs.ru##.banners-box
@@ -11364,7 +11362,6 @@ sports.ru#?#.aside-news-list > li.aside-news-list__item:has(> span.aside-news-li
 sportsdaily.ru##div[class^="bkPromo_bkPromo_"]
 sportsdzen.ru##a[href*="winline.ru"]
 sportsdzen.ru##div[style*="static-onecloud.dzeninfra.ru/s3/zen-spec-ads/"]
-sportsdzen.ru#%#//scriptlet('abort-on-property-read', 'MRGtag')
 spot.uz##.LeaderBoard
 spot.uz#$##header { padding-top: 0 !important; }
 spot.uz#$#div#header-dummy { min-height: 65px!important; }
@@ -11968,6 +11965,8 @@ tourister.ru#?#.popularMaterialList > div.popularMaterialBlock:has(> div[id^="ya
 tourprom.ru###head-branding
 tproger.ru##.tp-layout-default__aside-right-widget--courses
 tproger.ru##.tp-layout-default__jSXd-Kgi3m-container
+tproger.ru##.tp-layout-new > div[class^="_"]:first-child
+tproger.ru##.tp-new-design-feed-posts__list-item:has(> div[style^="width: 100%;"]:not([class]))
 tproger.ru##div[class*="tp-post-page__container-"][class*="-end-content"]
 track24.ru##.ads-ls
 track24.ru##.ls-bg-center-click-area
@@ -13786,7 +13785,7 @@ zz.te.ua##div[class^="advads"]
 ||ad.iplayer.org^
 ||ad.letmeads.com^$third-party
 ||ad.mail.ru/vp/*&duration=$domain=vk.com
-||ad.mail.ru^$domain=~e.mail.ru|~octavius.mail.ru
+||ad.mail.ru^
 ||ad.megapeer.ru^
 ||ad.outstream.today^$third-party
 ||ad.oyy.ru^$third-party

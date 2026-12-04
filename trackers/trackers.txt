@@ -326,6 +326,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 .inxserver.com/transparent.gif
 .jp/pv?
 .jp/static/js/track.js
+.js?analyticsCommon=
 .js?id=GTM-
 .js?tg=$~third-party
 .k-trk.com%2F*$image
@@ -1466,6 +1467,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /dfxaf3-*.js|$script
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digital-data-enrichment.min.js
 /discord.com/api/science/*.gif?$image
@@ -2664,6 +2666,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /pixel.patch.com/*
 /pixel.track
 /pixel/email/*$image
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
@@ -5432,7 +5435,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||rte.ie/djstatic/dotie/js/tracker.js$script,1p
 @@||rtl.be/videos/player/vp4_webanalytics.js$script,1p
 @@||rtoaster.jp/Rtoaster.js$domain=peachjohn.co.jp|satofull.jp
-@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nitori-net.jp
+@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nishikawa1566.com|nitori-net.jp
 @@||rtr-vesti.ru/pvc_cdn/js/stat.js$domain=player.vgtrk.com
 @@||rudaw.net/images/pixel.gif$~third-party
 @@||s-microsoft.com/mscc/statics/$script,domain=microsoft.com
@@ -5976,7 +5979,7 @@ bing.com,microsoft.com,msn.com,web.skype.com##+js(cookie-remover, MicrosoftAppli
 biologianet.com##+js(set-constant, UOLPD, {})
 biologianet.com##+js(set-constant, UOLPD.dataLayer, {})
 biologianet.com##+js(set-constant, __configuredDFPTags, {})
-birdsandblooms.com,familyhandyman.com,rd.com,thefashionspot.com,thehealthy.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 bitdefender.com##body[style="opacity: 0;"]:style(opacity: 1 !important;)
 bizjournals.com##+js(remove-cookie, /^AMCVS?_/)
 bizjournals.com,businessinsider.de,computerbild.de##+js(remove-cookie, /^(_pc|cX_)/, when, scroll keydown)
@@ -6157,7 +6160,7 @@ fap18.net,xxxmom.net,fuck55.net,gofucker.com,sexu.tv,vid123.net,babe8.net,beeg.p
 farmersjournal.ie##+js(remove-cookie, _vid_t)
 farmersjournal.ie##+js(rmnt, script, /detect|FingerprintJS/)
 farmersjournal.ie##+js(set-local-storage-item, /^_vid_(lr|t)$/, $remove$)
-fcportables.com,filecatchers.com##+js(rmnt, script, '\x)
+fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
 fedex.com##+js(set-local-storage-item, fdx_enable_new_detail_page, true)
 filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
 fileditchfiles.me##+js(no-fetch-if, method:POST body:/pageview|engagement/)
@@ -17770,6 +17773,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cnzz.com^$third-party
 ||cnzz.net^$third-party
 ||coachingalerts.com^
+||coachingprep.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -18819,6 +18823,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||crmmetrixwris.com^$third-party
 ||crmonline.actonservice.com^
 ||crocetta.viessmann.it^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crookedcreature.com^
 ||crossees.com^
@@ -26539,6 +26544,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||hubpd.com^$third-party
 ||hubrus.com^$third-party
 ||hubspot.com/analytics/
+||hubspot.com/api/usage-logging/
 ||hubspot.com/collected-forms/$xmlhttprequest,domain=confection.io
 ||hubspot.com/cs/loader-v2.js
 ||hubspot.com/img/trackers/
@@ -34120,6 +34126,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||meremark.com^
 ||merequartz.com^
 ||merklesearch.com/merkle_track.js
+||merkur.de/bi/doop/
+||merkur.de/fdn/bootstrap/$script,1p
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||merryvault.com^
 ||mesalabs.actonservice.com^
@@ -37996,6 +38004,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||orhdev.com^
 ||oribi.io^$third-party
 ||orientedargument.com^
+||origami-web-visitors.com^$third-party
 ||origin-smetrics.go365.com^
 ||origin-target.humana.com^
 ||origin.www.images.2.forms.healthcare.philips.com^
@@ -40730,6 +40739,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||renaultbankdirekt.efscle.com^
 ||renderbetter.net^$third-party
 ||rent.mgrc.com^
+||rentecdirect.com/lib/rentec/analytics
 ||rentinfinity.com^
 ||rentinfrared.com^
 ||renting.aldautomotive.es^
@@ -41345,6 +41355,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||run.app/events$domain=imgur.com|worldstar.com|worldstarhiphop.com
 ||run.app/events-receiver/get-web-event
 ||run.app/metrics/
+||run.app/tag.js
 ||run.app/track.js
 ||runconverge.com^$third-party
 ||rup5.destinia.ru^
@@ -51581,6 +51592,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||tel.telegraaf.nl^
 ||telamoncom.actonservice.com^
 ||tele2.actonservice.com^
+||telegram.org/pxl
 ||telegraph.prd.api.max.com^
 ||telem.sre.gopuff.com^
 ||telemetric.dk^$third-party

@@ -303,6 +303,8 @@ app.handelsblatt.com#$#.show-appinstall-banner #hb-app { padding-top: 0px!import
 app.handelsblatt.com#$#.show-appinstall-banner #hb-app-header { top: 0px!important; }
 app.handelsblatt.com#$?#.c-app-install { remove: true; }
 app.koofr.net##div[role="dialog"]:has(> .l-mobile-offer)
+app.mail.ru,octavius.mail.ru#?#.octopus__icon_qr-code
+app.mail.ru,octavius.mail.ru#?#.octopus__icon_qr-code + div.octopus__text > span.octopus__line:has(> span.octopus__subtitle > div:contains(/^Скачайте Почту на телефон/))
 app.slack.com##.p-download_modal
 app.slack.com##.p-ia__workspace_banner
 app.watchduty.org##div[data-testid="download-app-banner"]
@@ -1203,8 +1205,6 @@ dzen.ru##.news-advert-column
 dzen.ru##div[class^="news-site--web2app-"]
 dzen.ru##div[class^="news-site--web2app-advert-qr-banner__"]
 e-shop.gr##.sidebar-apps
-e.mail.ru,octavius.mail.ru#?#.octopus__icon_qr-code
-e.mail.ru,octavius.mail.ru#?#.octopus__icon_qr-code + div.octopus__text > span.octopus__line:has(> span.octopus__subtitle > div:contains(/^Скачайте Почту на телефон/))
 e1.ru#?##record-header > div[class]:has(> div[class] > a[href^="https://redirect.appmetrica.yandex.com/"])
 e1.ru#?##record-header > section[class] + div[class]:has(> div[class] > a[href^="https://redirect.appmetrica.yandex.com/"])
 eaglerider.com##.showTABLET > .hidden-in-print:has(a[href^="https://play.google.com/store/apps/details"])
@@ -1341,6 +1341,7 @@ eurosport.fr#$##header > div.HeaderContainer { padding-top: 0 !important; }
 eurosport.fr#$#.smartbanner { display: none !important; }
 eurovisionsport.com##div[class^="layout_bottomBannerContainer__"]
 eveeve.jp##.m-headerOpenApp
+event-us.kr#%#//scriptlet('trusted-click-element', '#headlessui-portal-root  div[role="dialog"] button', 'containsText:오늘은 그냥 볼게요')
 evroopt.by##.top-bar-app
 evroopt.by##div[id^="block-allWidthBanner-"]
 evroopt.by#$#a[href="/app-eplus/"] { visibility: hidden !important; }
@@ -3343,6 +3344,7 @@ newsdigest.jp##.app-banner__inner
 newsdigest.jp##.post-inarticle-banner
 newsmax.com###dtnmapp
 newsnation.in##.app-ico
+newspicks.com###page-main-contents > div[class^="css-"] > div[role="dialog"]:has(> div[class^="css-"] > button.base-button[aria-label="閉じる"])
 newspicks.com##.app-lead
 newspicks.com##.css-16e6nzl
 newspicks.com##.css-17ht7g0
@@ -3483,6 +3485,7 @@ olx.ua###mobileAppsbadge
 olx.ua##.footerapps
 olympics.com##div[data-cy="section-viewed-tracking-wrapper"]:has(> section[data-cy="call-to-action"] a[href^="https://olympics.app.link/"])
 omio.*##div[id^="LpsContent-App"]
+omio.com#%#//scriptlet('set-cookie', 'w2a-modal-srp', 'true')
 omni.se#@$?#meta[name="apple-itunes-app"] { remove: true; }
 omroepbrabant.nl##div[class^="mobile-teaser_wrapper"]
 oncoforum.ru##.ad-app
@@ -4065,6 +4068,7 @@ rtrp.jp##footer-induction
 rudaw.net##.smallMobileImage
 rugbypass.com##.camp-spot
 runoob.com##.fixed-btn > .qrcode
+runtimewire.com##aside[data-testid="ios-promo-home_rail"]
 runtrip.jp##.fixed_banner
 rutube.ru##.app-download-default-banner-module__appDownloadPopupButtonWrap
 rutube.ru##.app-download-topbar-module__appDownloadTopBar
@@ -4786,6 +4790,7 @@ track24.ru#?#.theiaStickySidebar > div.ds:has(> h3 > i.icon-android)
 tracker.gg##.profile-hint
 tracker.network,destinytracker.com,halotracker.com,fortnitetracker.com,tracker.gg##.mobile-app-preview
 tracker.network,fortnitetracker.com##.mobile-promo-banner
+tracklock.gg##.ugg-tl-banner
 tractorsupply.com###tsc-app-banner
 tractorsupply.com##.tsc-get-app-banner
 tradingview.com##div[class^="js-container-"][class$="-notification"]
@@ -4986,6 +4991,7 @@ uteka.ru,investing.com,xo.gr##.mobile-apps
 uub.jp#?#body .box ~ .box:has(img[src="./kkn/DL_banner_940x100.png"])
 uxdesign.cc##a[href^="https://rsci.app.link/?%"]
 v.daum.net##.box_floating:has(button[data-tiara-action-name="다음앱배너_클릭"])
+v.daum.net##div[data-cloud="daumapp_link_floating_banner"]
 v.ifeng.com##div[class^="toolbar-"] > div[class^="partMore-"]
 v.ifeng.com##div[class^="twoImg-"] p[class^="mark-"]
 v.ifeng.com##header[class^="header-"]
