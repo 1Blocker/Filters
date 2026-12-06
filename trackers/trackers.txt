@@ -1504,6 +1504,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /dynaTraceMonitor?
 /dynamic.ziftsolutions.com/*
 /dynamicyield/*
+/dynatrace.js
 /e.customeriomail.com/e/o/*$image
 /e.emails.*/o/p/*$image
 /e.emails.ugg.com/o/p/*$image
@@ -1682,6 +1683,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /fbpixel.js
 /fcp/v1/i
 /fdmg-tag-manager/tags.js
+/fdn/bootstrap/|$script
 /fe_logger?
 /feature/metrics$xmlhttprequest
 /federated-analytics.all.min.js
@@ -6144,7 +6146,7 @@ epson.com.cn##+js(set, _gsDevice, '')
 epson.com.cn##+js(set, _gsq, {})
 epson.com.cn##+js(set, _gsq.push, noopFunc)
 ericdraken.com##+js(aopr, dataLayer)
-erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/home/dlaf/=/aid/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
+erogamescape.org,erogamescape.dyndns.org##+js(href-sanitizer, a[href^="https://dlaf.jp/"][href*="/url/http"], /\/url\/(http.+)/ -uricomponent)
 eservice.directauto.com##+js(set, gtm, {})
 eservice.directauto.com##+js(set, gtm.trackEvent, noopFunc)
 espn.com##+js(json-prune-xhr-response, stream.insertion, , propsToMatch, /video/auth/media)
@@ -6166,7 +6168,7 @@ fap18.net,xxxmom.net,fuck55.net,gofucker.com,sexu.tv,vid123.net,babe8.net,beeg.p
 farmersjournal.ie##+js(remove-cookie, _vid_t)
 farmersjournal.ie##+js(rmnt, script, /detect|FingerprintJS/)
 farmersjournal.ie##+js(set-local-storage-item, /^_vid_(lr|t)$/, $remove$)
-fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
+fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X|\^0x/)
 fedex.com##+js(set-local-storage-item, fdx_enable_new_detail_page, true)
 filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
 fileditchfiles.me##+js(no-fetch-if, method:POST body:/pageview|engagement/)
@@ -18679,6 +18681,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||counterbot.com^$third-party
 ||countercentral.com^$third-party
 ||countercity.net^$third-party
+||countercommon.com^
 ||countergeo.com^$third-party
 ||counterland.com^$third-party
 ||counterlevel.de^$third-party
@@ -19993,6 +19996,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||datafeedfile.com^$third-party
 ||datafiletechnologies.actonservice.com^
 ||datafront.co^$third-party
+||datagrapes.com^
 ||datahub-srgssr.ch/tracking/
 ||datalayer.orange.fr^
 ||datam.com^$third-party
@@ -21473,6 +21477,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||eastmoney.com/usercollect/
 ||eastmoney.com/web/prd/jump_tracker.js
 ||eastpalms.com^
+||eaststanders.com^
 ||easy-hit-counter.com^$third-party
 ||easy-hit-counters.com^$third-party
 ||easy.lv^$third-party
@@ -21858,6 +21863,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||elink.rushcopley.com^
 ||elink.serasaexperian.com.br^
 ||elinks.dice.com^
+||elitealb.com^
 ||eliteclng.ericksonbuilt.com^
 ||elitesingles.com/cs/tp.png?
 ||elitics.com^$third-party
@@ -34145,8 +34151,6 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||meremark.com^
 ||merequartz.com^
 ||merklesearch.com/merkle_track.js
-||merkur.de/bi/doop/
-||merkur.de/fdn/bootstrap/$script,1p
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||merryvault.com^
 ||mesalabs.actonservice.com^
@@ -43580,6 +43584,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||sheargovernor.com^
 ||sheego.de/ar/$third-party
 ||sheeta.nrj-play.fr^
+||sheets.works/api/track
 ||shelbypublishing.actonservice.com^
 ||shell-recharge.tupinambaenergia.com.br^
 ||shemale.com/api/metrics
