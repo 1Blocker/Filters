@@ -2295,6 +2295,7 @@ $script,third-party,domain=lafa-site.com
 @@||new4.me/adblock.js
 @@||nextms.tagger.opecloud.com/nextms/v2/pixel.gif$domain=rmcbfmplay.com
 @@||nikken.ru/images/banners/
+@@||niuhuskies.com/components/js/analytics.js$domain=niuhuskies.com
 @@||npttech.com/advertising.js$domain=thelocal.se
 @@||npttech.com/advertising.js^$domain=thehindu.com|insider.com
 @@||nstarikov.ru^$generichide
@@ -9428,14 +9429,16 @@ picshick.com###rang2
 pidruchnyk.com.ua###content > #sidebar:has(> div.clearfix div[id^="tz_ad"])
 pik.ru##.Tooltip .BulkElevator
 pikabu.ru###branding_ad_header
+pikabu.ru##.b-page-story__bf-comments > div[class^="story"]
 pikabu.ru##.comments__adv
 pikabu.ru##.external_branding
 pikabu.ru##.popup_animation
 pikabu.ru##.promo-button
 pikabu.ru##.sidebar-block_placeholder
+pikabu.ru##.sidebar__inner > div.sidebar-block_half
 pikabu.ru##header > a[href^="https://ads.adfox.ru/"]
 pikabu.ru#%#//scriptlet('abort-on-property-write', 'Ya')
-pikabu.ru#%#//scriptlet('remove-node-text', 'script', '/xhr\.setRequestHeader[\s\S]*http-check-headers\.yandex\.ru|\(\)[\s\S]*A_D/')
+pikabu.ru#%#//scriptlet('set-constant', 'Object.prototype.renderTo', 'undefined')
 piknad.ru##table[width="739"][bgcolor="#FFffff"]
 pikuco.ru##.partners-ban__wrap
 pikuco.ru##div[class^="flocktory-block"]
