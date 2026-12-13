@@ -433,6 +433,7 @@
 /WerbungPlatzhalter/*
 /Widgets/Werbung/*
 /\/[0-9][0-9][0-9][0-9][0-9][0-9][0-9]$/$xmlhttprequest,script,third-party,domain=kinoger.*
+/^https:\/\/[a-z][a-z][a-z][a-z]?[a-z]?[a-z]?\.[a-z]+\.[a-z][a-z][a-z]?[a-z]?[a-z]?\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z]?[0-9a-z]?[0-9a-z]?\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z]?[0-9a-z]?[0-9a-z]?\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z]?[0-9a-z]?[0-9a-z]?\/.+\.js$/$script,third-party,match-case,domain=24auto.de|24books.de|24garten.de|24hamburg.de|24rhein.de|24royal.de|24vita.de|absolutfussball.com|az-online.de|baden24.de|bgland24.de|buzzfeed.at|buzzfeed.de|bw24.de|chiemgau24.de|come-on.de|costanachrichten.com|dasgelbeblatt.de|deichstube.de|echo24.de|einfach-tasty.de|extratipp.com|fehmarn24.de|fnp.de|fr.de|fuldaerzeitung.de|giessener-allgemeine.de|giessener-anzeiger.de|gmuender-tagespost.de|hallo-eltern.de|hallo-muenchen.de|hanauer.de|heidelberg24.de|herbstfest-rosenheim.de|hersfelder-zeitung.de|hna.de|homeofsports.de|ingame.de|innsalzach24.de|kreis-anzeiger.de|kreisbote.de|kreiszeitung.de|kurierverlag.de|landtiere.de|lauterbacher-anzeiger.de|leinetal24.de|ludwigshafen24.de|mangfall24.de|mannheim24.de|meine-anzeigenzeitung.de|merkur.de|news.bayern|nextg.tv|oberhessische-zeitung.de|oktoberfest.bayern|op-online.de|rosenheim24.de|sauerlandkurier.de|schwaebische-post.de|serienjunkies.de|soester-anzeiger.de|suedwest24.de|torgranate.de|tz.de|usinger-anzeiger.de|volksfest-freising.de|wa.de|wahl.news|wasserburg24.de|werra-rundschau.de|wetterauer-zeitung.de|wiesn.bayern|wlz-online.de
 /_werbung/*
 /aaa-werbung/*
 /ad-rahmen-
@@ -977,6 +978,7 @@
 @@||derivates.kicker.de/image
 @@||derstandard.at/MetaAdServer/MAS.aspx
 @@||des.smartclip.net/ads?type=$domain=spiele.rtl.de
+@@||detectadblock.com/*.js$~third-party
 @@||developpez.com/show_i.php?$~image
 @@||diariodenavarra.es/MODULOS/global/publico/interfaces/web/dn/img/dn_plus.png?v=*&trackingserver=trackserver&adserver=adserver
 @@||dieblaue24.com^$generichide
@@ -1343,6 +1345,7 @@
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=ronorp.net
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub$domain=fuucdayo.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js^$domain=ligainsider.de
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js|$domain=textstudio.com
 @@||pagead2.googlesyndication.com/pagead/js/r*/show_ads_impl.js$domain=autobild.de
 @@||pagead2.googlesyndication.com/pagead/osd.js$domain=www.heise.de
 @@||pagead2.googlesyndication.com/pagead/osd.js^$domain=heise.de
@@ -6158,7 +6161,9 @@ niederlausitz-aktuell.de##.three-banner-ad
 niederlausitz-aktuell.de##a[href^="http://b2b.hyperworx.de/www/delivery/ck.php"]
 niederschlagsradar.de,50plus.de,jetztspielen.ws,deavita.com,n-land.de,prospektangebote.de,bonedo.de,mallorcamagazin.com,tageskarte.io,piste.de,ruhrnachrichten.de,spielspiele.de,1001spiele.at,bundesliga.de,lbb.de##.banner
 nikos-weinwelten.de##.ce-ad
+nius.de##.empty\:hidden
 nius.de##aside[aria-label="Werbung"]
+nius.de##div[data-ad-slot-id]
 nn.de##.modul:has(> div:only-child > div:only-child > div[id^="traffective-ad"])
 nn.de,nordbayern.de##.article__richtext div[style^="min-height:"]
 nn.de,nordbayern.de##div[style="min-height:290px"]
