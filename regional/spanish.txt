@@ -262,6 +262,7 @@ $third-party,script,domain=mangatigre.com
 @@.jpg#$domain=projetomotog.blogspot.com
 @@.js?ad=banner*_adsense_*.json$domain=pokyun.tv
 @@.js^$xmlhttprequest,domain=3xyaoi.com
+@@.js|$xmlhttprequest,domain=pornosubtitula2.com
 @@.m3u8$xmlhttprequest,domain=videos.memedeportes.com|videos.cuantarazon.com|videos.vistoenlasredes.com|videos.vrutal.com|videos.humorenserie.com
 @@.png#$domain=radiotormentamx.com
 @@/adjs.js$domain=bemad.es|cuatro.com|divinity.es|energytv.es|factoriadeficcion.com|mitele.es|mtmad.es|telecinco.es
@@ -708,7 +709,6 @@ $third-party,script,domain=mangatigre.com
 @@||radiotormentamx.com/images/*.jpg#
 @@||radiotormentamx.com^$generichide
 @@||radsport-news.com/ad/adframe.js
-@@||rangerboard.com/js/*.js
 @@||rangerboard.com^$generichide
 @@||resenhasglobais.com^$generichide
 @@||richmond.com^$generichide
@@ -857,7 +857,6 @@ $third-party,script,domain=mangatigre.com
 @@||yorkshirepost.co.uk^$generichide
 @@||yoututosjeff.es^$generichide
 @@||zeit.de^$generichide
-@@||zertalious.xyz/admitad.js
 @@||zu.gnomicmaness.com/rjcpS3xjZCcFADq5/113706$script,domain=sussytoons.*
 @@||zx-pk.ru/abp/adblock_detector.js
 _fullbanner_balanca_
@@ -3505,7 +3504,9 @@ mundoconectado.com.br,canaldopet.ig.com.br,tempo.pt,lasestrellas.tv,auto10.com,a
 mundodaeletrica.com.br##.ad-container-two-squares
 mundodaeletrica.com.br##div[id][class]:has(> iframe[id^="google_ads"])
 mundodaeletrica.com.br##div[id][class]:has(> ins.adsbygoogle)
+mundodeportivo.com##.ads-box
 mundodeportivo.com##.ads-sticky
+mundodeportivo.com##.irr-container
 mundodeportivo.com#%#//scriptlet('adjust-setTimeout', 'e(!0)', '*', '0.001')
 mundodeportivo.com#?#li > ul > li.module-box:has(> div.modulo-container > span.ad-unit)
 mundodevalor.me#%#//scriptlet('abort-on-property-read', 'possivelAdblockDetectado')
@@ -4038,6 +4039,10 @@ pornolandia.xxx#?#a[href^="https://www.pornolandia.xxx/webmaster/ref/"]:upward(1
 pornolargo.com##.footer-margin
 pornolargo.com##.network
 pornosubesp.com##.articles > article:has(> div.epcl-banner)
+pornosubtitula2.com#%#//scriptlet('abort-on-stack-trace', 'document.createElement', 'checkAdBlocker')
+pornosubtitula2.com#%#//scriptlet('prevent-addEventListener', '/detect/', '')
+pornosubtitula2.com#%#//scriptlet('set-constant', '__sub2HandleAabcDetection', 'undefined')
+pornosubtitula2.com#%#//scriptlet('set-constant', '__wpstPool', 'undefined')
 pornox.gratis##.publi-banner
 portafolio.co##.col1:has(> .articulo__pauta)
 portafolio.co##.gpt-slot-satelite-container
@@ -5361,6 +5366,7 @@ zubby.com##.recommended-widget
 ||d1r08wok4169a5.cloudfront.net/gpt-ad/*/public/js/main.min.js
 ||d2dvq461rdwooi.cloudfront.net/*/interna/spaces.js
 ||d31u1w5651ly23.cloudfront.net/media/media-$domain=valenciaplaza.com
+||dai.grupogodo.com/md/adloader.js
 ||dailymotion.com/embed/video/$domain=adshort.co|porygonsubs.com
 ||darkmahou.io/wp-content/plugins/darkmahou-anti-adblock/
 ||dbsullca.com/storage/promo-modal/
