@@ -2878,6 +2878,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /remote-weblab-triggers/*
 /renderTimingPixel.
 /replay?ddsource=
+/report-error?msg=
 /reportData/nm.gif?
 /report_ga_events/*
 /report_visit.php
@@ -3072,6 +3073,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -5794,6 +5796,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||uim.tifbs.net/js/$script,domain=web.de
 @@||uiz.io/links/popad$popup
 @@||ukw.jp^*/?cbk=$script,domain=system5.jp
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 @@||unifi.com.my/*/gtm.js$script,1p
 @@||universal-sci.com/detroitchicago/minneapolis.js$script,1p
 @@||universal-sci.com/detroitchicago/rochester.js$script,1p
@@ -6080,6 +6083,7 @@ dailystar.co.uk,mirror.co.uk##+js(no-xhr-if, cmp.inmobi.com/geoip)
 damndelicious.net##+js(set, Object.prototype._adsDisabled, true)
 damndelicious.net##+js(trusted-replace-argument, Object.defineProperty, 1, json:"_adsEnabled", condition, _adsDisabled)
 danslescoulisses.com##+js(remove-cookie, /^_pubcid/, when, scroll keydown)
+danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 dark-gaming.com##+js(no-xhr-if, lr-ingest.io)
 darntough.com##+js(remove-cookie, /ph_phc|remark_lead/, when, scroll keydown)
 darntough.com##+js(set-local-storage-item, remark_lead, $remove$)
@@ -6308,7 +6312,6 @@ kcra.com,wcvb.com##+js(set, google.ima.settings.setDisableFlashAds, noopFunc)
 kick.com##+js(no-fetch-if, litix.io)
 kick.com##+js(nostif, _startBeaconSending)
 kicker.de##+js(set, initializeslideshow, noopFunc)
-kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
 kimbino.bg,kimbino.ro##+js(remove-cookie, kim-tracker-uid)
 kino.de##+js(set, adex, {})
 kino.de##+js(set, adex.getAdexUser, noopFunc)
@@ -12774,6 +12777,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||analytics.homebank.ro^
 ||analytics.homes.com^
 ||analytics.hottopic.com^
+||analytics.iatitools.com^
 ||analytics.id.amazongames.com^
 ||analytics.idfnet.net^
 ||analytics.ifanrusercontent.com^
@@ -13448,6 +13452,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||apigw.scmp.com/pwa-v2-unleash-proxy/proxy/client/metrics
 ||apilog-web.acfun.cn^
 ||apis.4bn.xyz^
+||apis.roblox.com/beacon-api/v1/measurements
 ||apisensor.actonservice.com^
 ||apitiny.net^
 ||apiwmda.58.com.cn^
@@ -15543,6 +15548,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||bentengine.com^
 ||bento.agoda.com^
 ||bentonow.com^$third-party
+||benzinga.com/www/data_collector
 ||beoecomapim.bang-olufsen.com^
 ||beoofo.pairs.lv^
 ||bepartof.wechain.eu^
@@ -17156,6 +17162,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||chartsurfer.de/uscoll.php?
 ||chase.com/apps/services/clientBeacon.html
 ||chat.deepseek.com/api/v0/telemetry
+||chat.deepseek.com/static/fp.min.js
 ||chat.forddirectdealers.com^
 ||chat.groq.com/global_stats
 ||chat.vica.gov.sg/api/v1/unleash/proxy/client/metrics
@@ -17176,6 +17183,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||checkout.arukereso.hu^$ping
 ||checkout.com/logger/
 ||checkout.com/logging
+||checkout.tabby.ai/dp-event-collector/
 ||checkpointcharlie.heizung.de^
 ||checkreferrer.io^$third-party
 ||checkru.net^$third-party
@@ -23587,7 +23595,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fiduciaryfirst.actonservice.com^
 ||fieldconfig.com^
 ||fight.offtherecord.com^
-||figma.com/api/figment-proxy/
+||figma.com/api/figment-proxy/monitor
+||figma.com/api/figment-proxy/user-support?
 ||figma.com/api/web_logger/
 ||figpii.com^$third-party
 ||figsprotein.com^
@@ -25011,6 +25020,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||gmetrics.getbeamer.com^
 ||gml-grp.com^*&affid=$subdocument,third-party
 ||gmmhlk.techstar.ro^
+||gmn.gloo.com^
 ||gmnameplate.actonservice.com^
 ||gmo-cybersecurity.com/siteseal/$third-party
 ||gmodmp.jp^$third-party
@@ -26478,6 +26488,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||host11.traffic-builders.com^
 ||hostchutney.com^
 ||hostcontent.live^$third-party
+||hostelworld.com/metrics/
 ||hostingcloud.*^$3p
 ||hostingcloud.party
 ||hostinger.com/api-proxy/api/sentry/
@@ -26599,6 +26610,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||hub.firestonecompleteautocare.com^
 ||hub.hubfinancial.com^
 ||hub.hubinternational.com^
+||hub2.eldorado.gg^
 ||hubcapcafe.net^
 ||hubdigitalads.com^$third-party
 ||hubert.branch.rocks^
@@ -30969,6 +30981,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||linkifier.com^$third-party
 ||linking.venueapp-system.com^
 ||linklog.tiagorangel.com/api/script.js
+||linkmil.com^
 ||linkort.insights.md^
 ||linkortdev.insights.md^
 ||linkprod.sprive.com^
@@ -35871,6 +35884,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mindtake.com^$third-party
 ||mindwerk.net/zaehlpixel.php?
 ||mine.nahnoji.cz^
+||minedcoins.com^
 ||mineinvoice.com^
 ||minerad.com^
 ||minero-proxy-*.sh^$third-party
@@ -36379,6 +36393,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mugapi.lazzarionline.com^
 ||muhttw.spotlightstores.com^
 ||mujjrh.stylenanda.com^
+||muleoutlaw.com^
 ||multicounter.de^$third-party
 ||multimedia.netplusentremont.ch^
 ||multiup.us/cdn-cgi/trace
@@ -40509,6 +40524,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||raygun.io/events?
 ||raygun.io/ping?
 ||rayn.io/contextual_targeting
+||razi.sa/_app/e/api/s/track
 ||razorpay.com/build/analytics-sdk/
 ||razorpay.com/build/razor-analytics/
 ||razorpay.com/v1/track
@@ -40836,6 +40852,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||remixslot.com^
 ||remnkv.doda.jp^
 ||remote.carte-gr.total.fr^
+||remoterange.com^
 ||removeads.workers.dev^
 ||remp-beam.golem.de^
 ||remp.nv.ua^
@@ -51963,6 +51980,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||thebicyclehut.com^
 ||thebigvan.com^
 ||theblock.co/api/analytics
+||theblock.co/metrics/
 ||thebookseller.com/AfoSiteAnalysis/
 ||thebrainybulb.com^
 ||thecea.actonservice.com^
@@ -55686,6 +55704,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||u.audi-pureprotection.com^
 ||u.fordprotectplans.com^
 ||u.getgoose.com^
+||u.hwstatic.com/hw/hotjar/
 ||u.landing.ni.com^
 ||u.salony.com^
 ||u.strike.bz^
@@ -57844,6 +57863,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||weltbild.de/tracking/
 ||wemqip.misli.com^
 ||wenku.baidu.com/tongji/
+||wentasunder.com^
 ||weoccn.bonito.pl^
 ||wepany.tripbeat.com^
 ||werkenntdenbesten.de/js/tracking.

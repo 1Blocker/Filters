@@ -1015,6 +1015,7 @@ $script,third-party,domain=lafa-site.com
 /display_ads.
 /dontblockthis/*
 /embed_code/*/goclick?t=*&ref=
+/endpoints/materials/otvetai/*
 /esh-kichum.js
 /event.ng
 /files/baner*.jpg
@@ -1301,6 +1302,7 @@ $script,third-party,domain=lafa-site.com
 /wp-content/plugins/bbq/*$domain=fazaa.ru|ipadstory.ru
 /wp-content/plugins/deadblocker/*
 /wp-content/plugins/incognito_dectector/*/incognito-detector.
+/wp-content/plugins/kinobalancer/assets/front/*/otvetai*.mp4^$media
 /wp-content/plugins/simple-adblock-notice/*
 /xap.ru/*$script
 /yandexRtb.js$domain=russia-tv.online
@@ -2649,7 +2651,6 @@ $script,third-party,domain=lafa-site.com
 @@||yandex.ru/ads/meta/*?target-ref=$domain=rr4farmtrof.com
 @@||yandex.ru/ads/system/adsdk.js$domain=player2.anitype.fun
 @@||yandex.ru/ads/system/ap-loader.js$domain=rr4farmtrof.com
-@@||yandex.ru/ads/system/context.js$domain=questtime.net
 @@||yandex.ru/ads/system/context.js$xmlhttprequest,domain=fishki.net
 @@||yandex.ru/ads/system/header-bidding.js$domain=irkutskmedia.ru
 @@||yandex.ru/wy/rss.xml$document
@@ -5475,6 +5476,7 @@ freetp.org##div[id^="news-id-"] > p[style="text-align: center;"] a[target="_blan
 freshkino.com,glavpost.com,nashaplaneta.su##a[href^="http://actionteaser.ru"]
 friday.ru##div[class="rc"][style$="display: block;"]
 friends10.ru##.center_b
+front-lordfilm.cfd,krasavchik-lordfilms.ru#%#//scriptlet('set-constant', 'otvetaiAd', 'false')
 furfur.me##.banner-centering-wrap
 futbik.net###sidebar > div[style^="width:300px; height:400px;"]
 fxstreet.ru.com#$#.fxs_prestitial-window-block { display: none!important; }
@@ -7150,7 +7152,6 @@ kp.ua,ukrrudprom.com,bezformata.com,progorodsamara.ru,sputniknews.ru,i2hard.ru,a
 kraj.by##.mainpage_banner
 krapka.rv.ua##img[width="1068"][height="150"]
 krapka.rv.ua##img[width="696"][height="172"]
-krasavchik-lordfilms.ru#%#//scriptlet('set-constant', 'otvetaiAd', 'false')
 krasgmu.net##td[style="vertical-align:top;width:300px!important;min-width:300px!important;"]
 krasnodarmedia.su,magadanmedia.ru,eaomedia.ru,ussurmedia.ru,primamedia.ru##.s-banner
 krasnoyarskmedia.ru,intuit.ru##div[id^="lx_"]
@@ -9443,10 +9444,11 @@ pikabu.ru##.popup_animation
 pikabu.ru##.promo-button
 pikabu.ru##.sidebar-block_placeholder
 pikabu.ru##.sidebar__inner > div.sidebar-block_half
-pikabu.ru##.stories-feed__container > article[data-story-id]:has(> div.story__main > header > div.story__labels > a.story__sponsor)
+pikabu.ru##.stories-feed__container > article[data-story-id]:has(> div.story__main > header > div.story__labels a:is(.story__sponsor, .story-label))
 pikabu.ru##header > a[href^="https://ads.adfox.ru/"]
 pikabu.ru#%#//scriptlet('abort-on-property-write', 'Ya')
 pikabu.ru#%#//scriptlet('set-constant', 'Object.prototype.renderTo', 'undefined')
+pikabu.ru#%#//scriptlet('trusted-suppress-native-method', 'Object.defineProperty', ' |"renderTo"', 'prevent')
 piknad.ru##table[width="739"][bgcolor="#FFffff"]
 pikuco.ru##.partners-ban__wrap
 pikuco.ru##div[class^="flocktory-block"]
@@ -12021,7 +12023,7 @@ translate.ru###rightAdvBlock
 translate.ru##.mddlAdvBlock
 translate.yandex.*###dstCarouselSection:has(> div > a[target="_blank"])
 translate.yandex.*###sidebar-direct
-translate.yandex.ru##.side-block > div[id]:not([class]):has(> div[class]:not([id]) button[aria-label="Скрыть рекламу"])
+translate.yandex.ru##.page-content-wrapper + div[class*="-block"]:has(> div[id] button[aria-label="Скрыть рекламу"])
 transport.md##a[href^="/banner_sys/"]
 transportspb.com###Top_Desc_billboard
 transportspb.com##.inner_route_social
@@ -15729,8 +15731,6 @@ zz.te.ua##div[class^="advads"]
 ||kputjp.com^
 ||kraj.by/banners/
 ||krapka.rv.ua/wp-content/uploads/2017/03/smajlyk.jpg
-||krasavchik-lordfilms.ru/endpoints/materials/otvetai/
-||krasavchik-lordfilms.ru/wp-content/plugins/kinobalancer/assets/front/vdeos/otvetai*.mp4^$media
 ||krasisa.info^$third-party
 ||krasnomaga.link^
 ||kreditnews.ify.ru/res/shared/banners/
@@ -18139,6 +18139,7 @@ zz.te.ua##div[class^="advads"]
 ||yandex.ru./ads/system/adsdk.js
 ||yandex.ru/ads/adfox/
 ||yandex.ru/ads/meta/
+||yandex.ru/ads/system/context.js$domain=translate.yandex.ru
 ||yandex.ru/retail/system/retailMedia.js$domain=apteka-april.ru
 ||yangteacher.ru/*.php?img
 ||yangteacher.ru/undefined.png

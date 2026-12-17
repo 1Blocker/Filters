@@ -1336,7 +1336,6 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||yamiisoku.com/wp-includes/js/mediaelement/renderers/vimeo.min.js
 @@||yamiisoku.com/wp-includes/js/mediaelement/wp-mediaelement.min.js
 @@||yamiisoku.com/wp-includes/js/wp-emoji-release.min.js
-@@||yandex.ru/ads/system/context.js$domain=rg.ru
 @@||yandex.ru/ads/system/context.js$xmlhttprequest,domain=sdamgia.ru|rutube.ru
 @@||yandex.ru/ads/system/header-bidding.js$domain=rg.ru
 @@||yimg.jp/images/account/nuxt/activity/*/pages/access/ad/index.$script,stylesheet,domain=accounts.yahoo.co.jp
@@ -2143,6 +2142,7 @@ bcnretail.com##.detail_nextPrev + hr:has(+ .rectangleBanner)
 bcnretail.com##.p-article01-ad
 bcnretail.com##.recommend-list
 bcnretail.com##.rectangleBanner
+bcnretail.com##.textBanner
 bcnretail.com##.uz-ny
 bcnretail.com,smt.docomo.ne.jp,hitosara.com##div[id^="gooad"]
 be-my-slave.info,naporitansushi.com###ai_widget-9
@@ -7057,6 +7057,7 @@ mistory.jp##.footer > div[style=""]
 mitok.info##.entry_footer_ads
 mitok.info##.mybox-right-narrow
 mitok.info##div[style="min-height: 325px;"]
+mivatter.com#%#//scriptlet('json-prune', 'ads', 'ads.[].imageUrl')
 mixch.tv##.inner > div[class^="css-"]:has(> div.sponsored-link + ins.adsbygoogle)
 mixhost.jp###footer-widget-left
 mixi.jp##.COMMUNITY_bodyArea__subArea > .adBanner:first-child + .COMMUNITY_rightAreaBox
@@ -9217,7 +9218,7 @@ socialxup.com##a[target][href^="/"]
 socialxup.com##a[target][href^="https://socialxup.com/"]
 socialxup.com##aside *:has(> a:not([href*="/tools/"], [href*="/genre/"], [data-track^="sidebar_"]))
 socialxup.com##div[role="complementary"] > div > div > div:not(.flex)
-socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a))
+socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a[data-track-context]))
 socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
 socialxup.com##p:has(a[href*="xdepot.link"])
 socialxup.com#%#//scriptlet('prevent-window-open', '_blank')
