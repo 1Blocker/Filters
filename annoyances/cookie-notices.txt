@@ -18063,7 +18063,6 @@ autoride.cz,autoride.es,autoride.io,autoride.sk##+js(set-local-storage-item, coo
 autoritedelaconcurrence.fr,carrieres.groupegalerieslafayette.com,etudiant.gouv.fr,geneanet.org,groupeonepoint.com,immo-banques.fr,lingvanex.com,parcoursup.gouv.fr,pompes-direct.com##+js(trusted-click-element, button#tarteaucitronAllDenied2, ,1600)
 autos.suzuki.com.mx##+js(set-cookie, suzuki-accept-cookie, true)
 autosolar.es##.cookie-configuration
-autotrack.nl,myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,www.dpgmediagroup.com##+js(trusted-click-element, [id^="pg-"][id*="shadow"] >>> button#pg-accept-btn)
 autotrader.ca##+js(set-cookie, cbnr, 1)
 autotrader.co.za,speedtest.net##.notification-container
 autovandaag.nl##.bo-cb-bar
@@ -24319,7 +24318,8 @@ myoffers.smartbuy.hdfcbank.com##+js(set-local-storage-item, cookies_enabled, tru
 myorbit.id##[style="align-items: center; background-color: rgb(237, 245, 252); padding-top: 12px; padding-bottom: 12px; -webkit-box-align: center;"]
 mypensiontracker.co.uk,praxisplan.at##+js(set-cookie, complianceCookie, on)
 myplantin.com##.cookies_wrapper___zIeC
-myprivacy.dpgmediagroup.net##+js(set-cookie, dummy, 1, , reload, 1)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(aeld, click, /isTrusted.*stopImmediatePropagation/)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(trusted-click-element, body > div[id] >>> #pg-modal #pg-accept-btn)
 myqnapcloud.com##+js(set-cookie, user_agree_to_save, true)
 myqnapcloud.com##+js(trusted-set-cookie, cookie_setting, '{"functional":true,"analytic":false}')
 myrewardscoupons.dei.gr##div[class^="cookies_"]
