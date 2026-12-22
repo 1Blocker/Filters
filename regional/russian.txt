@@ -746,6 +746,7 @@ $script,third-party,domain=lafa-site.com
 .top/inc/angular.js
 .top/js/v1.2/script.min.js|$third-party
 .top/jsonp.php?b=*&ref=
+.torrentstream.*/get?_*=$script,xmlhttprequest,other,redirect=noopvast-3.0
 .tovarro.com^$third-party
 .tpm.pw^$third-party
 .trafmonster.
@@ -830,6 +831,8 @@ $script,third-party,domain=lafa-site.com
 /TeaserBlock.site.js
 /\.s\/src\/[a-z0-9]*.js/$domain=plasma.3dn.ru
 /\.ucoz\.[a-z]+\/\?[a-zA-Z0-9%]+$/$script,subdocument,~third-party,domain=ucoz.net|ucoz.org|ucoz.ru|ucoz.com|ucoz.ua
+/\/[a-z0-9]{28,32}\/.*\w$/$xmlhttprequest,third-party,domain=allohastream.com,redirect=noopvast-3.0
+/\/\d{3}$/$xmlhttprequest,redirect=nooptext,domain=rucelka.com
 /^https:\/\/[a-z]+\.[a-z]+\.com\/api-integration\/[a-z]+\?[a-z]+=[a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9][a-z-0-9]-/
 /^https:\/\/vveu.[a-z0-9]+\.[a-z]+\/.*\/[a-z0-9]+\.[a-z][a-z][a-z]$/$xmlhttprequest,other,media,third-party
 /^https:\/\/vveu.[a-z0-9]+\.[a-z]+\/.*\/[a-z0-9]+\.[a-z][a-z][a-z][?&]/$xmlhttprequest,other,media,third-party
@@ -1032,6 +1035,7 @@ $script,third-party,domain=lafa-site.com
 /front/js/vads.js$domain=sex-studentki.top|sex-studentki.guru|mult-porno.boo|sex-studentki.guru
 /gb.php?idb_=$domain=ek.ua|m.ua
 /get-pro/*?source=$script,xmlhttprequest,third-party
+/getCode?$xmlhttprequest,redirect=noopvast-3.0,important,domain=1tv.ru
 /getThumbs?uid=$third-party
 /get_top_banner.php
 /getad.aspx
@@ -1246,10 +1250,12 @@ $script,third-party,domain=lafa-site.com
 /strong/object.xml?*&mode=vast
 /style/branding.css
 /sun*_ajax.js|
+/sw_$redirect=nooptext,domain=antikeys.org,important
 /swf_banners/*
 /tG3a8U7s/?x37gWsOk=
 /tds/lib/script/cook.js.php?mycookies=1
 /templates/_ads/*
+/tghr.js$script,redirect=noopjs,domain=ruspornvideos.net
 /tizermoya.php
 /tizermoyad.php
 /tizers.
@@ -1280,6 +1286,7 @@ $script,third-party,domain=lafa-site.com
 /vast.$domain=vio.to
 /vast.php?partner_id=
 /vast/ad-rotator/*
+/vast^$xmlhttprequest,redirect=noopvast-3.0,important,domain=static.1tv.ru
 /vastad/*/manifest.xml
 /vastadv/*/manifest.xml
 /vendshow/*
@@ -1711,13 +1718,20 @@ $script,third-party,domain=lafa-site.com
 9tv.co.il#?#.content_group:has(> div#taboola-below-main-column-thumbnails)
 9tv.co.il,kriminal.tv,aktualno.ru,socportal.info##.content_banner
 ://*.*.biz/x2/$script,third-party
+://*.*.biz/xa/$redirect=nooptext,important
 ://*.*.biz/xa/$script
+://*.*.biz/xj/$redirect=nooptext,important
 ://*.*.biz/xj/$script
+://*.*.biz/xx?$redirect=nooptext,important
 ://*.*.biz/xx?$script
+://*.*.biz/xy/$redirect=nooptext,important
 ://*.*.biz/xy/$script
 ://*.*.com/init.js?$third-party
+://*.*.com/xj/$redirect=nooptext,important
 ://*.*.com/xj/$script
+://*.*.info/v/$redirect=nooptext,important
 ://*.*.info/v/$script
+://*.*.org/xx?*&clu=*&mb=$redirect=nooptext,important
 ://*.*.org/xx?*&clu=*&mb=$script
 ://*.*.xyz/v/$script
 ://*.*.xyz/vv/$script,third-party
@@ -1742,9 +1756,11 @@ $script,third-party,domain=lafa-site.com
 ://s.zmctrack.net^$websocket
 ://tds.$script
 ://v.*.com/vv/$script,third-party
+://v.*.info/v/$redirect=nooptext,important
 ://v.*.info/v/$script
 ://v.*.tv^$script,third-party
 ://vv.*.online/v/$script
+://vw.*.org/v/*_*_$redirect=nooptext,important
 ://vw.*.org/v/*_*_$script
 ://www.*.xyz/*?*&key=$popup,third-party
 ?bid=$domain=womanonly.ru
@@ -1765,10 +1781,12 @@ $script,third-party,domain=lafa-site.com
 @@.ngs.ru/advert/
 @@.queue*.vk.com/$document
 @@.ru/hdplayer/js/adblock.js$~third-party
+@@/(smi2.ru/data/js/|rackcdn.com/stf.js|mc.yandex.ru/metrika/watch.js|yastatic.net/share2/share.js|news.net.finam.ru/data/js/|yastatic.net/pcode/adfox/loader.js)/$domain=primamedia.ru
 @@/SidebarAds.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/ad.asp?$domain=digiseller.ru
 @@/ad_$domain=eu.battle.net
 @@/adclick/*$domain=loveradio.ru
+@@/adfox.asyn.code.ver3.js$domain=ntv.ru
 @@/ads-admin.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/adsgame.$domain=adsgame.pro
 @@/advert$domain=moe-online.ru
@@ -1777,7 +1795,11 @@ $script,third-party,domain=lafa-site.com
 @@/advertise/*$domain=101.ru
 @@/advertisement.js$domain=happy-hack.ru
 @@/banner.php$domain=creditural.ru
+@@/banner/*$domain=gametrix.ru
+@@/banner/*$domain=minstroy74.ru|zs74.ru
+@@/banners*swf$domain=infocentr.ru
 @@/clickheat.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
+@@/clickunder.js$domain=happy-hack.ru
 @@/clickunder.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/content/aoAdDetect.js
 @@/crossdomain.xml$domain=megogo.net
@@ -1804,6 +1826,7 @@ $script,third-party,domain=lafa-site.com
 @@/pop-under.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/pop_ad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/pop_ads.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
+@@/popunder.js$domain=happy-hack.ru
 @@/popunder.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/prerollad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
 @@/printad.js$~third-party,domain=game4you.top|rustorka.com|rustorka.net|rustorkacom.lib|naylo.top|monna2.top|zannn.top|innal.top|apad2.top
@@ -1821,6 +1844,7 @@ $script,third-party,domain=lafa-site.com
 @@/wp-content/themes/*/match-center.php?*.gif$subdocument
 @@/wp-content/themes/wp-mason/static/js/ads.js$~third-party
 @@://s.zmctrack.net/z|$xmlhttprequest,third-party
+@@://vk.com/ads$document,~third-party
 @@://vk.com/exchange$document
 @@adfox.ru/$domain=ozon.ru
 @@banner$domain=xtremetop100.com,image,third-party
@@ -1829,6 +1853,7 @@ $script,third-party,domain=lafa-site.com
 @@||003.ru/?level=liger&ajax=$document
 @@||1-ps.googleusercontent.com/hk/$domain=5.ua
 @@||10.com.au/static/ads.js
+@@||101.ru/api/outreach/vast/$domain=101.ru
 @@||10play.com.au/static/ads.js
 @@||1plus1.video/static/pubads.ad^
 @@||1point3acres.com^$generichide
@@ -1851,6 +1876,7 @@ $script,third-party,domain=lafa-site.com
 @@||abo.ua/*ajax=$document
 @@||acdn.adnxs.com/ast/static/*/ast.js$domain=outlook.live.com
 @@||ad-delivery.net/px.gif?ch=1&*&adslot=$domain=nwdb.info|ygoprodeck.com
+@@||ad.apps.fm^
 @@||ad.edugram.com/assets/img/partners/promo/*/button_$domain=math.semestr.ru
 @@||ad.mail.ru/adp/?_SITEZONE=$domain=mail.ru
 @@||ad.mail.ru/adq/?callback=mailruEnabled$domain=ok.ru
@@ -1858,13 +1884,16 @@ $script,third-party,domain=lafa-site.com
 @@||ad.mail.ru/static/admanhtml/rbadman-html5.min.js$domain=dzen.ru
 @@||ad.mail.ru/vast/$domain=khl.ru
 @@||ad.mail.ru/vp/*?content_id=*&duration=*&mm_catid=$domain=my.mail.ru
+@@||ad.mail.ru^$domain=wf.mail.ru
 @@||ad.moe.video/vast$domain=anidubonline.com
 @@||ad.rambler.ru/crossdomain.xml
 @@||ad.turn.com/crossdomain.xml
 @@||adbetnet.advertserve.com/servlet/vast*/zone?zid=$domain=lostfilm-online.ru
 @@||adbetnet.advertserve.com/servlet/vast3/zone?zid=$domain=xittv.net
 @@||adfox.ru/crossdomain.xml
+@@||adfox.ru^$domain=ntv.ru
 @@||adman.com^$domain=adman.com
+@@||admin*.planeta.ru^$document
 @@||admin.mdclinica.ru/svelte-static/images/
 @@||adrcdn.com/ads/PG_Russia/*/gpmd_noclose.xml$domain=smotri.com
 @@||adriver.ru/crossdomain.xml
@@ -1890,6 +1919,7 @@ $script,third-party,domain=lafa-site.com
 @@||ads2.bid^$domain=ads2.bid
 @@||adservice.google.*/adsid/integrator.js$domain=m.rp5.ru|m.rp5.by|m.rp5.kz|m.rp5.co.uk|rp5.md
 @@||adservice.google.com/adsid/integrator.js$domain=vuzlit.com|vuzlit.ru|studwood.net|bstudy.net|studbooks.net
+@@||adskeeper.co.uk^$domain=bravedown.com
 @@||adtelligent.com/vmap?$domain=changeua.com|vringe.com
 @@||adult-images.ru^$generichide
 @@||adv.informika.ru^$popup,domain=edu.ru
@@ -1945,12 +1975,16 @@ $script,third-party,domain=lafa-site.com
 @@||avito.ru/reklama
 @@||avtozvuk.ua/banners/
 @@||awaps.yandex.net/*.js$domain=lentv24.ru
+@@||awaps.yandex.net^$domain=market.yandex.by|market.yandex.com|market.yandex.kz|market.yandex.ru|disk.yandex.ru|yadi.sk
+@@||awaps.yandex.ru^$domain=market.yandex.by|market.yandex.com|market.yandex.kz|market.yandex.ru|disk.yandex.ru
 @@||b-port.com/mediafiles/banners/another/4power.gif
 @@||b.adbox.lv/bxlib/js/loader.js$domain=inbox.lt|inbox.lv
 @@||babiato.co^$generichide
 @@||baby.ru^$generichide
+@@||banner.profile.ru/www/images/$~third-party,document
 @@||banners.adfox.ru^$domain=mos.ru
 @@||bcrams.com/common/templates/dfp/
+@@||begun.ru^$domain=eda.ru
 @@||bikeperfect.com^$generichide
 @@||billing.ngs.ru
 @@||blackboard.hillsdale.edu/branding/
@@ -1998,6 +2032,7 @@ $script,third-party,domain=lafa-site.com
 @@||cidian.ru^$generichide
 @@||cinemaxx.de/assets/js/adblock_detection/adsense.js
 @@||click.alfabank.ru^$genericblock,generichide
+@@||cmp.uniconsent.com^$domain=photopea.com
 @@||cmzap.ru/netcat_files/*/300x250/$image
 @@||coinmarketcap.com^$domain=clona.ru
 @@||components2.corriereobjects.it/rcs_data-tracking/*/distro/openx/corriere/openx_async.js
@@ -2023,6 +2058,8 @@ $script,third-party,domain=lafa-site.com
 @@||developpez.com/show_i.php?$~image
 @@||devimages.apple.com.edgekey.net/app-store/marketing/guidelines/$domain=apple.com
 @@||diariodenavarra.es/MODULOS/global/publico/interfaces/web/dn/img/dn_plus.png?v=*&trackingserver=trackserver&adserver=adserver
+@@||direct.yandex.$domain=direct.yandex.by|direct.yandex.kz|direct.yandex.ru,document,~third-party
+@@||direct.yandex.ru$document,~third-party
 @@||dl-protect.link/adsc.js
 @@||dl.gamecopyworld.com/-ads.js
 @@||dl2kq.de^$generichide
@@ -2034,6 +2071,7 @@ $script,third-party,domain=lafa-site.com
 @@||donforum.net^$generichide
 @@||dongknows.com^$generichide
 @@||dou165.my1.ru^$domain=dou165.my1.ru
+@@||doubleclick.net/*LAMODA.RU$document
 @@||downsub.com/js/showAds.js
 @@||drtechno.ru/drtechno_banner.swf
 @@||druckerchannel.de/werbung/ads.js
@@ -2098,6 +2136,7 @@ $script,third-party,domain=lafa-site.com
 @@||galaxy.mobstudio.ru$document
 @@||galaxy2.mobstudio.ru$document
 @@||game.playdots.ru/ajax$document
+@@||game.playdots.ru/index/getGamesAndGamers^$document
 @@||gamer.ru/alarmalarm/uploads/src/*/banner.jpg
 @@||gatop.ru/banner.php$domain=mmovote.ru
 @@||gaua.hit.gemius.pl/gemiuslib.js$domain=1plus1.video|1plus1.ua
@@ -2105,6 +2144,7 @@ $script,third-party,domain=lafa-site.com
 @@||gazprom-neft.ru/images/tizers/
 @@||geo-service.adtelligent.com^|$domain=ictv.ua
 @@||geo.de^$generichide
+@@||geoapteka.com.ua/search/getTabsAndFilter$document
 @@||get.optad360.io/sf/*/plugin.min.js$domain=debilizator.tv
 @@||gfinityesports.com/js/googleadsense.js
 @@||gibdd.ru^$document
@@ -2115,7 +2155,11 @@ $script,third-party,domain=lafa-site.com
 @@||goodgame.ru/ajax/*$domain=goodgame.ru
 @@||goodgame.ru/payments/
 @@||google-analytics.com$domain=allsoft.ru
+@@||google-analytics.com/analytics.js$domain=webupd8.org
+@@||google-analytics.com/analytics.js$domain=winestyle.ru
 @@||google-analytics.com/plugins/$domain=winestyle.ru
+@@||google-analytics.com^$domain=molodejj.tv
+@@||googleads.g.doubleclick.net/pagead/ads$domain=next-episode.net
 @@||googleads.g.doubleclick.net/pagead/html/*/zrt_lookup.html$domain=tipsmake.com
 @@||googleads.g.doubleclick.net/pagead/id?slf_rd=1$domain=texture-packs.com
 @@||googleads.g.doubleclick.net/pagead/id|$domain=texture-packs.com
@@ -2130,6 +2174,9 @@ $script,third-party,domain=lafa-site.com
 @@||googleadservices.com/pagead/conversion_async.js$domain=knowledgecity.com
 @@||googlesyndication.com/|$xmlhttprequest,domain=bypass.city
 @@||googletagmanager.com/gtag/js?id=$domain=thehouseofportable.com
+@@||googletagservices.com/dcm/dcmads.js$domain=snopes.com
+@@||googletagservices.com/tag/js/gpt.js$domain=globe.adsbexchange.com|hostednovel.com|getemoji.com|concertarchives.org|mouse-sensitivity.com|thisisanfield.com|titantv.com|baeldung.com|creaders.net|virtualpiano.net|phoronix.com|androidheadlines.com|myabandonware.com|gamerescape.com|knowt.com|lse.co.uk|thenation.com|smithsonianmag.com|flightconnections.com|adsoftheworld.com|camelcamelcamel.com|emojipedia.org|boingboing.net|flightaware.com|pc-builds.com|fragrantica.*|newrepublic.com|wenxuecity.com|aerowitter.com|aerolla.net|box.live|neowin.net|online-python.com|forums.hfboards.com|latribuna.hn|flightsim.to|vsco.co|baseball-reference.com|onlineradiobox.com|tapology.com|u.gg
+@@||googletagservices.com/tag/js/gpt.js$domain=hardware.info|hdblog.it|hdmotori.it
 @@||gosuslugi.ru/pgu/content/
 @@||gpm-digital.com$domain=tvigle.ru
 @@||green-way.com.ua/themes/greenway/assets/javascript/ads.js
@@ -2227,6 +2274,7 @@ $script,third-party,domain=lafa-site.com
 @@||liveonsat.com/wp-banners.js
 @@||livescience.com^$generichide
 @@||lizaalert.org/js/pop.js
+@@||loadercdn.com^
 @@||login.mediafort.ru/oauth/
 @@||login.vk.com$document
 @@||lordz.io/ads.js
@@ -2248,6 +2296,7 @@ $script,third-party,domain=lafa-site.com
 @@||maps.googleapis.com^$domain=sinoptik.ua
 @@||marca.com^$generichide
 @@||mariinsky.ru/images/
+@@||market-click2.yandex.ru/redir/$urlblock
 @@||matchtv.ru^$generichide
 @@||math.semestr.ru^$generichide
 @@||mchs.gov.ru^$document
@@ -2327,6 +2376,8 @@ $script,third-party,domain=lafa-site.com
 @@||out.pladform.ru/getVast$domain=showjet.ru
 @@||outschool.com^$generichide
 @@||overclockers.ru/static/js/app-pip.js$domain=overclockers.ru,important
+@@||overclockers.ru/static/js/app-pip.js$domain=overclockers.ru|~forums.overclockers.ru,important
+@@||overclockers.ru/webservice/getPipPlace?pipId=1$domain=overclockers.ru|~forums.overclockers.ru
 @@||pagead2.googlesyndication.com/getconfig/sodar?sv=$domain=tipsmake.com
 @@||pagead2.googlesyndication.com/pagead/$domain=mtgcardsmith.com
 @@||pagead2.googlesyndication.com/pagead/js/$domain=mintmanga.com
@@ -2430,6 +2481,9 @@ $script,third-party,domain=lafa-site.com
 @@||roshen.com/img/
 @@||rosneft.ru/banners/banner_
 @@||rosseti.ru/bitrix/components/rugrids/advertising.banners/
+@@||rotor.overclockers.ru/www/delivery/asyncjs.php|$domain=overclockers.ru|~forums.overclockers.ru
+@@||rotor.overclockers.ru/www/delivery/asyncspc.php?zones=*feed_the_cat$domain=overclockers.ru|~forums.overclockers.ru
+@@||rotor.overclockers.ru/www/delivery/asyncspc.php|$domain=overclockers.ru|~forums.overclockers.ru
 @@||rp5.by^$generichide
 @@||rp5.kz^$generichide
 @@||rp5.md^$generichide
@@ -2459,6 +2513,7 @@ $script,third-party,domain=lafa-site.com
 @@||screenpost.ru^$generichide
 @@||sdamgia.ru^$generichide
 @@||search-module.s3.us-east-2.amazonaws.com/pubs/trib/adblockdetect.js
+@@||securepubads.g.doubleclick.net/gampad/ads$domain=eda.ua
 @@||securepubads.g.doubleclick.net/gampad/ads?$domain=rbc.ru
 @@||securepubads.g.doubleclick.net/gampad/ads?gdfp_req=1$domain=price.ua
 @@||securepubads.g.doubleclick.net/gampad/ads?pvsid=$domain=aternos.org
@@ -2526,6 +2581,7 @@ $script,third-party,domain=lafa-site.com
 @@||static.ig-store.ru/ads/$image,domain=ig-store.ru
 @@||static.irk.ru/static/js/apps-js/adv/*.js
 @@||static.ngs.ru^$domain=e1.ru
+@@||static.planeta.ru/*/templateFileJsp$document
 @@||static.pushsquare.com/javascript/popunder2.js
 @@||static.shopotam.ru/ad_dir/advert.js
 @@||static.vertamedia.com/static/jsvpaid.js$domain=stb.ua|novy.tv|ictv.ua|teleportal.ua
@@ -2647,12 +2703,32 @@ $script,third-party,domain=lafa-site.com
 @@||xataka.com^$generichide
 @@||xporn.in^$domain=tre.zorox.sex|sez.vporno.video
 @@||xserver.a-real.ru.images.1c-bitrix-cdn.ru/bitrix/templates/xserver_main/images/adv_
+@@||yakitoriya.ru^$document,~third-party
 @@||yandex-team.ru^$document
 @@||yandex.ru/adddata/$document
 @@||yandex.ru/ads/$domain=anidubonline.com
 @@||yandex.ru/ads/meta/*?target-ref=$domain=rr4farmtrof.com
 @@||yandex.ru/ads/system/adsdk.js$domain=player2.anitype.fun
 @@||yandex.ru/ads/system/ap-loader.js$domain=rr4farmtrof.com
+@@||yandex.ru/ads/system/context.js$domain=5.viptorpro.com
+@@||yandex.ru/ads/system/context.js$domain=dtf.ru
+@@||yandex.ru/ads/system/context.js$domain=forum.ixbt.com
+@@||yandex.ru/ads/system/context.js$domain=iphones.ru
+@@||yandex.ru/ads/system/context.js$domain=metasirus.su
+@@||yandex.ru/ads/system/context.js$domain=profile.ru
+@@||yandex.ru/ads/system/context.js$domain=questtime.net
+@@||yandex.ru/ads/system/context.js$domain=reshuolymp.ru
+@@||yandex.ru/ads/system/context.js$domain=rg.ru
+@@||yandex.ru/ads/system/context.js$domain=rr4farmtrof.com
+@@||yandex.ru/ads/system/context.js$domain=russia-tv.online
+@@||yandex.ru/ads/system/context.js$domain=rutube.ru
+@@||yandex.ru/ads/system/context.js$domain=shadowcore.ru
+@@||yandex.ru/ads/system/context.js$domain=tnt-online.ru
+@@||yandex.ru/ads/system/context.js$domain=tragtorr.in
+@@||yandex.ru/ads/system/context.js$domain=trychatgpt.ru
+@@||yandex.ru/ads/system/context.js$domain=tvzvezda.ru
+@@||yandex.ru/ads/system/context.js$domain=umagazine.ru
+@@||yandex.ru/ads/system/context.js$domain=videoredaktor.ru
 @@||yandex.ru/ads/system/context.js$xmlhttprequest,domain=fishki.net
 @@||yandex.ru/ads/system/header-bidding.js$domain=irkutskmedia.ru
 @@||yandex.ru/wy/rss.xml$document
@@ -2661,6 +2737,28 @@ $script,third-party,domain=lafa-site.com
 @@||yastatic.net/awaps-ad-sdk-js/1_0/adsdk.js$domain=smotretonline.ru
 @@||yastatic.net/market-export/
 @@||yastatic.net/partner-code-bundles/*.js^$domain=rr4farmtrof.com
+@@||yastatic.net/pcode/adfox/header-bidding.js$domain=drive2.ru
+@@||yastatic.net/pcode/adfox/header-bidding.js$domain=vokrug.tv
+@@||yastatic.net/pcode/adfox/loader.js$domain=1prime.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=dni.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=drive2.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=fireman.club
+@@||yastatic.net/pcode/adfox/loader.js$domain=igromania.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=iz.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=kanobu.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=makler.md
+@@||yastatic.net/pcode/adfox/loader.js$domain=matchtv.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=mos.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=nashe.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=properm.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=ren.tv
+@@||yastatic.net/pcode/adfox/loader.js$domain=sncmedia.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=stylenews.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=umagazine.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=vesti.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=video.khl.ru
+@@||yastatic.net/pcode/adfox/loader.js$domain=vokrug.tv
+@@||yastatic.net/pcode/adfox/loader.js$domain=vseinstrumenti.ru
 @@||yastatic.net/vas-bundles/*/loader.bundle.js$domain=rutube.ru
 @@||yorkshirepost.co.uk^$generichide
 @@||zakupki.gov.ru^$document
@@ -2669,6 +2767,10 @@ $script,third-party,domain=lafa-site.com
 @@||zeit.de^$generichide
 @@||zviazda.by/sites/default/files/styles/300x250/public/
 @@||zx-pk.ru/abp/adblock_detector.js
+@@||жкхнсо.рф^$document
+@@||кутята.рф/media/adv/
+@@||пышмаинфо.рф/templates/pishmainfo/images/ads/
+@@||теплорасчет.рф/advertisement.js
 ^clickunder=
 _120_600
 _120x600
@@ -3007,6 +3109,7 @@ anekdot.ru##.promo_bottom
 anekdot.ru##div[id^="krt-"]
 anews.com##.ad-container-wrapper_mobile
 angrycitizen.ru##.dg-adv-header
+ani5.top,ani7.top,jut-su.online#%#//scriptlet('google-ima3')
 aniclub.su##.hokblokoreklama
 aniclub.su##.shapka
 anidubonline.com#%#//scriptlet('prevent-xhr', '/(vast|getCode)\?/')
@@ -7481,6 +7584,7 @@ livejournal.com##div[data-react-rcm-block]
 livejournal.com##div[id^="billboard_"]
 livejournal.com##header[role="banner"] > div:has(> div[class$=" ng-isolate-scope"] ~ div[class*="--hideable "])
 livejournal.com#$#.b-loginform + div[class] { min-height: 0 !important; }
+livejournal.com#?#div[class^="floating-box-sticky"] + div[class]:has(> div[class]:matches-attr(/[a-z0-9]{5,10}hide\d?cookie/=/banner/))
 livekavkaz.ru,porno-sex.online##.blockpopup
 livelib.ru###column-fixed > div#source-context-book
 livelib.ru##.column-right-fixed
@@ -9452,7 +9556,7 @@ pikabu.ru##.stories-feed__container > article[data-story-id]:has(> div.story__ma
 pikabu.ru##header > a[href^="https://ads.adfox.ru/"]
 pikabu.ru#%#//scriptlet('abort-on-property-write', 'Ya')
 pikabu.ru#%#//scriptlet('set-constant', 'Object.prototype.renderTo', 'undefined')
-pikabu.ru#%#//scriptlet('trusted-suppress-native-method', 'Object.defineProperty', ' |"renderTo"', 'prevent')
+pikabu.ru#%#//scriptlet('trusted-suppress-native-method', 'Object.defineProperties', ' |{"render":{"value":"#"}}', 'prevent')
 piknad.ru##table[width="739"][bgcolor="#FFffff"]
 pikuco.ru##.partners-ban__wrap
 pikuco.ru##div[class^="flocktory-block"]
@@ -10160,6 +10264,7 @@ redheadsound.studio##.link-mess
 redheadsound.studio##.page__text > div[style^="color:#333333;border:1px"]
 redheadsound.studio##div[id^="adfinity-"]
 redheadsound.studio##div[style="color:#104d92;background-color:#e3f2fd;padding:0.7rem;"]
+redheadsound.studio#%#//scriptlet('google-ima3')
 redheadsound.studio#?#.side-block > div.side-block:has(> div.side-block__title > p:contains(РЕКЛАМА))
 reform.news###custom_html-8
 regard.ru##a[class^="CreditBanner_"]
@@ -13635,6 +13740,7 @@ zz.te.ua##div[class^="advads"]
 ||101.ru/api/outreach/vast/
 ||101.ru/mtnews
 ||101.ru/smi2
+||101.ru/vardata/modules/outreach/file/*/mediaFile.mp3$media,redirect=noopmp3-0.1s,domain=101.ru
 ||112ua.tv/img/banner-new/
 ||112ua.tv/img/jpg/opzg
 ||1188.lv/public/catalog-infobox/$third-party
@@ -13712,6 +13818,7 @@ zz.te.ua##div[class^="advads"]
 ||4pda.*/st/ztm?
 ||4pna.com/banner/
 ||5.45.126.35:3000$domain=ednist.info
+||52.210.16.150^$redirect=nooptext
 ||5d0rac.ru^
 ||5dhnv8.ru^
 ||5moxhf6z8c.ru^$third-party
@@ -13814,6 +13921,7 @@ zz.te.ua##div[class^="advads"]
 ||ad.hutor.ru^
 ||ad.iplayer.org^
 ||ad.letmeads.com^$third-party
+||ad.mail.ru/vast/*&duration=$domain=khl.ru,xmlhttprequest,redirect=noopvast-2.0,important
 ||ad.mail.ru/vp/*&duration=$domain=vk.com
 ||ad.mail.ru^
 ||ad.megapeer.ru^
@@ -13837,6 +13945,7 @@ zz.te.ua##div[class^="advads"]
 ||adbn.ru^
 ||adbomb.ru^$third-party
 ||adbutton.net^$third-party
+||adbutton.net^$third-party,redirect=nooptext,important
 ||adcamp.ru^$third-party
 ||add.in.ua^$third-party
 ||addweb.ru^$third-party
@@ -14087,6 +14196,7 @@ zz.te.ua##div[class^="advads"]
 ||amzbr.com^$third-party
 ||an.webvisor.org^$third-party
 ||an.yandex.
+||an.yandex.ru/resource/spacer.gif$image,redirect=1x1-transparent.gif,domain=sdamgia.ru,important
 ||an.yandex.ru^
 ||analnoe.tv^$domain=anal-porno.pro
 ||analyzethis.ru/informer.cgi?
@@ -14135,6 +14245,7 @@ zz.te.ua##div[class^="advads"]
 ||api.remanga.org/media/banners/
 ||api.rnet.plus^$third-party
 ||api.rstprgapipt.com/an/lib.js
+||api.rstprgapipt.com/api-integration/ad-rotator/vast.xml?viewId=$xmlhttprequest,redirect=noopvast-3.0
 ||api.theins.ru/adv/
 ||api.webcalypt.ru/api/get-partner-adoos/
 ||api.yapfiles.ru/vast/
@@ -14500,6 +14611,7 @@ zz.te.ua##div[class^="advads"]
 ||car.ru^*/|$~third-party,xmlhttprequest
 ||car72.ru/b-b/
 ||carambis.ru/static/new/programs/promo/$third-party
+||cas.criteo.com/delivery/ajs.php$redirect=nooptext,important,domain=photolessons.org
 ||cashprom.ru^
 ||cashtube.ru/clk_cashtube.js
 ||catsnetwork.ru^$third-party
@@ -14525,6 +14637,7 @@ zz.te.ua##div[class^="advads"]
 ||cdn.dmtgvn.com^
 ||cdn.dsmstats.com^
 ||cdn.eva.ru/tp/ploader2.js
+||cdn.hdat.xyz/*.js$script,redirect=noopjs,important
 ||cdn.hsmedia.ru/scrooge-client/hsm-creative-manager*.js
 ||cdn.hsmedia.ru/scrooge-client/hsm-creative-manager.
 ||cdn.hunteryvely.com^$third-party
@@ -14565,6 +14678,7 @@ zz.te.ua##div[class^="advads"]
 ||cdn.yandex.net/*/adfox/*.mp4$domain=1tv.ru
 ||cdn.yanews24.com^$third-party
 ||cdn7.network^
+||cdn7.rocks/*.js$script,redirect=noopjs,important
 ||cdn7.rocks^$third-party
 ||cdncontent.top/img_full/jquery.min.java.js
 ||cdng.apigodata.com/uploads/pics/originals$domain=sportplus.live
@@ -14637,6 +14751,7 @@ zz.te.ua##div[class^="advads"]
 ||coads.akipress.org^
 ||cobrand.ria.com^$third-party
 ||code-br.kcdn.kz/s.php$domain=kolesa.kz|krisha.kz
+||code.directadvert.ru/data/*.js$script,redirect=noopjs,important
 ||codeonclick.com^$third-party
 ||coinsup.com^$third-party
 ||com.com/*/Ads/
@@ -14928,6 +15043,7 @@ zz.te.ua##div[class^="advads"]
 ||erozona.cc/uploads/cng1.jpg
 ||estiques.com^
 ||et-code.ru
+||et-code.ru/bens/vinos.js$script,redirect=noopjs,important
 ||etarg.ru^$third-party
 ||ettalhap.com^$third-party
 ||eu.market-place.su^$third-party
@@ -15110,6 +15226,7 @@ zz.te.ua##div[class^="advads"]
 ||fox-fan.ru/c/*.js
 ||fox-guide.ru/wp-content/uploads/*/genshindrop-
 ||fqwgi.com^$third-party
+||franecki.net^$domain=tortuga.wtf,redirect=nooptext,important
 ||franecki.net^$third-party
 ||franeski.net^$third-party
 ||frankmedia.ru/banners?id=
@@ -15169,8 +15286,10 @@ zz.te.ua##div[class^="advads"]
 ||gametorrent.org/templates/gametorrent/js/ablock.js
 ||gaming-resource.3dn.ru/.s/src/adv_scripts
 ||gammarock.com^
+||garticphone.com/videos/gio.mp4$media,redirect=noopmp3-0.1s
 ||gastronom.ru/api/v1/content-groups/*/brandings/
 ||gatewey.net^$third-party
+||gaua.hit.gemius.pl/gemiuslib.js$script,xmlhttprequest,redirect=noopjs,domain=1plus1.video|1plus1.ua,important
 ||gay.ru/ad/
 ||gay.ru/cgi-bin/ban.fcgi
 ||gayporka.online/jsc21e/fc4021d0544a98.js
@@ -15267,6 +15386,7 @@ zz.te.ua##div[class^="advads"]
 ||goodgame.ru/js/libraries/addhtml.js
 ||goodsblock.dt00.net^$third-party
 ||goodshop.com.ua^$domain=agroperspectiva.com
+||googleads.g.doubleclick.net/pagead/html/*/zrt_lookup.html$redirect=nooptext,domain=tipsmake.com,important
 ||googledrive.com/host/*/ga_check.js$domain=eurointegration.com.ua
 ||googleusercontent.com/gadgets/ifr?url=$domain=isopromat.ru
 ||googleusercontent.com/x/www.epravda.com.ua/eimg.pravda.com/misc/jquery.js.pagespeed.ce
@@ -15463,6 +15583,8 @@ zz.te.ua##div[class^="advads"]
 ||images.stardock.com/store/
 ||imaginarybad.com^$all
 ||imarker.ru^$third-party
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=gamak.tv|telek.top
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=unian.net
 ||img.1kr.ua/ads/
 ||img.bankoboev.ru^
 ||img.cdnii.com/*-preview.mp4$domain=pornodemon.com
@@ -15902,6 +16024,7 @@ zz.te.ua##div[class^="advads"]
 ||lyrsense.com/banner/
 ||lzupkz.com^$third-party
 ||m.kinolot.com^$script
+||m.mixadvert.com/show/?id=$redirect=nooptext,important
 ||m24.ru/img/sidebar-bg.png
 ||m24.ru/js/m.24.adwrap*.js
 ||m62rtkpf.de^$third-party
@@ -15917,6 +16040,7 @@ zz.te.ua##div[class^="advads"]
 ||magcity74.ru/uploads/files/320h150.gif
 ||magicintim.ru^$third-party
 ||magna.ru^$third-party
+||magnit.ru/scripts/prebid.js$domain=magnit.ru,redirect=noopjs,important
 ||magnolia-tv.com/sites/default/files/ban/santehnika_
 ||magnolia-tv.com/sites/default/files/patron.gif
 ||mail.banklife.ru^$third-party
@@ -16087,7 +16211,9 @@ zz.te.ua##div[class^="advads"]
 ||moe.video^$third-party
 ||moevideo.biz^$third-party
 ||moevideo.net/getit/*.mp4
+||moevideo.net/getit/*.mp4$redirect=noopmp4-1s
 ||moevideo.net/img/promo/
+||moevideo.net/img/promo/*.mp4$redirect=noopmp4-1s
 ||moevideo.net/mna/
 ||moevideo.net/mnb/$domain=playreplay.net
 ||moevideo.net^$domain=fileplaneta.com|letitbit.net
@@ -16272,6 +16398,7 @@ zz.te.ua##div[class^="advads"]
 ||nhliga.org/images/ugra.png
 ||nhqqv.space^$third-party
 ||nicesoft.ru/pictures/r_avto-list.gif
+||nickhel.com/js/$redirect=nooptext,important
 ||nickhel.com^$third-party
 ||nikopol-online.info/assets/images/biz/banners2014/
 ||nikopol.dp.ua/reklams/
@@ -16340,6 +16467,8 @@ zz.te.ua##div[class^="advads"]
 ||obmenvsem.org/static/images/nashpek.png
 ||oborot.ru/r/www/
 ||obrazovaka.ru/utils/js.php?v=
+||oconner.*/js/lib.js$script,redirect=noopjs,important
+||oconner.biz:8041/js/lib.js$script,redirect=noopjs,important
 ||oconner.biz^$third-party
 ||oconner.link^$third-party
 ||octolinkcom.me^
@@ -16433,6 +16562,7 @@ zz.te.ua##div[class^="advads"]
 ||outsidethebox.ms/blog/wp-content/uploads/blog-images/ads/
 ||ouvyil.com^$third-party
 ||overclockers.ru/static/js/app-pip.js
+||overclockers.ru/static/js/app-pip.js|$script,redirect=noopjs,important
 ||overclockers.ru/webservice/getPipPlace?pipId=
 ||overclockers.ua/branding.css
 ||ovgorskiy.ru/images/1gb-free-logo.gif
@@ -16453,6 +16583,9 @@ zz.te.ua##div[class^="advads"]
 ||p.xcadr.net/contents/other/player/*.mp4
 ||p.xcadr.org/contents/other/player/*.mp4
 ||page.shareman.tv/rostk/
+||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=meteoservice.ru,important
+||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=poisk-ru.ru,important
+||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=noopjs,domain=test-dmv.com
 ||paintejuke.com^
 ||paintejuke.com^$all
 ||pajero4x4.ru/cgi-bin/*.pl^
@@ -16546,6 +16679,7 @@ zz.te.ua##div[class^="advads"]
 ||pics.kinokadr.ru/images/b/
 ||pidruchniki.com/imadv/
 ||pidruchniki.com/images/min_adv
+||piguiqproxy.com/api$xmlhttprequest,redirect=noopjson,domain=ovego.tv,important
 ||pimpletv.ru/wp-content/uploads/img/melbet-sidebar.png
 ||ping-admin.ru/*/b/
 ||pingmedia.ru/images/$third-party
@@ -16723,11 +16857,14 @@ zz.te.ua##div[class^="advads"]
 ||psma02.com$third-party
 ||psma03.com$third-party
 ||psmardr.com^$third-party
+||pubads.g.doubleclick.net/gampad/ads?*1plus1.video$xmlhttprequest,domain=imasdk.googleapis.com,redirect=noopvast-3.0
+||pubads.g.doubleclick.net/gampad/live/ads?iu=*&url=https%3A%2F%2Folympics.1tv.ru$xmlhttprequest,redirect=noopvast-3.0,important,domain=imasdk.googleapis.com
 ||puls.kiev.ua/user/img/b_$image
 ||puls.lv/$third-party
 ||pulscen.apress-barmen.ru/banner_shape_images/
 ||pulse.mail.ru^$domain=~mail.ru|~sportmail.ru
 ||punchmedia.ru^
+||puper.ebalovo.porn/player/player_ads.html$redirect=noopframe,important
 ||pushadv.biz^
 ||pusk.ua^$third-party
 ||pustobrya.link^
@@ -16798,6 +16935,7 @@ zz.te.ua##div[class^="advads"]
 ||rasskaju.ru^$third-party
 ||rating.km.ua/*?
 ||ratke.biz^$third-party
+||raw.githubusercontent.com/*/videoreklamalar/$media,redirect=noopmp4-1s,domain=fayllar1.ru
 ||raw.githubusercontent.com/AsilMediaUzbek/videoreklamalar/
 ||rb*.design.ru^
 ||rb.rfn.ru^
@@ -16849,6 +16987,7 @@ zz.te.ua##div[class^="advads"]
 ||redheadsound.video/ads/
 ||redsquare.rambler.ru^$third-party
 ||redsurf.ru^$third-party
+||redtram.com/n4p/$redirect=nooptext,important
 ||redtram.com^$third-party
 ||redvase.bravenet.com^$third-party
 ||refbanners.website^$third-party
@@ -16869,6 +17008,8 @@ zz.te.ua##div[class^="advads"]
 ||rekl1.com^$third-party
 ||reklama.lv/promotion/
 ||reklama.lv/services/picada_show.php
+||reklama.ngs.ru/adplace-raw/?pid=$redirect=nooptext,important
+||reklama.ngs.ru/ap-js/?pid=$redirect=nooptext,important
 ||reklamaizer.ru^$third-party
 ||reklamaster.com^$third-party
 ||relap.io/css/api*/custom_rec_item/
@@ -16936,6 +17077,7 @@ zz.te.ua##div[class^="advads"]
 ||roomguru.ru/SearchBox/$domain=otzyv.ru
 ||rorer.ru^$third-party
 ||rose.ixbt.com/banner/
+||rose.ixbt.com/vast_min.php$xmlhttprequest,redirect=noopvast-3.0
 ||rosnews.biz/load.html
 ||rot.rusoul.ru^
 ||rot.spotsniper.ru^$third-party
@@ -17030,7 +17172,9 @@ zz.te.ua##div[class^="advads"]
 ||s.rbk.ru/v5_quote_static/quote-5.1.35.2/styles/images/vtb.svg
 ||s.sdx.ru^$third-party
 ||s.start33.ru/adv/*/index.html?
+||s.vertamedia.com/vmap?aid=$xmlhttprequest,redirect=noopvmap-1.0,domain=vringe.com,important
 ||s.zbp.ru/backgrounds/
+||s.znctrack.net/z$xmlhttprequest,redirect=noopjson,important,domain=ukr.net
 ||s0.rbk.ru/v6_top_pics/media/img/8/46/756105436203468.svg
 ||s1.intimshop.ru^$third-party
 ||s1vesta.com^$third-party
@@ -17090,6 +17234,7 @@ zz.te.ua##div[class^="advads"]
 ||searchtds.ru^$third-party
 ||secure-it.imrworldwide.com/cgi-bin/m?
 ||secure.ognyvo.ru/iframe/outside/
+||securepubads.g.doubleclick.net/pagead/ppub_config$xmlhttprequest,redirect=nooptext,domain=studref.com|vuzdoc.org
 ||securitylab.ru/upload/medialibrary/fce/$image,domain=securitylab.ru
 ||seedr.com^$third-party
 ||seedr.ru^$third-party
@@ -17169,6 +17314,7 @@ zz.te.ua##div[class^="advads"]
 ||siterost.net/uploads/temp/*.gif
 ||sitewithg.com^$third-party
 ||sitorew.com^$third-party
+||sitv.ru/video/promo/2024/0924_zaRuchyem.mp4$redirect=noopmp4-1s
 ||sjsmartcontent.org^$third-party
 ||skazkipro.com/?code=$third-party
 ||skcrtxr.com^
@@ -17291,6 +17437,7 @@ zz.te.ua##div[class^="advads"]
 ||ssp.rutube.ru^
 ||ssrv7.com^
 ||st*.soccer365.ru/a/$image
+||st.ads.prod.vdsprts.ru/video/*.mp4$domain=video.sports.ru,redirect=noopmp4-1s
 ||st.astraone.io^$third-party
 ||st.fotocdn.net/app/play/top_banners/
 ||st.kp.yandex.net/images/bnnr/brand/
@@ -17298,6 +17445,8 @@ zz.te.ua##div[class^="advads"]
 ||st.mycdn.me/res/css/prod/login/login_megafon.*.css
 ||st.mycdn.me/static/pro3/1-0-93/_storage/i/visual/megafon*_$important
 ||st.pay-click.ru/
+||st.sp.prod.vdsprts.ru/video/*.mp4$domain=video.sports.ru,redirect=noopmp4-1s
+||st.spads.me/video/*/*.mp4$domain=video.sports.ru,redirect=noopmp4-1s
 ||st.terrikon.com/i/ad/
 ||st0.syl.ru/f/subscribe/multi/
 ||stalkermod.ru/*/bns/
@@ -17314,6 +17463,8 @@ zz.te.ua##div[class^="advads"]
 ||stat.hdvbua.pro^
 ||stat.ntv.ru/ads/getVideo?$domain=ntv.ru
 ||static-api.mediavitrina.ru/*/ad-injections.json^
+||static-api.mediavitrina.ru/*/ad-injections.json^$redirect=nooptext
+||static.adtelligent.com/static/jsvpaid.js$script,redirect=noopjs,important,domain=stb.ua|novy.tv|ictv.ua|teleportal.ua
 ||static.aio.media^$third-party
 ||static.beeline.ru/upload/images/$domain=blackhole.beeline.ru
 ||static.channels247.net/static.js
@@ -17371,6 +17522,8 @@ zz.te.ua##div[class^="advads"]
 ||stringer.ru/_bn/
 ||stripvidz.com^$third-party
 ||strm.yandex.*/get/$media,domain=vh.yandex.*
+||strm.yandex.*/get/$script,xmlhttprequest,other,redirect=noopvast-3.0,domain=yastatic.net|kinopoisk.ru|frontend.vh.yandex.*
+||strm.yandex.*/get/$xmlhttprequest,redirect=noopvast-3.0,domain=dzen.ru
 ||strm.yandex.ru/vh-adfox-converted/vod-content/*.mp4$domain=1tv.ru
 ||strm.yandex.ru/vh-canvas-converted/$domain=rr4farmtrof.com
 ||stroyobzor.ua/assets/files/bins/$image
@@ -17613,6 +17766,7 @@ zz.te.ua##div[class^="advads"]
 ||trafficmaxx.de/thx.php?
 ||traffshop.com^$third-party
 ||trafka.ru^$third-party
+||trafmag.com/etarg-code.js$script,redirect=noopjs,important
 ||trafmag.com^$third-party
 ||trafovod.com^$third-party
 ||trandinvest.ru/wp-content/uploads/*/728-
@@ -17761,6 +17915,7 @@ zz.te.ua##div[class^="advads"]
 ||uznatpochemu.ru^$script,third-party
 ||uznaytut48.ru/partner/banner$image
 ||v*.plrjs.org/*.xml
+||v*.plrjs.org/*.xml$xmlhttprequest,redirect=noopvast-3.0
 ||v.*.pw^$domain=pics-money.ru
 ||v.cdn4.life^
 ||v.newsportal*.ru^$third-party
@@ -17823,6 +17978,7 @@ zz.te.ua##div[class^="advads"]
 ||video.agenteimmobiliare.info^
 ||video.begun.ru^
 ||video.kinoafisha.info/branding/
+||video.kinoafisha.info/branding/*.mp4$redirect=noopmp4-1s
 ||video.market-place.su/api/api_autoplay_frame.js$third-party
 ||video.market-place.su^$third-party
 ||video.penzainform.ru/v/adjax/*.mp4
@@ -17833,11 +17989,14 @@ zz.te.ua##div[class^="advads"]
 ||videochart.net/data$domain=free-news.su
 ||videochart.net/embed/api/stat/ad?adId=
 ||videochart.net/img/promo/*.mp4
+||videochart.net/img/promo/*.mp4$redirect=noopmp4-1s
 ||videochart.net/mnb/*.mp4
 ||videochart.net/mnc/
 ||videochart.net/player/$media
 ||videochart.net/player/321.321
+||videochart.net/player/321.321$redirect=noopmp4-1s
 ||videochart.net/vedro/*.mp4
+||videochart.net/vedro/*.mp4$redirect=noopmp4-1s
 ||videoclick.$third-party
 ||videoclik.$third-party
 ||videofan.ru^$third-party
@@ -17846,6 +18005,7 @@ zz.te.ua##div[class^="advads"]
 ||videoklass.ru^$third-party
 ||videokub.online/uppod_rss.php?ip=
 ||videomore.ru^$domain=mediavitrina.ru
+||videomore.ru^$media,redirect=noopmp4-1s,domain=mediavitrina.ru
 ||videopotok.pro^$third-party
 ||videoprobki.com.ua/themes/videoprobki/brand/
 ||videoprobki.ua/*/*baners/
@@ -17966,11 +18126,13 @@ zz.te.ua##div[class^="advads"]
 ||w-mod.ru/wp-content/uploads/2017/08/456.jpg
 ||w.rulive.ru^$third-party
 ||w716eb02n9.ru^
+||wac.a164.taucdn.net^*.mp4$redirect=noopmp4-1s
 ||waitpost.ru/images/fly/waitpost-
 ||wapstart.ru^$third-party
 ||warhammergames.ru/pictures/Wargame39_$image
 ||warhead.su/images/pagan/banners/
 ||warnet.ws/warnet.js
+||wasd.tv/ssp/roll$redirect=noopvast-2.0
 ||watch.ru/bp/
 ||wav-library.net/js/lock.js
 ||web-moneta.com/images/ban*.
@@ -18144,7 +18306,10 @@ zz.te.ua##div[class^="advads"]
 ||yandex.ru./ads/system/adsdk.js
 ||yandex.ru/ads/adfox/
 ||yandex.ru/ads/meta/
+||yandex.ru/ads/system/adsdk.js$script,redirect=noopjs,domain=player.mediavitrina.ru
 ||yandex.ru/ads/system/context.js$domain=translate.yandex.ru
+||yandex.ru/ads/system/context.js$script,redirect=noopjs,domain=5.viptorpro.com
+||yandex.ru/portal/ntp/banner$redirect=nooptext
 ||yandex.ru/retail/system/retailMedia.js$domain=apteka-april.ru
 ||yangteacher.ru/*.php?img
 ||yangteacher.ru/undefined.png
@@ -18232,6 +18397,7 @@ zz.te.ua##div[class^="advads"]
 ||znaj.ua/static/images/ukrexpertgroupv.gif
 ||zoda.ru^$third-party
 ||zomro.com/manimg/userdata/468.gif
+||zoomdecorate.rambler.ru^$script,xmlhttprequest,redirect=noopjs,domain=afisha.ru|autorambler.ru|championat.com|eda.ru|gazeta.ru|lenta.ru|letidor.ru|moslenta.ru|motor.ru|passion.ru|quto.ru|rambler.ru|rns.online|wmj.ru
 ||zoomumba.bigpoint.com/?aid=$third-party
 ||zorkabiz.ru^$third-party
 ||zpppstop.ru/wp-admin/admin-ajax.php
@@ -18255,6 +18421,7 @@ zz.te.ua##div[class^="advads"]
 ~bipbip.co.il###printads
 ~bipbip.co.il##.adText
 ~bipbip.co.il,~quoka.de##.adpic
+~biz.censor.net,censor.net#$#body > header.widget_header { margin-top: -100px !important; }
 ~calgaryherald.com,~montrealgazette.com,~vancouversun.com,~windsorstar.com##.adwrapper
 ~cheb.ru,~forum.zarulem.ws,~na-svyazi.ru##.rekl
 ~chinapost.com.tw##.ad_space

@@ -84,11 +84,14 @@ youtube.com##.ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf
 youtube.com##.ytlr-horizontal-list-renderer__items > .yt-virtual-list__container > .yt-virtual-list__item--visible.yt-virtual-list__item--selected.yt-virtual-list__item:has-text(Ad)
 youtube.com##.ytp-paid-content-overlay
 youtube.com##.ytp-suggested-action > .ytp-suggested-action-badge
+youtube.com##.ytp-timely-shelf-overlay
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-brand-video-singleton-renderer
 youtube.com##ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
 youtube.com#?#.ytd-metadata-row-container-renderer:has(> div.style-scope > ytd-rich-metadata-renderer > a[href="https://www.youtubekids.com/"])
+||ads.youtube.com/|$xhr,3p,redirect=noop.txt
+||ads.youtube.com/|$xhr,3p,redirect=noop.txt
 ||ads.youtube.com^$domain=~ads.youtube.com
 ||googlesyndication.com^$domain=blogto.com|youtube.com
 ||googlevideo.com/initplayback?source=youtube&*c=TVHTML5&*oad=$xhr,domain=youtube.com

@@ -404,6 +404,7 @@
 ##a[href^="https://www.vavoo.tv/promo/"] > img
 ##a[href^="https://www.wazazu.com/NWS/"]
 ##aside[data-portal-id="leaderboard"]
+*$script,third-party,redirect=noopjs,domain=ligainsider.de
 -Bannerwerbung-
 -Werbebanner-
 -Werbebannerr_
@@ -717,11 +718,15 @@
 @@*$popup,~third-party,domain=canna.to|canna-power.to
 @@.com/js/advertisement.js$~third-party
 @@.it/rcs_data-tracking/v*/distro/openx/gazzetta/openx_async.js$domain=gazzetta.it
+@@/[\s\S]*.com\/[0-9]{6,20}\/[\s\S]*.bmp/$third-party,domain=giga.de|wieistmeineip.de|smart-wohnen.net|immobilienscout24.de|quoka.de|tichyseinblick.de|aachener-nachrichten.de|aachener-zeitung.de|airliners.de|bikerszene.de|brieffreunde.de|digitalfernsehen.de|donnerwetter.de|e-hausaufgaben.de|epochtimes.de|fanfiktion.de|fid-gesundheitswissen.de|formel1.de|fremdwort.de|frustfrei-lernen.de|gamersglobal.de|gameswelt.de|gartendialog.de|gevestor.de|gut-erklaert.de|hausgarten.net|iban-rechner.de|inside-handy.de|kindergeld.org|laut.de|liga3-online.de|motorsport-total.com|moviejones.de|netzwelt.de|news.de|nickles.de|nw.de|pferde.de|pixelio.de|playfront.de|prad.de|psychic.de|roemische-zahlen.net|rp-online.de|skodacommunity.de|spielen.de|spielfilm.de|transfermarkt.de|truckscout24.at|truckscout24.de|unicum.de|virtualnights.com|weristdeinfreund.de|weser-kurier.de|wetteronline.de|windows-7-forum.net|wintotal.de|wize.life|t-online.de|tvinfo.de|wallstreet-online.de|meinestadt.de|wieistmeineip.ch|wieistmeineip.at|boersennews.de|express.de|computerbild.de|berliner-zeitung.de|rimondo.com|play3.de|kicker.de|berliner-kurier.de|ksta.de|rundschau-online.de|rheinische-anzeigenblaetter.de|quotenmeter.de|gartenlexikon.de|fussballdaten.de
 @@/ad_box_$image,domain=paradisi.de|baby-vornamen.de
 @@/ad_data/*$image,domain=finanzen.net
 @@/bilder$~third-party,domain=giessener-allgemeine.de|da-imnetz.de|werra-rundschau.de|fnp.de|merkur.de|fr.de|extratipp.com|wetterauer-zeitung.de|hallo-muenchen.de|wlz-online.de|tz.de
 @@/content/aoAdDetect.js
 @@/googleads.g.doubleclick.net/[a-z0-9]*$/$xmlhttprequest,domain=sovetromantica.com
+@@/http(s?):[\s\S]*\.[a-z]{2,4}\/im[-_a-z]{1,15}\/?([-_.a-z])?([-_.a-z]{1,})\/[\s\S]*[-_a-zA-Z0-9]{8,}[\s\S]*.[a-z]{3,4}/$~third-party,image,domain=giga.de|wieistmeineip.de|smart-wohnen.net|immobilienscout24.de|quoka.de|tichyseinblick.de|aachener-nachrichten.de|aachener-zeitung.de|airliners.de|bikerszene.de|brieffreunde.de|digitalfernsehen.de|donnerwetter.de|e-hausaufgaben.de|epochtimes.de|fanfiktion.de|fid-gesundheitswissen.de|formel1.de|fremdwort.de|frustfrei-lernen.de|gamersglobal.de|gameswelt.de|gartendialog.de|gevestor.de|gut-erklaert.de|hausgarten.net|iban-rechner.de|inside-handy.de|kindergeld.org|laut.de|liga3-online.de|motorsport-total.com|moviejones.de|netzwelt.de|news.de|nickles.de|nw.de|pferde.de|pixelio.de|playfront.de|prad.de|psychic.de|roemische-zahlen.net|rp-online.de|skodacommunity.de|spielen.de|spielfilm.de|transfermarkt.de|truckscout24.at|truckscout24.de|unicum.de|virtualnights.com|weristdeinfreund.de|weser-kurier.de|wetteronline.de|windows-7-forum.net|wintotal.de|wize.life|t-online.de|tvinfo.de|wallstreet-online.de|meinestadt.de|wieistmeineip.ch|wieistmeineip.at|boersennews.de|express.de|computerbild.de|berliner-zeitung.de|rimondo.com|play3.de|kicker.de|berliner-kurier.de|ksta.de|rundschau-online.de|rheinische-anzeigenblaetter.de|quotenmeter.de|gartenlexikon.de|fussballdaten.de
+@@/http(s?):[\s\S]*\.[a-z]{2,4}\/im[-_a-z]{1,15}\/?([-_.a-z])?([-_.a-z]{1,})\/[\s\S]*[-_a-zA-Z0-9]{8,}\.[a-z]{3,4}/$~third-party,image,domain=giga.de|wieistmeineip.de|smart-wohnen.net|immobilienscout24.de|quoka.de|tichyseinblick.de|aachener-nachrichten.de|aachener-zeitung.de|airliners.de|bikerszene.de|brieffreunde.de|digitalfernsehen.de|donnerwetter.de|e-hausaufgaben.de|epochtimes.de|fanfiktion.de|fid-gesundheitswissen.de|formel1.de|fremdwort.de|frustfrei-lernen.de|gamersglobal.de|gameswelt.de|gartendialog.de|gevestor.de|gut-erklaert.de|hausgarten.net|iban-rechner.de|inside-handy.de|kindergeld.org|laut.de|liga3-online.de|motorsport-total.com|moviejones.de|netzwelt.de|news.de|nickles.de|nw.de|pferde.de|pixelio.de|playfront.de|prad.de|psychic.de|roemische-zahlen.net|rp-online.de|skodacommunity.de|spielen.de|spielfilm.de|transfermarkt.de|truckscout24.at|truckscout24.de|unicum.de|virtualnights.com|weristdeinfreund.de|weser-kurier.de|wetteronline.de|windows-7-forum.net|wintotal.de|wize.life|t-online.de|tvinfo.de|wallstreet-online.de|meinestadt.de|wieistmeineip.ch|wieistmeineip.at|boersennews.de|express.de|computerbild.de|berliner-zeitung.de|rimondo.com|play3.de|kicker.de|berliner-kurier.de|ksta.de|rundschau-online.de|rheinische-anzeigenblaetter.de|quotenmeter.de|gartenlexikon.de|fussballdaten.de
+@@/iqadcontroller.$script,domain=manager-magazin.de
 @@/js/adbl_checkurl.js$domain=cool-web.de|fun-seiten.de|web-spiele.de|gps-cache.de|photo-alben.de|wetter-vorhersage.de|coolsoftware.de|kryptografie.de
 @@/js/advert.js$~third-party,domain=seo-fast.ru|newauto46.ru|remont-shvejnyh-mashin.com|whoer.net|btrans.by|spravkaru.info
 @@/js/adview_pic_cpc_cpm_cpa_guanggao_gg_ads_300x250.js
@@ -769,6 +774,8 @@
 @@||ad.71i.de/global_js/globalV6.js$domain=sportdeutschland.tv
 @@||ad.71i.de/somtag/config/promipoolde/default.js$domain=promipool.de
 @@||ad.71i.de/somtag/loader/loader.js$domain=zappn.tv
+@@||ad.71i.de^$domain=prosieben.de
+@@||ad.71i.de^$domain=video.sport1.de
 @@||ad.de.doubleclick.net^$image,script,third-party,domain=lustich.de
 @@||ad.doubleclick.net/ddm/pfadx^$domain=n-tv.de
 @@||ad.yieldlab.net^$image,script,third-party,domain=lustich.de
@@ -786,10 +793,12 @@
 @@||adheart.de/*/ad-loading.jpg
 @@||adhs-zentrum.de^$generichide
 @@||adition.com/*purwallhit$domain=derstandard.at
+@@||adition.com^$domain=motorsport-total.com
 @@||adnxs-simple.com/creative/p/7823/2022/8/22/38956667/bcedd234-d477-49cf-86b1-d56000e4e685.jpg$domain=musikexpress.de
 @@||adnxs-simple.com/mob?$xmlhttprequest,domain=sportbild.bild.de
 @@||adnxs.com/p/creative-image/$image,domain=autobild.de
 @@||adnxs.com/ut/v3|$xmlhttprequest,domain=autobild.de
+@@||ads-api.twitter.com^$domain=schnittmuster-datenbank.de
 @@||ads.gamezoom.net/revive/www/delivery/avw.php?zoneid=$xmlhttprequest,domain=gamezoom.net
 @@||ads.gamezoom.net/revive/www/images/$xmlhttprequest,domain=gamezoom.net
 @@||ads.hausbau-forum.de/adb.js
@@ -802,10 +811,13 @@
 @@||adsafeprotected.com/iasPET.$script,domain=gentside.de|ohmymag.de
 @@||adsafeprotected.com/services/pub?anId=$xmlhttprequest,domain=gentside.de|ohmymag.de
 @@||adservice.google.*/adsid/integrator.js$domain=heise.de
+@@||adskeeper.co.uk^$domain=bravedown.com
 @@||adspirit.de/adasync.min.js$domain=jetzt.de|sueddeutsche.de
 @@||adspirit.de/adclick.php$popup,domain=jetzt.de|sueddeutsche.de
 @@||adspirit.de/adscript.php$script,domain=sueddeutsche.de
 @@||adspirit.de/banner/$domain=jetzt.de|sueddeutsche.de
+@@||adspirit.de^$domain=kinopolis.de
+@@||adspirit.de^$domain=mathaeser.de
 @@||aerotelegraph.com^$generichide
 @@||airliners.de^$generichide
 @@||ais.wetter.de/masters
@@ -890,6 +902,7 @@
 @@||c.amazon-adsystem.com/aax2/apstag.js$domain=fitforfun.de
 @@||canna-power.to/links.php?action=$popup,domain=canna-power.to
 @@||canna.to/links.php?action=$popup,domain=canna.to
+@@||capi.connatix.com^$domain=bz-berlin.de|fitbook.de|myhomebook.de|petbook.de|stylebook.de|techbook.de|travelbook.de|welt.de
 @@||caravaning.de^$generichide
 @@||cas.criteo.com/delivery/ajs.php$domain=vladan.fr
 @@||catalog.mann-filter.com/media/werbebanner^
@@ -936,6 +949,7 @@
 @@||cinemaxx.de/assets/js/adblock_detection/adsense.js
 @@||clever-tanken.de/i*age
 @@||clever-tanken.de^$generichide
+@@||cmp.uniconsent.com^$domain=photopea.com
 @@||coinkurier.de^$generichide
 @@||come-on.de/bilder/
 @@||commundia.de^*/affilinet/$~third-party
@@ -1017,6 +1031,7 @@
 @@||familie.de^$generichide
 @@||fanfiktion.de/pics^
 @@||fanfiktion.de^$generichide
+@@||feadrope.net^
 @@||fehmarn24.de^$generichide
 @@||fettspielen.de^$generichide
 @@||feuerwehr-marchtrenk.at/homepage/banner.php$subdocument
@@ -1098,12 +1113,20 @@
 @@||gntm.connect.prosieben.de^$generichide
 @@||golem.de/*/*/*.jpg$image
 @@||golem.de^$generichide
+@@||google-analytics.com/analytics.js$domain=webupd8.org
 @@||google-analytics.com/analytics.js^$domain=freshmilk.tv
+@@||googleads.g.doubleclick.net/pagead/ads$domain=next-episode.net
 @@||googleads.g.doubleclick.net/pagead/id?slf_rd=1$domain=texture-packs.com
 @@||googleads.g.doubleclick.net/pagead/id|$domain=texture-packs.com
 @@||googlesyndication.com/pagead/imgad?$image,domain=auto-motor-und-sport.de
 @@||googlesyndication.com/|$xmlhttprequest,domain=bypass.city
 @@||googletagmanager.com/gtag/js?id=$domain=thehouseofportable.com
+@@||googletagservices.com/dcm/dcmads.js$domain=snopes.com
+@@||googletagservices.com/tag/js/gpt.js$domain=cinemaxx.de
+@@||googletagservices.com/tag/js/gpt.js$domain=gamestar.de
+@@||googletagservices.com/tag/js/gpt.js$domain=globe.adsbexchange.com|hostednovel.com|getemoji.com|concertarchives.org|mouse-sensitivity.com|thisisanfield.com|titantv.com|baeldung.com|creaders.net|virtualpiano.net|phoronix.com|androidheadlines.com|myabandonware.com|gamerescape.com|knowt.com|lse.co.uk|thenation.com|smithsonianmag.com|flightconnections.com|adsoftheworld.com|camelcamelcamel.com|emojipedia.org|boingboing.net|flightaware.com|pc-builds.com|fragrantica.*|newrepublic.com|wenxuecity.com|aerowitter.com|aerolla.net|box.live|neowin.net|online-python.com|forums.hfboards.com|latribuna.hn|flightsim.to|vsco.co|baseball-reference.com|onlineradiobox.com|tapology.com|u.gg
+@@||googletagservices.com/tag/js/gpt.js$domain=hardware.info|hdblog.it|hdmotori.it
+@@||googletagservices.com/tag/js/gpt.js$domain=windowspro.de
 @@||googleusercontent.com^*/300x250.$domain=googlewatchblog.de
 @@||googlewatchblog.de^*/adsense.png
 @@||goolive.de/media/static/images/smileys/ad.gif
@@ -1451,6 +1474,7 @@
 @@||search-module.s3.us-east-2.amazonaws.com/pubs/trib/adblockdetect.js
 @@||secure-assets.rubiconproject.com/floors/$domain=bildderfrau.de
 @@||securepubads.g.doubleclick.net/*/pubads_impl*.js$domain=cinemaxx.de
+@@||securepubads.g.doubleclick.net/gampad/ads$domain=cinemaxx.de
 @@||securepubads.g.doubleclick.net/gampad/ads?pvsid=$domain=aternos.org
 @@||securepubads.g.doubleclick.net/gampad/ads^$domain=quoka.de
 @@||securepubads.g.doubleclick.net/gpt/pubads_impl_*.js$domain=quoka.de
@@ -1591,6 +1615,7 @@
 @@||timvision.it^$generichide
 @@||tisoomi-services.com/cookie$domain=digitalfernsehen.de
 @@||titulky.com/aclib.js
+@@||tmssl.akamaized.net//ads/ads.js
 @@||tns-counter.ru^|$xmlhttprequest,domain=vk.com
 @@||toggo.de/module/catchup/admeta.php
 @@||toolbox.dfb.de/img/partner-logos^
@@ -1599,6 +1624,7 @@
 @@||tpc.googlesyndication.com/pagead/js/*/activeview/osd_listener.js$domain=heise.de
 @@||tpc.googlesyndication.com/safeframe/*/html/container.html$domain=heise.de
 @@||tpc.googlesyndication.com/simgad/$image,domain=auto-motor-und-sport.de|motorradonline.de
+@@||tpc.googlesyndication.com^$domain=www.heise.de
 @@||trackertest.org/tracker.js^$domain=inside-handy.de
 @@||tracking.netzathleten-media.de^$image,script,third-party,domain=lustich.de
 @@||trafficfabrik.com/mine.js
@@ -1619,6 +1645,7 @@
 @@||tyda.se/static/js/adsense.js
 @@||tz.de^$generichide
 @@||unicum.de^$generichide
+@@||uobsoe.com^
 @@||urlaubspartner.net^$generichide
 @@||usersdrive.com/aclib.js
 @@||vcdn.adnxs.com/p/creative-image^$image,domain=stylebook.de
@@ -1680,6 +1707,8 @@
 @@||yagiay.com//ad_data/*.js$domain=pcwelt.de
 @@||yagiay.com/ad_data/*.js$domain=pcwelt.de
 @@||yagiay.com^
+@@||yandex.ru/ads/system/context.js$domain=rg.ru
+@@||yandex.ru/ads/system/context.js$domain=rutube.ru
 @@||yandex.ru/ads/system/context.js$xmlhttprequest,domain=sdamgia.ru|rutube.ru
 @@||yandex.ru/ads/system/header-bidding.js$domain=rg.ru
 @@||yorkshirepost.co.uk^$generichide
@@ -6001,6 +6030,7 @@ myself.de###sb1Wrapper
 mytopdeals.net##aside[class$="adsense-widget"]
 mywheels.tv##.falken-banner
 mywheels.tv##.view-type-falken
+mz.de###sticky-container
 mz.de##.fp-ad-label
 mz.de##.fp-ad-wrapper
 mz.de##.fp-top-article-top-teaser
@@ -7490,6 +7520,7 @@ sport1.de#$##__next > div[pointer-events="box-none"] { display: none !important;
 sport1.de#$#body { overflow: auto !important; }
 sport1.de#%#//scriptlet("set-constant", "s1AdDetection", "true")
 sport1.de#%#//scriptlet("set-constant", "s1CmpDetection", "true")
+sport1.de#%#//scriptlet('google-ima3')
 sport1.de#?#div[data-testid="article-text"] ~ div[class]:has(> .text-center > .s1-placement-label)
 sportal.ch##.bannerspot
 sportbild.bild.de##div[data-tr-doc-type="dt=InlineAd|st=BTOAdTag"]
@@ -9054,6 +9085,7 @@ zwischengas.com##.zgsky
 ||a3h.de^$third-party
 ||a3kultur.de/sites/default/files/styles/anzeigen_250/
 ||aachener-zeitung.de/red/img/anzeigen/content_banner
+||aax-eu.amazon-adsystem.com$domain=promiflash.de,redirect=nooptext,important
 ||abg-net.de/typo3temp/pics/f3f468fcef.png
 ||abg-net.de/uploads/tx_macinabanners/
 ||ableitungsrechner.net/images/audible
@@ -9061,6 +9093,7 @@ zwischengas.com##.zgsky
 ||acdn.literatur-couch.de^
 ||active-tracking.de^$third-party
 ||ad-hoc-news.de/js/aTraffic.js
+||ad-ipd.sxp.smartclip.net^$xmlhttprequest,redirect=nooptext,important,domain=n-tv.de
 ||ad-js.chip.de/js/chip/
 ||ad-pay.de^$third-party
 ||ad-serving.de^$third-party
@@ -9114,6 +9147,7 @@ zwischengas.com##.zgsky
 ||adsafeprotected.com^$domain=autobild.de|imasdk.googleapis.com
 ||adsby.de^$third-party
 ||adscads.de^$third-party
+||adservice.google.com$domain=promiflash.de,redirect=nooptext,important
 ||adshot.de^$popup,third-party
 ||adshot.de^$third-party
 ||adsnative.com^$domain=autobild.de
@@ -9181,6 +9215,7 @@ zwischengas.com##.zgsky
 ||amazon.de^$domain=spieletest.at
 ||amazonaws.com/bnp_657x209_$domain=finanzen.net
 ||amazonaws.com/display.tweenui.com/
+||amazonaws.com/homad-global-configs.schneevonmorgen.com/global_config.json$redirect=nooptext,domain=tele5.de
 ||amazonaws.com/img/px.gif
 ||amigafuture.de/images/amazon234x60_
 ||amigafuture.de/images/oben/amigastore.png
@@ -9224,6 +9259,7 @@ zwischengas.com##.zgsky
 ||as.godmode-trader.de/s?t=$script
 ||asadcdn.com/adlib/$~script,~stylesheet,domain=autobild.de
 ||asadcdn.com/adlib/*.js
+||asadcdn.com/adlib/pages/sport1.js$script,redirect=noopjs,important,domain=sport1.de
 ||asnetworks.de^$third-party
 ||assets.essen-und-trinken.de/js/eut_consent.js
 ||assets.teufelchens.tv/iw_wide.jpg
@@ -9411,6 +9447,7 @@ zwischengas.com##.zgsky
 ||cdn.zomap.de^$domain=ran.de|zappn.tv|kabeleins.de|kabeleinsdoku.de|prosieben.at|prosiebenmaxx.de|sat1.de|sixx.de|the-voice-of-germany.de|wetter.com|sat1.at
 ||cdn0.gamesports.net/sidebar_images/2000/2247.jpg
 ||cdnb.allaboutvision.com/i/slug-ad
+||cdntrf.com/tarnkappe-info.js$redirect=noopjs
 ||cect-shop.com/CMBannerCECT-SHOP.gif
 ||ced.sascdn.com^
 ||cgames.de^$popup
@@ -10029,7 +10066,14 @@ zwischengas.com##.zgsky
 ||images.literatur-couch.de^$script
 ||images.t-online.de/*/*/*/*.png$script,important
 ||imagesrv.adition.com/js/srp.js$important,domain=spiegel.de
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=dailyme.de
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=sportdeutschland.tv
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,domain=wetteronline.de,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,important,domain=chip.de
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima3,important,domain=player.motorsport-magazin.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$xmlhttprequest,redirect=google-ima3,domain=games.focus.de
 ||imasdk.googleapis.com^$domain=autobild.de
+||imasdk.googleapis.com^$xmlhttprequest,redirect=nooptext,domain=deutschekanale.com
 ||imaxcdn.com/promotool/banner/$third-party
 ||img.derwesten.de/img/*-140x53.jpg^
 ||img.derwesten.de/img/incoming/*-315x80-$image
@@ -10099,6 +10143,8 @@ zwischengas.com##.zgsky
 ||journalistenwatch.com/wp-content/uploads/2017/10/Abmahnung.gif
 ||joyclub.de/partner/aff/
 ||joyn.somquery.sqrt-*.de/v*/ad-pod/
+||joyn.somquery.sqrt-*.de/v*/ad-pod/$script,xmlhttprequest,other,redirect=noopvast-3.0
+||js-sec.indexww.com$domain=promiflash.de,redirect=nooptext,important
 ||js.icony.com/api.js^
 ||js.stroeermediabrands.de^$third-party
 ||json.finanzen100.de/*/snippet/snippet_list
@@ -10462,6 +10508,7 @@ zwischengas.com##.zgsky
 ||oxmoxhh.de/wp-content/uploads/*/hotspring-
 ||p.jwpcdn.com/*/vast.js$important,domain=tele5.de
 ||p7s1digital.de/vod/2.0/progressive/*/x.mp4?
+||pagead2.googlesyndication.com$domain=promiflash.de,redirect=nooptext,important
 ||pagead2.googlesyndication.com^$domain=autobild.de|gofeminin.de
 ||paketda.de/detect-ab.js^
 ||paketda.de/img/banner^
@@ -10538,6 +10585,7 @@ zwischengas.com##.zgsky
 ||pm.sofortficken.com^$third-party
 ||pm.swingerdatenbank.com^$third-party
 ||pm.tittendating.com^$third-party
+||pmdipads-a.akamaihd.net/*/watchbox/$media,redirect=noopmp4-1s
 ||pnp.de/np-intern/a/marketing/fruehjahrskur2022/
 ||podcast-api.bruns.dev/proxy?url=https://www.media-reisen.de/feed/
 ||pokerfirma.com^*-banner.
@@ -10724,6 +10772,7 @@ zwischengas.com##.zgsky
 ||russland.capital/wp-content/uploads/*/CeMAT20.gif
 ||russland.news/wp-content/uploads/*/futur2-banner.png
 ||ruw.de/js/layoutForAds.js
+||s.d.adup-tech.com/ads/display.js$script,redirect=noopjs,domain=quermania.de,important
 ||saarbruecker-zeitung.de/javascripts/tssjs.js
 ||saas.valuetech.de^
 ||saechsische.de/img/semperoper.png
@@ -10764,6 +10813,7 @@ zwischengas.com##.zgsky
 ||secure-host.de^*/banner/$third-party
 ||secure.spox.com/daznpic/daznwidget.js$third-party
 ||securecnd.com^
+||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices-gpt,domain=mobile.de
 ||segelflug.de/images/2018/banner_
 ||segeljournal.com/wp-content/uploads/*/730x90_
 ||segeljournal.com/wp-content/uploads/*_webbanner_
@@ -10821,6 +10871,7 @@ zwischengas.com##.zgsky
 ||sky.de/web/cms/static/img/595x80_
 ||slashcam.de/images/basic/anzeige_aufweiss.gif
 ||smartadserver.com^$domain=autobild.de
+||smartclip.net/creatives/uploads/*.mp4$redirect=noopmp4-1s,domain=toggo.de
 ||smartclip.net^$~media,domain=toggo.de
 ||smartstream.tv^$domain=imasdk.googleapis.com
 ||smsdate.com^$popup
@@ -10906,6 +10957,7 @@ zwischengas.com##.zgsky
 ||stern.de/bilder/stern_5/allgemein/extras_vermarktet/
 ||stern.de/faibl_adblocker_detector/
 ||stern.de/media/flash/brightcove-plugins/homad/
+||stern.de/resource/themes/stern/vendor/msg-*.js$script,redirect=noopjs
 ||steuertipps.de/scripts/google-ad/
 ||stilanzeigen.net^$third-party
 ||storage.googleapis.com/ba_utils/
@@ -10970,6 +11022,7 @@ zwischengas.com##.zgsky
 ||syndication.target-video.com^$domain=forum.frag-mutti.de|babelli.de
 ||t3n.de/T3N/T3N/PROD/framework_core.js
 ||t3n.de^*/ad-scripts-
+||tag.aticdn.net/*/smarttag.js$script,redirect=ati-smarttag,domain=sport1.de,important
 ||tag.partner.mairdumont.com^$third-party
 ||tageblatt.com.ar/banners/
 ||tagesanzeiger.ch/sl/teaser/cached/front/ads
@@ -11019,6 +11072,7 @@ zwischengas.com##.zgsky
 ||teufelchens.xxx/trade_in/$popup,third-party
 ||textklicks.de^$third-party
 ||tff-forum.de/styles/carbon/theme/images/banner_
+||th-rosenheim.de/splan/mobile/js/fingerprint.js$redirect=fingerprintjs2
 ||theeuropean.de/assets/theu_adlib2.js
 ||thegnet.ch/rotator/
 ||thinkpad-forum.de/Neu/*-banner.
@@ -11086,6 +11140,8 @@ zwischengas.com##.zgsky
 ||twiago.com^$third-party
 ||twincdn.com/special/back_script.js
 ||twincdn.com/special/special_script.js
+||twincdn.com/video/susilive/$media,redirect=noopmp4-1s,domain=xnxx-sexfilme.com
+||twincdn.com/video/suslive/$redirect=noopmp4-1s,domain=beeg-pornos.com|deinesexfilme.com|deutscherporno.biz|einfachtitten.com|gutesexfilme.com|halloporno.net|hd-pornos.info|hd-sexfilme.com|hdpornos.net|herzporno.com|kornhub.co|lesbenhd.com|meinyouporn.com|nursexfilme.com|pornhub-sexfilme.net|pornhutdeutsch.com|pornoaffe.net|pornodavid.com|pornoente.tv|pornofisch.com|pornohammer.com|pornohans.com|pornohirsch.net|pornohutdeutsch.net|pornojenny.com|pornoklinge.com|pornoleon.com|pornolisa.com|pornoritze.com|pornoschlange.com|pornosusi.com|pornotanja.com|pornotom.com|pornovideos-hd.com|pornozebra.com|sexente.com|sexfilme-gratis.com|sexfilme24.org|sexhamster.biz|sexvideos-gratis.com|sexvideos-hd.com|tube8-pornos.com|xnxx-porno.com|xnxx-pornos.xxx|xnxx-sexfilme.com
 ||typo3blogger.de/wp-content/*/dkd-solr-werde-sponsor.jpg
 ||uberflieger.de/*/adspeed.js
 ||uhrforum.de/styles/uhrforum/anzeigen/
@@ -11120,6 +11176,7 @@ zwischengas.com##.zgsky
 ||viamichelin.at/static/*/adblocker/advertising.js
 ||viamichelin.ch/static/*/adblocker/advertising.js
 ||viamichelin.de/static/*/adblocker/advertising.js
+||vidapi*.threepi.de/storage*/media^$redirect=noopmp4-1s
 ||vidapi.aaroaj.com^$domain=gamestar.de
 ||video.n-tv.de/abr/*/opener*.mp4
 ||videobuster.de/theme.php/*/img/advertis-ext/
@@ -11224,6 +11281,7 @@ zwischengas.com##.zgsky
 ||widgets.medianord.de/Widgets/Deliver/$domain=digitalkamera.de
 ||widgets.outbrain.com/hub/amp.html^$domain=www-spiegel-de.cdn.ampproject.org|amp-focus-de.cdn.ampproject.org
 ||widgets.outbrain.com/outbrain.js$domain=chip.de|netzwelt.de|winfuture.de
+||widgets.outbrain.com/outbrain.js$script,redirect=noopjs,domain=spiegel.de
 ||widgets.outbrain.com^$domain=spiegel.de|manager-magazin.de|fnp.de
 ||widgets.tracdelight.com^$domain=brigitte.de
 ||widgets.tracdelight.io^$third-party
@@ -11382,6 +11440,7 @@ zwischengas.com##.zgsky
 ||zentrum-der-gesundheit.de/apiv2/product/
 ||zieltracker.de^$third-party
 ||zomap.de^$domain=prosieben.de
+||zomap.de^$xmlhttprequest,redirect=nooptext,domain=joyn.de
 ||zum.de/eduversum/
 ||zuppelzockt.com^$third-party
 ||zurzeit.at/wp-content/uploads/*/Alm-Werbung-

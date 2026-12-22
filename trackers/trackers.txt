@@ -37,6 +37,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 &tag_exp=*&e=gtm.
 &tid=*&gtm=*&ecid=
 &ui-instrumentation-components-beacon.InstrumentationBeacon.sendData=1
+*$3p,script,redirect=noopjs,domain=lolalytics.com
 *$ping,domain=webnovel.com
 *$ping,third-party
 *$websocket,domain=linuxtracker.org
@@ -179,6 +180,11 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 *%2Fwl.spotify.com%2Fss%2Fo%2F*.gif$image
 *%3A%2F%2Fmucp.api.account.microsoft.com%2Fm%2Fv2%2Fv%3Fd%3D*$image
 *%3FeID%3Dpixel%26*$image
+*.gif$image,redirect=1x1.gif,domain=holybooks.com,important
+*/b/ss/*&aqe=$image,redirect=1x1.gif
+*/dw-tracking$script,important,redirect=noopjs,domain=techrepublic.com
+*/tegna-tracking.js$script,important,1p,redirect=noop.js
+*/videoplayback?expire$media,redirect=noopmp3-0.1s,domain=webmd.com
 -adobe-analytics/
 -adobeDatalayer_bridge.js
 -click-tracker.
@@ -674,6 +680,10 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/gtm[a-z]+\/?$/$script,1p,match-case
 /^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/metrics\/?$/$script,1p,match-case
 /^https:\/\/(www\.)?[a-z0-9-]+\.[a-z]+(\.[a-z]+)?\/securegtm\/?$/$script,1p,match-case
+/^https:\/\/[0-9a-z]{7,25}\.com\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\/?(?:js\/)?[0-9_a-z]{6,16}\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\d|vendor))?(?:\.js)?(?:\?r=\d)?$/$script,3p,match-case,redirect=noopjs,to=com|~adatoolbar.com|~aswpsdkus.com|~chimpstatic.com|~clickiocmp.com|~mojirater.com|~polldaddy.com|~squareoffs.com|~succeedscene.com|~tallysight.com|~veraviews.com,_____,from=15min.lt|247sports.com|abc17news.com|addictinggames.com|agrodigital.com|al.com|aliontherunblog.com|allaboutthetea.com|allmusic.com|allthingsthrifty.com|amessagewithabottle.com|arstechnica.com|artforum.com|artnews.com|audiomack.com|awkward.com|azcentral.com|barcablaugranes.com|barnsleychronicle.com|bethcakes.com|betweenenglandandiowa.com|bgr.com|billboard.com|blazersedge.com|blogher.com|bloxinformer.com|blu-ray.com|bluegraygal.com|boredpanda.com|briefeguru.de|brobible.com|cagesideseats.com|cbsnews.com|cbssports.com|celiacandthebeast.com|chaptercheats.com|cheatsheet.com|cleveland.com|clickondetroit.com|coloradoan.com|commercialobserver.com|competentedigitale.ro|cracked.com|dailycaller.com|dailydot.com|dailykos.com|dailyvoice.com|danslescoulisses.com|databazeknih.cz|deadline.com|decider.com|dexerto.com|didyouknowfacts.com|digitalmusicnews.com|dogtime.com|dpreview.com|dwell.com|eater.com|ebaumsworld.com|egoallstars.com|eldiariony.com|fark.com|femestella.com|flickr.com|fmradiofree.com|forums.hfboards.com|free-power-point-templates.com|freeconvert.com|freep.com|frogsandsnailsandpuppydogtail.com|funtasticlife.com|fwmadebycarli.com|golfdigest.com|greenbaypressgazette.com|grunge.com|gulflive.com|hollywoodreporter.com|homeglowdesign.com|honeygirlsworld.com|ibtimes.co.in|imgur.com|indiewire.com|intouchweekly.com|iphoneincanada.ca|jasminemaria.com|jsonline.com|kens5.com|kinobox.cz|kion546.com|knowyourmeme.com|krem.com|last.fm|lehighvalleylive.com|lettyskitchen.com|lifeandstylemag.com|lifeinleggings.com|lizzieinlace.com|localnews8.com|lonestarlive.com|macwelt.de|macworld.com|madeeveryday.com|maidenhead-advertiser.co.uk|mandatory.com|mardomreport.net|masslive.com|melangery.com|meteomedia.com|miamiherald.com|mlive.com|mmamania.com|momtastic.com|mostlymorgan.com|motherwellmag.com|motor1.com|motorsport.com|musicfeeds.com.au|naszemiasto.pl|nationalpost.com|nationalreview.com|nbcsports.com|news.com.au|ninersnation.com|nj.com|nordot.app|nothingbutnewcastle.com|nsjonline.com|nypost.com|observer.com|ocala.com|ontvtonight.com|oregonlive.com|pagesix.com|palmbeachpost.com|patheos.com|pauladeen.com|pcbolsa.com|pennlive.com|pep.ph|pethelpful.com|phillyvoice.com|playstationlifestyle.net|pnj.com|pravda.sk|press-citizen.com|prydwen.gg|puckermom.com|pwinsider.com|reelmama.com|reuters.com|rlfans.com|robbreport.com|rollingstone.com|royalmailchat.co.uk|sandrarose.com|sbnation.com|sheknows.com|sidereel.com|silive.com|smartworld.it|sneakernews.com|sourcingjournal.com|sport-fm.gr|sportico.com|sportsgamblingpodcast.com|spotofteadesigns.com|ssnewstelegram.com|stacysrandomthoughts.com|stylecaster.com|superherohype.com|syracuse.com|tablelifeblog.com|tasteofhome.com|tastingtable.com|techcrunch.com|thecelticblog.com|thedailymeal.com|theflowspace.com|thegatewaypundit.com|themarysue.com|thenerdstash.com|thenerdyme.com|theprudentgarden.com|theverge.com|tiermaker.com|timesofisrael.com|tiscali.cz|tokfm.pl|torontosun.com|tvline.com|usatoday.com|usmagazine.com|variety.com|viralviralvideos.com|wallup.net|wannacomewith.com|wcnc.com|weather.com|wimp.com|windsorexpress.co.uk|woojr.com|worldoftravelswithkids.com|worldstar.com|worldstarhiphop.com|worldsurfleague.com|wunderground.com|wwd.com|wyborkierowcow.pl|wzzm13.com|ydr.com|yourcountdown.to|zdnet.com
+/^https:\/\/[0-9a-z]{7,25}\.com\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\/?(?:js\/)?[0-9_a-z]{6,16}\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\d|vendor))?(?:\.js)?(?:\?r=\d)?$/$script,3p,match-case,redirect=noopjs,to=com|~adatoolbar.com|~aswpsdkus.com|~chimpstatic.com|~clickiocmp.com|~mojirater.com|~polldaddy.com|~squareoffs.com|~succeedscene.com|~tallysight.com|~veraviews.com,_____,from=athlonsports.com|autoblog.com|bikemag.com|dengarden.com|mensfitness.com|mensjournal.com|parade.com|paradehomeandgarden.com|paradepets.com|pethelpful.com|powder.com|shophq.com|surfer.com|thespun.com|thestreet.com|travelhost.com
+/^https:\/\/[0-9a-z]{7,25}\.com\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\/?(?:js\/)?[0-9_a-z]{6,16}\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\d|vendor))?(?:\.js)?(?:\?r=\d)?$/$script,3p,match-case,redirect=noopjs,to=com|~adatoolbar.com|~aswpsdkus.com|~chimpstatic.com|~clickiocmp.com|~mojirater.com|~polldaddy.com|~squareoffs.com|~succeedscene.com|~tallysight.com|~veraviews.com,_____,from=komonews.com|wpgh53.com
+/^https:\/\/[a-z][0-9][0-9][0-9]\.[a-z]+\.com\/script\.js$/$script,1p,match-case,domain=com,redirect=noopjs
 /^https:\/\/grabify\.org\/[A-Z0-9]+$/$doc
 /^https?:\/\/chatgpt\.com\/ces\/v1\/[a-z]$/$xhr,domain=chatgpt.com|openai.com|sora.com,method=post
 /_/_/logClientError/*
@@ -879,6 +889,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /analytics/amp/*
 /analytics/analytics.$~xmlhttprequest,3p
 /analytics/analytics.js
+/analytics/analytics.js^$1p,script,redirect=noop.js
 /analytics/analytics.min.js
 /analytics/beacons/*
 /analytics/call-tracking.js
@@ -1004,6 +1015,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /appGoogleTagManager-
 /appdynamics/adrum-
 /appinsightor.min.js
+/appmeasurement.js$redirect=noopjs,domain=geoportal.kreis-reutlingen.de
 /apps/awin/*
 /apps/ba-rev/app_metrics
 /aptrk.js
@@ -1157,6 +1169,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /bydataAnalytics.js
 /c.*/CI0/*$image
 /c.gif?
+/c.gif?$image,redirect=1x1.gif,domain=web.skype.com
 /c.vialoops.com/*$image
 /c.wrating.com/*
 /c2.knock.app/t/*$image
@@ -1650,6 +1663,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /evercookie_get.js
 /evergage.js
 /evergage.min.js
+/evergage.min.js$redirect=noop.js,domain=homedepot.ca
 /evt.gif?
 /exactag.js
 /exittracker.js
@@ -1696,7 +1710,12 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /fingerprint.min.js
 /fingerprint/iife.min.js
 /fingerprint2.js
+/fingerprint2.js$script,3p,redirect=fingerprint2.js,important
+/fingerprint2.js$script,redirect=fingerprint2.js
 /fingerprint2.min.js
+/fingerprint2.min.js$redirect=fingerprint2.js,domain=support.halabtech.com
+/fingerprint2.min.js$script,3p,redirect=fingerprint2.js,important,domain=~abqjournal.com|~amateuralbum.net
+/fingerprint2.min.js$script,redirect=fingerprint2.js
 /fingerprint3.js
 /fingerprint3.min.js
 /firebase-analytics.js$script,domain=zefoy.com
@@ -1745,6 +1764,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /frontend-gtag.js
 /frontend-gtag.min.js
 /frontend-metrics^
+/frontend-metrics^$xhr,redirect=nooptext
 /frontend-sentry-
 /fsrscripts/triggerParams.js
 /funnel-builder/assets/live/js/tracks.min.js
@@ -1866,6 +1886,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /goAnalytics.js
 /google-listings-and-ads/js/build/gtag-events.js
 /google-nielsen-analytics.js
+/google-tag-manager.min.js$script,domain=511tactical.com,redirect=googletagmanager_gtm.js
 /google/analytics.js
 /googleAnal.js
 /googleAnalytics1.js
@@ -1910,11 +1931,13 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /gtm-listeners.js
 /gtm-suite.js
 /gtm.js
+/gtm.js$redirect=noopjs,domain=post.ch
 /gtm.min.js
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
 /gtmTracking.js
+/gtmetrics/*
 /gtrack?clientid=$image
 /gv-analytics/riveted.js
 /h.gif?
@@ -1995,6 +2018,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /images/*/analytics.js$domain=girlsofdesire.org
 /images/tingyun.js$script
 /img.gif?_rand=
+/img/ads/Spinner.png$image,redirect=1x1.gif
 /img?eid=
 /imgcount.cgi?
 /imgcount.php?
@@ -2763,6 +2787,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /pqt.email/o/*$image
 /pr.php?
 /prebid.pro.js
+/prebid/*$script,redirect=noopjs,domain=sports.yahoo.com
 /preferences.blackbull.com/r/*/open/*$image
 /preparecookies?callback=$domain=~mirapodo.de|~mytoys.de|~yomonda.de
 /prepixel?
@@ -3101,6 +3126,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /sluurpy_track.js
 /smart-pixel.min.js
 /smartTag.bundle.js
+/smartechclient.js^$script,to=netcore.co.in|netcoresmartech.com,redirect=noopjs,from=hdfcfund.com,important
 /smartpixel-1.js
 /smartpixel.$domain=~smartpixel.com|~smartpixel.tv
 /smarttag/smarttag-
@@ -3135,6 +3161,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /sp_analytics.js
 /sp_tracker.js
 /spacer.gif?
+/spacer.gif?$image,redirect=1x1.gif
 /spade.twitch.tv/track?data=$image
 /sparkpost.*/q/*$image
 /sparkpost.wetransfer.com/q/*$image
@@ -3733,6 +3760,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 /web-vitals-analytics.js
 /web-vitals-ga4.js
 /web-vitals-with-attribution.js
+/web-vitals.$script,redirect=noopjs,domain=amazon.com
 /web-vitals.iife.js
 /web/push?
 /webAnalytics/*
@@ -4076,6 +4104,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@/isomorphic/system/modules/ISC_Analytics.js$script,1p
 @@/mma/?t$image,domain=newsblaze.com
 @@/playvideo.php$frame,domain=myvidster.com
+@@/prebid-ads/adsensebase.js$script,redirect-rule=prebid-ads.js,domain=darkreading.com
 @@/signup.php?mode=async&action=show_security_code$image,1p
 @@/smartechclient.js^$script,to=netcore.co.in|netcoresmartech.com,from=hdfcfund.com
 @@/wp-content/plugins/popup-builder-$image,css,script,1p
@@ -4200,6 +4229,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||aliexpress.com^*?af=$3p,popup,domain=umidigi.com
 @@||allabout.co.jp/mtx_cnt.js$script,~third-party
 @@||alphaapi.brandify.com/rest/clicktrack$xmlhttprequest,domain=traderjoes.com
+@@||amazon-adsystem.com/*/apstag.js$script,redirect-rule,domain=weather.com
+@@||amazon-adsystem.com/*/apstag.js$script,redirect-rule=amazon_apstag.js,domain=video.sky.it
 @@||amazon-adsystem.com/aax2/apstag.js$script,domain=index.hr
 @@||amazon.*/action-impressions/1/OP/$xhr,1p
 @@||amazon.jobs/assets/analytics-$script,1p
@@ -4224,6 +4255,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||analytics.edgesuite.net/html5/akamaihtml5-min.js$script,domain=sky.de
 @@||analytics.global.sky.com/sky-tags/*/sky-tags-without-adobe.min.js$script,1p
 @@||analytics.google.com/analytics/$~third-party
+@@||analytics.google.com^$domain=firebase.google.com
 @@||analytics.itunes.apple.com^$~third-party
 @@||animeland.us^$script,1p
 @@||aniview.com/api/$script,xhr,domain=gamingbible.co.uk
@@ -4303,6 +4335,9 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||assets.adobedtm.com/*.js$script,domain=accounts.o2.co.uk
 @@||assets.adobedtm.com/*/satelliteLib-$script,domain=mitelcel.com
 @@||assets.adobedtm.com/*source.min.js$script,domain=msds.open.ac.uk
+@@||assets.adobedtm.com/extensions/*/AppMeasurement$script,domain=conad.it
+@@||assets.adobedtm.com/extensions/*/AppMeasurement$script,domain=medscape.com
+@@||assets.adobedtm.com/extensions/*/AppMeasurement$script,domain=trygghansa.se
 @@||assets.adobedtm.com/extensions/*/AppMeasurement.min.js$domain=bestbuy.ca|identity.healthsafe-id.com|nbc.com|subwy.com|tatamotors.com|usanetwork.com
 @@||assets.adobedtm.com/extensions/*/AppMeasurement.min.js$script,domain=los40.com
 @@||assets.adobedtm.com/extensions/*/AppMeasurement_Module_ActivityMap.min.js$script,domain=euronews.com
@@ -4333,6 +4368,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||b-cdn.net^*-adap.jpg$image,domain=techxplore.com
 @@||b-cloud.templatebank.com/js/gtag.js$~third-party
 @@||babiato.co/conversations/$1p
+@@||baidu.com/api/bidder/$domain=jump2.bdimg.com
 @@||bam.nr-data.net^$script,domain=kapwing.com
 @@||bam.nr-data.net^$xmlhttprequest,domain=abema.tv
 @@||bamgrid.com^$domain=disneyplus.com|starplus.com
@@ -4367,11 +4403,13 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||boot.pbstck.com/*/adm/$domain=vaughn.live
 @@||boots.*/wcsstore/eBootsStorefrontAssetStore/javascript/Analytics.js$xhr,1p
 @@||bostonglobe.com/login/js/lib/AppMeasurement.js$~third-party
+@@||bounceexchange.com^$domain=thelaundress.com
 @@||browser-intake-datadoghq.com^$xmlhttprequest,domain=grubhub.com|mightyape.co.nz
 @@||browser-intake-datadoghq.eu^$xmlhttprequest,domain=sncf-connect.com
 @@||browser.covatic.io/sdk/v1/bauer.js$script,domain=hellorayo.co.uk
 @@||browser.events.data.microsoft.com/onecollector/$script,xmlhttprequest,domain=microsoft.com
 @@||browser.sentry-cdn.com/*/bundle.min.js$script,domain=blick.ch
+@@||browser.sentry-cdn.com^$domain=acustica-audio.com|alphaxiv.org|dic.pixiv.net|doconcall.com.my|eco-clobber.co.uk|fundhero.io|marshmallow-qa.com|members.bifa.film|menshealth.com|ocado.com|pocketguard.com|podcasty.seznam.cz|roomster.com|shop.dns-net.de|spacemarket.com|timesprime.com|vivareal.com.br|womenshealthmag.com
 @@||btstatic.com/tag.js$script,domain=vw.com
 @@||btvplus.bg/static/bg/shared/vjs/videojs-contrib-ads.js$script,1p
 @@||bugsnag.com^$~third-party,domain=app.bugsnag.com
@@ -4535,10 +4573,12 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||click.allkeyshop.com/*&source=allkeyshop.com$doc
 @@||click.redditmail.com^*ref_source=email
 @@||client.perimeterx.net/PXzYvFOXaC/main.min.js$script,domain=chegg.com
+@@||clouderrorreporting.googleapis.com^$domain=waze.com
 @@||cloudflare.com/ajax/libs/*$script,domain=androidcentral.com
 @@||cloudflare.com/ajax/libs/fingerprintjs2/$domain=extracttable.com|fckrasnodar.ru|login.kroton.com.br
 @@||cloudflare.com/cdn-cgi/trace$domain=d1milano.com|gingerfulhair.com|infyspringboard.onwingspan.com|injora.com|kiichin.com|myair.resmed.com|twgtea.com
 @@||cloudflare.com/cdn-cgi/trace$xhr,domain=54647.io
+@@||cloudflare.com/cdn-cgi/trace$xhr,redirect-rule=noop.txt,domain=benchmarkuniverse.com
 @@||cloudflareinsights.com/beacon.min.js$script,domain=app.uniswap.org
 @@||cloudfront.loggly.com/js/loggly.tracker-2.1.min.js$script,domain=rte.ie
 @@||cloudfront.net/ad-navi/$css,image,domain=kinro.ntv.co.jp
@@ -4561,6 +4601,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||cmp.lemonde.fr/html/lemonde/wall-tunnel-abo-essential.html?css=/css/lemonde/wall.min.css$xhr,1p
 @@||cmp.lemonde.fr/js/lemonde.min.js$script,1p
 @@||cmp.telerama.fr/js/telerama.min.js$~third-party
+@@||cmp.uniconsent.com^$domain=photopea.com
 @@||cnet.com/a/video-player/uvpjs-rv/$script,~third-party
 @@||cnn.com/.element/apps/cvp/3.0/cfg/spider/cnn/expansion/ad_policy.xml$xhr,domain=cnn.com
 @@||code.adsales.snidigital.com/conf/ads-config.js$script,domain=foodnetwork.com
@@ -4587,6 +4628,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||connatix.com/core/story^$xhr,method=post,3p,domain=adweek.com
 @@||connatix.com/min/connatix.renderer.infeed.min.js$domain=accuweather.com|collider.com|gamepress.gg|salon.com
 @@||connatix.com/player.js$3p,script,domain=decider.com|nypost.com|pagesix.com
+@@||connatix.com^$script,domain=accuweather.com
+@@||connatix.com^$script,domain=deadline.com
 @@||connect.facebook.*/*/AudienceNetworkPrebid.js$script,domain=cbssports.com
 @@||connect.facebook.net/*/fbevents.js$xmlhttprequest,domain=manhastro.net
 @@||connect.facebook.net^*/fbevents.js$domain=elinoi.com
@@ -4597,6 +4640,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||content.gap.com/fp/*.js$script,1p
 @@||content.ingbank.pl^
 @@||content.online-banking.sabbnet.com/app/group/gpib/cmn/js/webtrends.js^$script,1p
+@@||cookiebot.com^$domain=cosmohairshop.de|ellisphere.com|storyhouseegmont.com
 @@||cookiebot.eu^$domain=logistics.vr.fi
 @@||cookielaw.org^*/OtAutoBlock.js$domain=bancsabadell.com|darkreading.com|uphold.com
 @@||coral.coralproject.net^
@@ -4623,6 +4667,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||curiositystream.com.first-party-js.datadome.co^$script,domain=curiositystream.com
 @@||curos.ca/res/*/resources/scripts/lib/fingerprint.js$~third-party
 @@||cvs.com/shop-assets/js/VisitorAPI.js$~third-party
+@@||cxense.com/cx.cce.js$domain=bizjournals.com|businessinsider.de|cxpublic.com|diamond.jp|handelsblatt.com|harpersbazaar.com|hochi.news|inquirer.com|j-cast.com|mainichi.jp|marketwatch.com|nikkansports.com|shueisha.co.jp|tarzanweb.jp|tn.com.ar|tvnet.lv|wsj.com
 @@||cxense.com/cx.js$domain=13.cl|bizjournals.com|businessinsider.de|businessinsider.jp|computerbild.de|cyclestyle.net|diamond.jp|gizmodo.jp|handelsblatt.com|harpersbazaar.com|hochi.news|inquirer.com|j-cast.com|journaldequebec.com|ksml.fi|mainichi.jp|marketwatch.com|nikkansports.com|nippon.com|savonsanomat.fi|shueisha.co.jp|str.toyokeizai.net|tarzanweb.jp|tn.com.ar|tv-tokyo.co.jp|tvnet.lv|wsj.com
 @@||cxense.com/cx.js$script,domain=letelegramme.fr
 @@||cxense.com/document/search?
@@ -4675,6 +4720,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||ddbm2.paypal.com.first-party-js.datadome.co^$script,xmlhttprequest,domain=id.venmo.com
 @@||de-config.sensic.net/sui-connector.js$script,domain=sportschau.de
 @@||dekra-akademie.de/resource/*/eCom_FrontendV3/assets/js/gtm.js$~third-party
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||delivery.satr.jp^$script,domain=mieru-ca.com
 @@||delmarlearning.com^$1p,script
 @@||delta.com/dlhome/ruxitagentjs$~third-party
@@ -4816,6 +4862,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||fpjscdn.net/*/loader_$script,domain=boomy.com
 @@||fplay.online/log_event$~third-party,xmlhttprequest
 @@||fpnpmcdn.net/v*/loader$script,domain=app.writesonic.com
+@@||fpt.microsoft.com^$domain=account.microsoft.com|fpt.microsoft.com
 @@||franceinfo.fr/assets/*/piano-analytics/piano-analytics-$script,~third-party
 @@||freebcc.org/assets/img/ad_$image
 @@||freegeoip.app/json/*$xhr,domain=hamwaves.com
@@ -4826,6 +4873,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||frosmo.com/tally-weijl-product-listing/$xhr,domain=tally-weijl.com
 @@||ftb.ca.gov/js/webtrends.min.js$script,1p
 @@||ftse.com/Products/*/scripts/analytics_$script,1p
+@@||fundingchoicesmessages.google.com/b/pub-$script,3p,redirect-rule
 @@||fundingchoicesmessages.google.com/f/$script,domain=fanatik.com.tr|milliyet.com.tr|posta.com.tr
 @@||fundingchoicesmessages.google.com/i/$script,domain=sudokugame.org
 @@||fundingchoicesmessages.google.com/i/pub-$script,domain=fanatik.com.tr|milliyet.com.tr|posta.com.tr
@@ -4874,13 +4922,26 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||glookup.info/api/json/$domain=grabify.link
 @@||gnar.grammarly.com/events$xmlhttprequest,domain=account.grammarly.com
 @@||go-links.net/stylesheets/ads.css$css,1p
+@@||go-mpulse.net^$domain=costcobusinessdelivery.com
 @@||go.com/disneyid/responder$frame,1p
 @@||go.ezodn.com/beardeddragon/$script,domain=wnynewsnow.com
 @@||go.ezodn.com/tardisrocinante/$script,3p,domain=neurotray.com
 @@||go.ezodn.com^$css,image,3p,domain=neurotray.com
 @@||go.pardot.com/$frame,domain=womensworldbanking.org
 @@||go.redirectingat.com^$popup,3p,domain=slickdeals.net
+@@||google-analytics.com/analytics.js$domain=beinsports.com|brooklinen.com|carnesvizzera.ch|cmoa.jp|ecmweb.com|enmotive.com|healthrangerstore.com|hobbyhall.fi|infoconso-multimedia.fr|jackbox.tv|k2radio.com|koel.com|kowb1290.com|ligtv.com.tr|meritonsuites.com.au|nabortu.ru|news.gamme.com.tw|novatv.bg|papajohns.com|poiskstroek.ru|rzd.ru|saturn.at|schweizerfleisch.ch|skaties.lv|stressless.com|teddyfood.com|tracking.narvar.com|tradera.com|tribuna.com|truwin.com|tuasaude.com|unicef.de|viandesuisse.ch|vox.de|westernunion.com|worldsbiggestpacman.com|xxl.se
+@@||google-analytics.com/analytics.js$domain=bihann.com|nehannn.com
+@@||google-analytics.com/analytics.js$domain=masstransitmag.com
+@@||google-analytics.com/analytics.js$redirect-rule,script,domain=mond.how
+@@||google-analytics.com/analytics.js$script,3p,redirect-rule,domain=k2radio.com|kowb1290.com|koel.com|loudwire.com
 @@||google-analytics.com/analytics.js$script,domain=developers.google.com
+@@||google-analytics.com/analytics.js$script,redirect-rule,domain=nordvpn.com
+@@||google-analytics.com/analytics.js$script,redirect-rule,domain=youtube.videodeck.net
+@@||google-analytics.com/analytics.js$script,redirect-rule=google-analytics.com/analytics.js,domain=indigenousoap.com
+@@||google-analytics.com/analytics.js$script,redirect-rule=google-analytics.com/analytics.js,domain=layrite.com
+@@||google-analytics.com/analytics.js$script,redirect-rule=google-analytics.com/analytics.js,domain=ultimateclassicrock.com
+@@||google-analytics.com/analytics.js$script,redirect-rule=google-analytics.com/analytics.js:5,domain=stern.de
+@@||google-analytics.com/analytics.js$script,redirect-rule=google-analytics.com/analytics.js:5,domain=xeroshoes.com
 @@||google-analytics.com/analytics.js$xmlhttprequest,domain=manhastro.net
 @@||google-analytics.com/collect?v=$domain=lineup11.net
 @@||google-analytics.com/ga.js$domain=meritonsuites.com.au|realpage.com
@@ -4891,6 +4952,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||google-analytics.com/plugins/ua/ec.js$domain=saturn.at|teddyfood.com|xxl.se
 @@||google-analytics.com/plugins/ua/linkid.js$domain=ecmweb.com
 @@||google-analytics.com/urchin.js$domain=record.xl.pt
+@@||google-analytics.com^$domain=analytics.google.com
+@@||google-analytics.com^$redirect-rule,domain=invisibleoranges.com|nj1015.com|tasteofcountry.com|wyrk.com|xxlmag.com
 @@||google.*/search$popup
 @@||google.com/adsense/search/ads.js$script,domain=diigo.com
 @@||google.com/afsonline/*$script,domain=newser.com
@@ -4906,18 +4969,100 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||googleapis.com/xxx-mightyparty.appspot.com/$3p,xhr,script,frame
 @@||googleoptimize.com/optimize.js$domain=binglee.com.au|grasshopper.com|in.bookmyshow.com|inquirer.com|investing.com|lacomer.com.mx|lodgecastiron.com|tentree.ca|virginmedia.com
 @@||googleoptimize.com/optimize.js?$domain=eventim.de
+@@||googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,domain=html5.gamedistribution.com
 @@||googletagmanager.com/gtag/*$script,domain=redx.com.bd
 @@||googletagmanager.com/gtag/destination?$domain=sloways.eu
 @@||googletagmanager.com/gtag/js$3p,script,domain=trinket.io
 @@||googletagmanager.com/gtag/js$domain=17track.net|5ch.io|9to5mac.com|academy.com|acornonline.com|aena.es|afisha.timepad.ru|aliexpress.com|app.joinhandshake.com|carhartt-wip.com|cbslocal.com|checkout.ao.com|cmoa.jp|cnet.com|cram.com|devclass.com|dholic.co.jp|ecmweb.com|ejgiftcards.com|enmotive.com|espressif.com|euronics.ee|factory.pixiv.net|fanpage.it|farmaciabolli1833.it|game.anymanager.io|gamelog.apexlegends-leaksnews.com|globo.com|gmanetwork.com|herculesstands.com|homeinspector.org|honeystinger.com|hostingvergelijker.nl|huion.com|inforesist.org|kawasaki.com|kinepolis.be|kinepolis.ch|kinepolis.es|kinepolis.fr|kinepolis.lu|kinepolis.nl|liene-life.com|livongo.com|m.putlocker.how|malegislature.gov|mall.heiwa.jp|mirrativ.com|modehasen.de|mond.how|montcopa.org|mopar.com|msm-wroclaw.pl|nihontsushin.com|o2.co.uk|oko.sh|oxylabs.io|panflix.com.br|papajohns.com|plex.tv|pptvhd36.com|proxyorb.com|radiosarajevo.ba|redstoneonline.jp|rhbgroup.com|rintraccialamiaspedizione.it|royalcams.com|schwab.com|seatmaps.com|showroom-live.com|skylar.com|slink.ptit.edu.vn|sloways.eu|square-enix.com|starblast.io|supplementmart.com.au|ticketmaster.com|timparty.tim.it|toptal.com|trespa.info|truckspring.com|virginmedia.com|virginplus.ca|webstatus.dev|winefolly.com|winhappy.com|wps.com|xl-bygg.no|zf1.tohoku-epco.co.jp|zipair.net
 @@||googletagmanager.com/gtag/js$script,domain=all.accor.com|login.accor.com
+@@||googletagmanager.com/gtag/js$script,redirect-rule,domain=alltron.ch
+@@||googletagmanager.com/gtag/js$script,redirect-rule,domain=contactpoints.org
+@@||googletagmanager.com/gtag/js$script,redirect-rule=googletagmanager_gtm.js:5,domain=myshows.me
+@@||googletagmanager.com/gtag/js$script,redirect-rule=googletagmanager_gtm.js:5,domain=trovvve.com
+@@||googletagmanager.com/gtag/js$script,redirect-rule=googletagmanager_gtm.js:5,domain=xeroshoes.com
 @@||googletagmanager.com/gtag/js$xmlhttprequest,domain=manhastro.net
 @@||googletagmanager.com/gtag/js?id=G$script,domain=riteaid.com
+@@||googletagmanager.com/gtm.js$domain=3djuegosguias.com|3djuegospc.com|9to5mac.com|acehardware.com|acornonline.com|adorama.com|ads.spotify.com|aena.es|aeon.co.jp|aeromexico.com|afisha.timepad.ru|airhaifa.com|aliexpress.com|almamedia.fi|ampparit.com|anacondastores.com|animeanime.jp|anond.hatelabo.jp|app.joinhandshake.com|applesfera.com|aruba.it|arvopaperi.fi|atgtickets.com|atlasobscura.com|atptour.com|aussiebum.com|auth.max.com|autobild.de|autoplus.fr|autorevue.cz|avis.com|axeptio.eu|b2c.voegol.com.br|backcountry.com|baywa-re.com|bbcgoodfood.com|benesse-style-care.co.jp|besplatka.ua|beterbed.nl|betten.de|biletix.com|binglee.com.au|bombas.com|book.impress.co.jp|bsa-whitelabel.com|bunte.de|businessinsider.jp|butcherblockco.com|bybit.com|bybitglobal.com|caminteresse.fr|campograndenews.com.br|canadiantire.ca|capital.it|carcareplus.jp|carhartt-wip.com|casa.it|cashier.dmm.co.jp|cashier.dmm.com|ccleaner.com|cdek.ru|cdon.fi|checkout.ao.com|chipotle.com|chronopost.fr|cinemacafe.net|cityheaven.net|ckdtrialfinder.natera.com|clickup.com|cmoa.jp|como.fi|complex.com|compradiccion.com|computerbild.de|coolermaster.com|cora.fr|cosmo-hairshop.de|costco.co.jp|costco.co.uk|courses.monoprix.fr|cram.com|crello.com|currys.co.uk|cyclestyle.net|cyclingnews.com|cypress.io|dazeddigital.com|de.hgtv.com|deejay.it|dengekionline.com|dholic.co.jp|digitalocean.com|directoalpaladar.com|directv.com|dlsite.com|dmax.de|dmv.ca.gov|doodle.com|dropps.com|e15.cz|easternbank.com|eat.co.nz|ecmweb.com|ecovacs.com|edwardjones.com|eki-net.com|elcorteingles.es|elnuevodia.com|enmotive.com|episodi.fi|eprice.it|ergotron.com|espinof.com|euronics.ee|euronics.it|expressvpn.com|famesupport.com|fandom.com|farmaciabolli1833.it|feex.co.il|festoolusa.com|finanzen.at|finanzen.ch|finanzen.net|findernet.com|flets.com|flytap.com|focus.de|formula1.com|fortress.com.hk|fortune.com|freenet-funk.de|froxy.com|fum.fi|gamebusiness.jp|gamespark.jp|genbeta.com|glamusha.ru|globalblue.com|globo.com|gorillamind.com|grandhood.dk|gravitydefyer.com|gumtree.com|harveynorman.co.nz|harveynorman.com.au|hatenacorp.jp|headlightrevolution.com|hepsiburada.com|herculesstands.com|hobbyhall.fi|hobbystock.jp|hokkaido-np.co.jp|homeinspector.org|hostingvergelijker.nl|hotelfountaingate.com.au|idealo.at|idealo.co.uk|idealo.de|idealo.es|idealo.fr|idealo.it|iexprofs.nl|iltalehti.fi|independent.co.uk|inferno.fi|inside-games.jp|insiderstore.com.br|insightsoftware.com|investor.natera.com|iodonna.it|iphoneitalia.com|ireland.ie|j-wave.co.jp|jalan.net|jbhifi.co.nz|jbhifi.com.au|jn.pt|join.kazm.com|journaldunet.com|jreastmall.com|junonline.jp|kakuyomu.jp|karriere.at|karriere.heldele.de|kauppalehti.fi|kedronparkhotel.com.au|kfc.co.jp|kilian-metall.de|kinepolis.be|kinepolis.ch|kinepolis.es|kinepolis.fr|kinepolis.lu|kinepolis.nl|kitamura.jp|komputronik.pl|konami.com|kontan.co.id|la7.it|ladepeche.fr|larousse.fr|lastampa.it|lasvegasentuidioma.com|lbc.co.uk|lecker.de|lequipeur.com|level.travel|libellud.com|life.fi|lift.co.za|linternaute.com|lippu.fi|locautorent.com|loopearplugs.com|luko.eu|m1.com|m2o.it|magazineluiza.com.br|mainichi.jp|makitani.net|mall.heiwa.jp|mangaseek.net|marks.com|mcgeeandco.com|mecindo.no|mediamarkt.nl|medibank.com.au|medibankoshc.com.au|mediuutiset.fi|mercell.com|meritonsuites.com.au|midilibre.fr|mikrobitti.fi|mirapodo.de|mobilmania.cz|montcopa.org|morimotohid.com|mustar.meitetsu.co.jp|mycar-life.com|mysmartprice.com|nanikanokami.github.io|nap-camp.com|net-chuko.com|netcombo.com.br|news-postseven.com|newscafe.ne.jp|nexon.com|nflgamepass.com|ngv.vic.gov.au|nielsendodgechryslerjeepram.com|nihontsushin.com|noelleeming.co.nz|nordvpn.com|nourison.com|nove.tv|nowtv.com.tr|o2.co.uk|oakandfort.com|odia.ig.com.br|oetker-shop.de|okwave.jp|olx.ro|onepodcast.it|online-shop.mb.softbank.jp|online.ysroad.co.jp|onlineshop.ocn.ne.jp|order.fiveguys.com|orpi.com|oxylabs.io|papajohns.com|pccomponentes.com|petsathome.com|petzl.com|pgatoursuperstore.com|philips.com|pioneer.eu|plaion.com|plantsome.ca|plex.tv|pohjanmaanhyvinvointi.fi|poprosa.com|porsche.com|portofoonwinkel.nl|post.ch|posti.fi|pptvhd36.com|primeoak.co.uk|prisjakt.nu|prisonfellowship.org|prizehometickets.com.au|proxyscrape.com|qrcode-monkey.com|radiko.jp|radiobob.de|radiorur.de|rbbtoday.com|reanimal.jp|remax.com.ar|resemom.jp|response.jp|rhbgroup.com|rocketnews24.com|rtl.de|rumba.fi|rustih.ru|rydercup.com|sanwacompany.co.jp|saraiva.com.br|saturn.at|savethechildren.it|scan.netsecurity.ne.jp|sciencesetavenir.fr|scotsman.com|service.smt.docomo.ne.jp|servicing.loandepot.com|shonenjumpplus.com|shop.clifbar.com|shop.moen.com|shoprite.com|sloways.eu|smartbox.com|soranews24.com|soundguys.com|soundi.fi|spektrum.de|sport1.de|sportingnews.com|sportiva.shueisha.co.jp|sportmaster.ru|spyder7.com|stage.parco.jp|store-jp.nintendo.com|str.toyokeizai.net|stressless.com|stuttgarter-nachrichten.de|subscribe.greenbuildingadvisor.com|sunnybankhotel.com.au|superesportes.com.br|support.bose.com|support.brother.com|support.creative.com|support.knivesandtools.com|swarajyamag.com|swb.de|talent.lowes.com|talouselama.fi|tbsradio.jp|teddyfood.com|tekniikkatalous.fi|telia.no|thecw.com|theretrofitsource.com|thesandshotel.com.au|tickethour.com|ticketmaster.ae|ticketmaster.at|ticketmaster.be|ticketmaster.ca|ticketmaster.ch|ticketmaster.cl|ticketmaster.co.il|ticketmaster.co.nz|ticketmaster.co.uk|ticketmaster.co.za|ticketmaster.com|ticketmaster.com.au|ticketmaster.com.br|ticketmaster.com.mx|ticketmaster.cz|ticketmaster.de|ticketmaster.dk|ticketmaster.es|ticketmaster.fi|ticketmaster.fr|ticketmaster.gr|ticketmaster.ie|ticketmaster.it|ticketmaster.nl|ticketmaster.no|ticketmaster.pe|ticketmaster.pl|ticketmaster.se|ticketmaster.sg|tickets.georgiaaquarium.org|tide.com|tilt.fi|time.com|tivi.fi|tixcraft.com|tn.com.ar|tomshw.it|topper.com.br|toyota-forklifts.se|trademe.co.nz|tradera.com|transa.ch|tredz.co.uk|trendencias.com|trendenciashombre.com|trendyol-milla.com|trendyol.com|trespa.info|tribuna.com|truckspring.com|tugatech.com.pt|tumi.com|tv-asahi.co.jp|type.jp|uclabruins.com|unieuro.it|uniqlo.com|upc.pl|upwork.com|uqr.to|uusisuomi.fi|veho.fi|vidaextra.com|video.lacnews24.it|video.repubblica.it|vip.de|virginmedia.com|vitonica.com|viviennewestwood-tokyo.com|vox.de|vtvgo.vn|vuokraovi.com|wamiz.com|watson.ch|watsons.com.tr|willyweather.com.au|workingclassheroes.co.uk|wowma.jp|wpb.shueisha.co.jp|www.gov.pl|xatakamovil.com|xxl.se|ybt.sapporobeer.jp|ymobile.jp|yotsuba-shop.com|youpouch.com|zakzak.co.jp|zazzle.com|zennioptical.com|zf1.tohoku-epco.co.jp|zinio.com|zipair.net|zive.cz|zozo.jp
+@@||googletagmanager.com/gtm.js$domain=blaklader.at|blaklader.be|blaklader.ca|blaklader.com|blaklader.cz|blaklader.de|blaklader.dk|blaklader.ee|blaklader.es|blaklader.fi|blaklader.fr|blaklader.ie|blaklader.it|blaklader.nl|blaklader.no|blaklader.pl|blaklader.se|blaklader.uk
+@@||googletagmanager.com/gtm.js$domain=buhitter.com
+@@||googletagmanager.com/gtm.js$domain=masstransitmag.com
+@@||googletagmanager.com/gtm.js$domain=nissan.co.jp
+@@||googletagmanager.com/gtm.js$domain=pointmall.rakuten.co.jp
 @@||googletagmanager.com/gtm.js$script,3p,domain=al.com|cleveland.com|lehighvalleylive.com|masslive.com|mlive.com|nj.com|oregonlive.com|pennlive.com|silive.com|syracuse.com
+@@||googletagmanager.com/gtm.js$script,3p,redirect-rule,domain=k2radio.com|kowb1290.com|koel.com|loudwire.com
+@@||googletagmanager.com/gtm.js$script,domain=aarhustech.dk
+@@||googletagmanager.com/gtm.js$script,domain=abcam.com
+@@||googletagmanager.com/gtm.js$script,domain=akbank.com
+@@||googletagmanager.com/gtm.js$script,domain=all.accor.com|login.accor.com
+@@||googletagmanager.com/gtm.js$script,domain=app.conte.it
+@@||googletagmanager.com/gtm.js$script,domain=carvana.com
+@@||googletagmanager.com/gtm.js$script,domain=coronavirus.vic.gov.au
+@@||googletagmanager.com/gtm.js$script,domain=dpoint.jp
+@@||googletagmanager.com/gtm.js$script,domain=dzonline.de|marveloptics.com|wn.de
+@@||googletagmanager.com/gtm.js$script,domain=eclipse.org
+@@||googletagmanager.com/gtm.js$script,domain=festool.*|festoolcanada.com|festoolusa.com
+@@||googletagmanager.com/gtm.js$script,domain=findmystreet.co.uk
+@@||googletagmanager.com/gtm.js$script,domain=formulatv.com
+@@||googletagmanager.com/gtm.js$script,domain=freepik.com
+@@||googletagmanager.com/gtm.js$script,domain=fullcontact.com
+@@||googletagmanager.com/gtm.js$script,domain=gall.nl
+@@||googletagmanager.com/gtm.js$script,domain=giftcards.com
+@@||googletagmanager.com/gtm.js$script,domain=girlsnews.tv
+@@||googletagmanager.com/gtm.js$script,domain=hellofresh.com
+@@||googletagmanager.com/gtm.js$script,domain=holidaypark.de
+@@||googletagmanager.com/gtm.js$script,domain=insideevs.com
+@@||googletagmanager.com/gtm.js$script,domain=kaspersky.fr
+@@||googletagmanager.com/gtm.js$script,domain=kingarthurbaking.com
+@@||googletagmanager.com/gtm.js$script,domain=lacuracao.pe|mumzworld.com|teds.com.au|tsbohemia.cz|target.com.au
+@@||googletagmanager.com/gtm.js$script,domain=lavanguardia.com
+@@||googletagmanager.com/gtm.js$script,domain=mavic.com
+@@||googletagmanager.com/gtm.js$script,domain=megacritic.ru
+@@||googletagmanager.com/gtm.js$script,domain=microcenter.com
+@@||googletagmanager.com/gtm.js$script,domain=movistar.es
+@@||googletagmanager.com/gtm.js$script,domain=nespresso.com
+@@||googletagmanager.com/gtm.js$script,domain=nrj-play.fr
+@@||googletagmanager.com/gtm.js$script,domain=nykaa.com
+@@||googletagmanager.com/gtm.js$script,domain=pec.it
+@@||googletagmanager.com/gtm.js$script,domain=pochta.ru
+@@||googletagmanager.com/gtm.js$script,domain=radio-canada.ca
+@@||googletagmanager.com/gtm.js$script,domain=radiox.co.uk
+@@||googletagmanager.com/gtm.js$script,domain=rappi.com.mx
+@@||googletagmanager.com/gtm.js$script,domain=reuters.com
+@@||googletagmanager.com/gtm.js$script,domain=riteaid.com
+@@||googletagmanager.com/gtm.js$script,domain=savethechildren.*
+@@||googletagmanager.com/gtm.js$script,domain=shakeshack.com
+@@||googletagmanager.com/gtm.js$script,domain=shockwave.com
+@@||googletagmanager.com/gtm.js$script,domain=slack.com
+@@||googletagmanager.com/gtm.js$script,domain=suspilne.media
+@@||googletagmanager.com/gtm.js$script,domain=tele2.ee
+@@||googletagmanager.com/gtm.js$script,domain=thenorthface.com
+@@||googletagmanager.com/gtm.js$script,domain=vier.be
+@@||googletagmanager.com/gtm.js$script,domain=villeroy-boch.fr
+@@||googletagmanager.com/gtm.js$script,domain=vw-sklep.pl
+@@||googletagmanager.com/gtm.js$script,domain=well.ca
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=bela.gifts
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=corsair.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=jumbo.cl
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=lingvolive.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=lyssna.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=mf-realty.jp
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=oxylabs.io
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=rocketnews24.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule,domain=simon.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule=googletagmanager.com/gtm.js,domain=autotrader.ca
+@@||googletagmanager.com/gtm.js$script,redirect-rule=googletagmanager.com/gtm.js,domain=ultimateclassicrock.com
+@@||googletagmanager.com/gtm.js$script,redirect-rule=googletagmanager_gtm.js:5,domain=kleinanzeigen.de
+@@||googletagmanager.com/gtm.js$script,redirect-rule=googletagmanager_gtm.js:5,domain=stern.de
+@@||googletagmanager.com/gtm.js$script,redirect-rule=googletagmanager_gtm.js:5,domain=xeroshoes.com
 @@||googletagmanager.com/gtm.js^$script,3p,domain=accounts.mailerlite.com
 @@||googletagmanager.com/gtm.js^$script,domain=cwtv.com
+@@||googletagmanager.com^$redirect-rule,domain=invisibleoranges.com|nj1015.com|tasteofcountry.com|wyrk.com|xxlmag.com
 @@||googletagmanager.com^$script,domain=subscriptions.amd.com
+@@||googletagmanager.com^$script,redirect-rule,domain=charleyharper.com|charleyharperartstudio.com|charleyharperwholesale.com|fabframes.com|fabulousframesandart.com
+@@||googletagservices.com/tag/js/gpt.js$domain=fukuishimbun.co.jp
+@@||googletagservices.com/tag/js/gpt.js$domain=globe.adsbexchange.com|hostednovel.com|getemoji.com|concertarchives.org|mouse-sensitivity.com|thisisanfield.com|titantv.com|baeldung.com|creaders.net|virtualpiano.net|phoronix.com|androidheadlines.com|myabandonware.com|gamerescape.com|knowt.com|lse.co.uk|thenation.com|smithsonianmag.com|flightconnections.com|adsoftheworld.com|camelcamelcamel.com|emojipedia.org|boingboing.net|flightaware.com|pc-builds.com|fragrantica.*|newrepublic.com|wenxuecity.com|aerowitter.com|aerolla.net|box.live|neowin.net|online-python.com|forums.hfboards.com|latribuna.hn|flightsim.to|vsco.co|baseball-reference.com|onlineradiobox.com|tapology.com|u.gg
 @@||googletagservices.com/tag/js/gpt.js$script,domain=blastingnews.com
+@@||googletagservices.com/tag/js/gpt.js$script,redirect-rule,domain=thedailybeast.com
 @@||googletagservices.com/tag/js/gpt.js$xmlhttprequest
 @@||graph.facebook.com^$xhr,domain=merriam-webster.com
 @@||groove.tapfiliate.com^$1p
@@ -5042,6 +5187,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||jobillico.com/js/vuejs/gtag/gtag.js$script,1p
 @@||join.southerncross.co.nz/quote/_assets/js/sx/app/helpers/gtm.js
 @@||josiad.ns.nl/DG/DEFAULT/$xmlhttprequest
+@@||js-agent.newrelic.com^$domain=alliantcreditunion.com|giftcards.com|kapwing.com|live.griiip.com
 @@||js-agent.newrelic.com^$script,domain=abema.tv
 @@||js-cdn.dynatrace.com/jstag/$domain=fido.ca
 @@||js.appboycdn.com/web-sdk/$domain=kfc.co.jp
@@ -5051,6 +5197,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||js.helltraffic.com/fluidplayer/$script,css,domain=tubewolf.com
 @@||js.maxmind.com/js/apis/geoip2/*/geoip2.js$script,domain=12handz.com
 @@||js.monitor.azure.com/scripts/$script,domain=efilecabinet.net
+@@||js.monitor.azure.com/scripts/c/ms.analytics-web-4.min.js$domain=visualstudio.microsoft.com
 @@||js.sentry-cdn.com^$script,domain=app.homebinder.com|bolt.new|book.dmm.com|etsy.com|interacty.me|jobs.ch|pizzahut.com.au
 @@||js.spotx.tv/directsdk/$script,domain=bloomberg.*
 @@||jsdelivr.net^*/keen-tracking.min.js$domain=nextquotidiano.it
@@ -5067,6 +5214,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||kameleoon.eu/kameleoon.js$script,domain=buttercloth.com|jules.com
 @@||kameleoon.io/geolocation^$domain=welt.de
 @@||kameleoon.io/ip^$domain=welt.de
+@@||karte.io/libs/tracker.$domain=online.ysroad.co.jp|zf1.tohoku-epco.co.jp|zozo.jp
 @@||kataweb.it/wt/wt.js?http$domain=gelocal.it|video.huffingtonpost.it|video.ilsecoloxix.it|video.lastampa.it|video.repubblica.it
 @@||kcjervis.github.io/jervis/static/media/src/images/ships/banner/
 @@||keytiles.com/tracking/$script,domain=blikk.hu
@@ -5095,6 +5243,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||lasicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs.ga.js?$script,~third-party
 @@||last.fm/static/js-build/tracking/tealium-utag-set.js$script,1p
 @@||leadpages.io/analytics/v1/observations/capture?$xmlhttprequest
+@@||leanplum.com^$domain=arkadium.com
 @@||lebigdata.fr/detroitchicago/$script,1p
 @@||legendstracking.com/js/legends-tracking.js$~third-party
 @@||lenovo.com/_ui/desktop/common/js/AdobeAnalyticsEvent.js$script,~third-party
@@ -5150,6 +5299,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||matomo.paizo.com/piwik.js$1p
 @@||matsukiyococokara-online.com/store/*/rtoaster.js
 @@||maxmind.com/geoip/$xmlhttprequest,domain=ibanez.com
+@@||maxmind.com^*/geoip.js$domain=aljazeera.com|ballerstatus.com|bikemap.net|carltonjordan.com|cashu.com|dr.dk|everydaysource.com|fab.com|girlgames4u.com|ip-address.cc|qatarairways.com|sat-direction.com|sotctours.com|stoli.com|vibe.com
+@@||maxmind.com^*/geoip2.js$domain=bandai-hobby.net|boostedboards.com|donorschoose.org|driftinnovation.com|fallout4.com|ibanez.com|instamed.com|metronews.ca|mtv.com.lb|runningheroes.com|tama.com|teslamotors.com
 @@||mb.moatads.com^$script,domain=nascar.com
 @@||mbe.modelica.university/_next/static/*/pages/pageview.js$~third-party
 @@||mc.yandex.com/watch/*?wmode=*&page-url=$domain=rr4farmtrof.com
@@ -5245,6 +5396,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||nationwide.com/myaccount/includes/images/x.gif$~third-party
 @@||navacom.info/count.php?$~third-party
 @@||naver.com/adcall$xhr,script,domain=vlive.tv
+@@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
 @@||nbc*.com/includes/AppMeasurement.js$script,1p
 @@||nbc29.com/*/arcAdsJS/$script,1p
 @@||nbe.com.eg/NBEeChannelManager/CallMW.aspx$~third-party
@@ -5294,6 +5446,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||omtrdc.net^*/mbox/json?$xmlhttprequest,domain=absa.co.za|att.com|pnc.com|vodafone.it
 @@||ondemand.sas.com^$subdocument
 @@||onenote.com^*/aria-web-telemetry
+@@||onesignal.com/api/v1/sync/$domain=oshibuta.com
 @@||online-metrix.net/fp/tags.js$domain=donorschoose.org
 @@||online-metrix.net^$script,domain=eki-net.com
 @@||online.bcs.ru^*/piwik.bcs.js$script
@@ -5307,12 +5460,19 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||optimove.net^$domain=app.touchnote.com
 @@||ots.webtrends-optimize.com/$xmlhttprequest,domain=tvlicensing.co.uk
 @@||outbrain.com/outbrain.js$domain=cnn.com
+@@||outbrain.com^$redirect-rule,domain=stuff.co.nz
+@@||outbrainimg.com^$third-party,domain=computerbild.de|fitbook.de|metal-hammer.de|rollingstone.de|stylebook.de
 @@||ovh.webshark.pl^$script,domain=doci.pl|docer.pl
 @@||p.typekit.net/p.css$stylesheet,domain=athleticpropulsionlabs.com|browserstack.com|bungie.net|business.untappd.com|getty.edu|petsafe.com|robertsspaceindustries.com
 @@||p04a.hs.eloqua.com^$frame,domain=agilent.com
 @@||p11.techlab-cdn.com^$domain=wizzair.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=photopea.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=boo.tw|b00.tw
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,domain=amachamusic.chagasi.com
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,domain=calculla.com
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,domain=heim.jp
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect-rule,domain=radioviainternet.nl
+@@||pagead2.googlesyndication.com/tag/js/gpt.js$script,redirect-rule,domain=kick.com
 @@||palmettostatearmory.com/static/$script,~third-party
 @@||pals.pa.gov/vendor/analytics/$~third-party
 @@||pandora.com/web-version/*_comscore.$script,1p
@@ -5326,6 +5486,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||partner-api.sddan.com/api/*/public/partner/$xhr,domain=6play.fr
 @@||pay.citylink.pro/stats/services/$~third-party
 @@||paypal.com.first-party-js.datadome.co^$domain=paypal.com
+@@||paypal.com/xoplatform/logger/api/logger$domain=play.leagueofkingdoms.com
 @@||paypalobjects.com/*/pageView.js$script,domain=paypal.com
 @@||paypalobjects.com/web/*/gAnalytics.js$script,domain=paypal.com
 @@||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$~third-party
@@ -5395,6 +5556,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||pub.pixels.ai/prebid_standard.js$script,domain=standard.co.uk
 @@||pub.pixels.ai/wrap-independent-prebid-lib.js$script,domain=independent.co.uk
 @@||public.fbot.me/events/$domain=casper.com
+@@||public.profitwell.com^$domain=adblockplus.org|getadblock.com
 @@||publicwww.com/images/labels$image,1p
 @@||publisher.caroda.io/videoPlayer/$script,domain=online.evropa2.cz
 @@||pubscholar.cn/static/common/fingerprint.js$script,~third-party
@@ -5459,6 +5621,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||rtr-vesti.ru/pvc_cdn/js/stat.js$domain=player.vgtrk.com
 @@||rudaw.net/images/pixel.gif$~third-party
 @@||s-microsoft.com/mscc/statics/$script,domain=microsoft.com
+@@||s.yimg.jp/images/listing/tool/cv/ytag.js$domain=redstoneonline.jp|store-jp.nintendo.com
 @@||s.yjtag.jp/tag.js$script,domain=baseball.yahoo.co.jp|bousai.yahoo.co.jp|soccer.yahoo.co.jp|www.epson.jp
 @@||s.zmctrack.net/z|$xhr,domain=123movies.link
 @@||s0.2mdn.net/ads/studio/Enabler.js$script,domain=kabum.com.br
@@ -5511,7 +5674,14 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js$script,domain=mediaite.com
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=videos.memedeportes.com|videos.cuantarazon.com|videos.vistoenlasredes.com|videos.vrutal.com|videos.humorenserie.com
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,3p,domain=w3schools.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,3p,redirect-rule,domain=ani.gamer.com.tw
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,domain=jn.pt|ojogo.pt|plataformamedia.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule,domain=gamedeveloper.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule,domain=golf.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule,domain=honestjohn.co.uk
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule=googletagservices_gpt.js:5,domain=aibusiness.com
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule=googletagservices_gpt.js:5,domain=olx.pt
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect-rule=googletagservices_gpt.js:5,domain=theglobeandmail.com
 @@||securepubads.g.doubleclick.net^$script,domain=bearteach.com
 @@||seekingalpha.com/*/captcha/$script,1p
 @@||seg-cdn.pumpkin.care/analytics.js/$~third-party
@@ -5559,6 +5729,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||smog.moja-ostroleka.pl/mapa/sensorsdata.json$~third-party
 @@||smotrim.ru/js/stat.js$script
 @@||smushcdn.com^*/1.gif$domain=retrounlim.com
+@@||snowplow.swm.digital^$domain=7plus.com.au
 @@||soapps.net^*live/loader/counter.js$script
 @@||sohotheatre.com^*/PageView.js$~third-party
 @@||sololearn.com/api/*/comments/*$xhr,1p
@@ -5692,6 +5863,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||tag.aticdn.net/*/smarttag.js$domain=sport1.de
 @@||tag.aticdn.net/piano-analytics.js$script,domain=toureiffel.paris
 @@||tag.aticdn.net^$script,domain=gouv.fr|openservices.enedis.fr|rte.ie|tv5monde.com|uktvplay.co.uk|visaconcierge.eu|yourstory.com
+@@||tag.rightmessage.com^$domain=conservation-careers.com
 @@||tagcommander.com^*/tc_$script
 @@||tagger.opecloud.com^$xhr,domain=tagesanzeiger.ch
 @@||tags.bkrtx.com/js/bk-coretag.js$script,domain=thequint.com
@@ -5700,6 +5872,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||tags.crwdcntrl.net^*/cc_af_ajax.js$script,domain=pigeons.biz
 @@||tags.news.com.au/prod/heartbeat/$script
 @@||tags.t.tailtarget.com/t3m.js?$domain=superesportes.com.br
+@@||tags.tiqcdn.com/utag/*/utag.sync.js$domain=10.com.au|bankofamerica.com|hsbc.co.uk|samsung.com|sony.jp|visible.com|vmware.com
 @@||tags.tiqcdn.com/utag/aaa/main/prod/utag.sync.js$script,domain=apps.calif.aaa.com
 @@||tags.tiqcdn.com/utag/bluestem/main/prod/utag.sync.js$script,domain=fingerhut.com
 @@||tamin.ir/content/ads/
@@ -5754,6 +5927,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||tra.scds.pmdstatic.net/advertising-core/$script,xhr,domain=femmeactuelle.fr
 @@||tra.scds.pmdstatic.net/advertising-core/*/core-ads.js$script,domain=geo.fr
 @@||tra.scds.pmdstatic.net/pmd-browsertools/$script,domain=gala.fr
+@@||tra.scds.pmdstatic.net/sourcepoint/$domain=businessinsider.fr|caminteresse.fr|capital.fr|geo.fr|voici.fr
 @@||tra.scds.pmdstatic.net/sourcepoint/$script,domain=programme-tv.net
 @@||traceparts.com/lib/piano-analytics/piano-analytics.js$script,~third-party
 @@||track.adform.net/serving/scripts/trackpoint$script,domain=sky.it
@@ -5791,6 +5965,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 @@||tvcom-static.ssl.cdn.cra.cz/*/videojs.ga.js$script,domain=tvcom.cz
 @@||tvtime.com/ga-assets/*$1p
 @@||twimg.twitter.map.fastly.net^$script
+@@||twitter.com/oct.js$domain=jp.square-enix.com
 @@||type.jp/common/js/clicktag.js
 @@||ua.indianexpress.com/api/geoip/resolve$xhr,1p
 @@||uaprom.net/image/blank.gif?$image
@@ -6042,6 +6217,9 @@ cbc.ca##+js(aeld, click, /event_callback=function\(\){window\.location=t\.getAtt
 cbsnews.com##+js(remove-cookie, fly_vid, when, scroll keydown)
 cbsnews.com##+js(set-local-storage-item, /fmscw_resp|intercom/, $remove$)
 cbsnews.com##+js(set-session-storage-item, CBSNEWS.features.fms-params, $remove$)
+cbsnews.com>>##+js(trusted-prevent-fetch, v.fwmrm.net/ad/g/, <vmap:VMAP xmlns:vmap="http://www.iab.net/videosuite/vmap" version="1.0"></vmap:VMAP>)
+cbsnews.com>>##+js(trusted-prevent-xhr, v.fwmrm.net/ad/g/, <vmap:VMAP xmlns:vmap="http://www.iab.net/videosuite/vmap" version="1.0"></vmap:VMAP>)
+cbssports.com##+js(rmnt, script, loadAdmiralScript)
 cbssports.com,gbatemp.net,news.com.au,pcworld.com,usatoday.com##+js(set, admiral, noopFunc)
 ceramic.or.kr##+js(no-fetch-if, hostingcloud.racing)
 cerbahealthcare.it##+js(set, Object.prototype.setConfigurations, noopFunc)
@@ -6119,6 +6297,7 @@ disqus.com##+js(remove-cookie, disqus_unique, when, scroll keydown)
 disqus.com##+js(trusted-set-cookie, disqus_unique, 0, , , domain, disqus.com)
 djs.sk##+js(aopr, miner)
 dk.pcpartpicker.com##+js(href-sanitizer, a[href^="https://online.adservicemedia.dk/"][href*="deeplink=http"], ?deeplink)
+dlhd.*>>,~chatango.com##+js(rmnt, script, sendFakeRequest)
 dmzj.com##body:style(overflow: auto !important;)
 docs.google.com##+js(no-xhr-if, method:POST url:/logImpressions)
 dogdrip.net##+js(href-sanitizer, body a[href^="/link.php?url=http"], ?url)
@@ -6187,6 +6366,7 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x|void function/)
 fedex.com##+js(set-local-storage-item, fdx_enable_new_detail_page, true)
 filecrypt.co#@?#form > .protection.online ul > li:not(.buttons):-abp-has(> div:not(.circle_captcha))
 fileditchfiles.me##+js(no-fetch-if, method:POST body:/pageview|engagement/)
+fingerprint.com,~dev.fingerprint.com,~docs.fingerprint.com##+js(no-xhr-if, method:POST)
 firstinspires.org##+js(set, googleAnalytics, noopFunc)
 flo.com.tr##+js(remove-cookie, bunsar_visitor_id, when, scroll keydown)
 flo.com.tr##+js(set-local-storage-item, /__anon_id|efl-uuid/, $remove$)
@@ -6262,6 +6442,12 @@ hopper.com##+js(set-local-storage-item, ld:$anonUserId, $remove$)
 hornoxe.com##.ivycat-post:has(a[href^="https://www.amazon.de/"])
 hotukdeals.com##+js(href-sanitizer, a[href*="https://www.hotukdeals.com/visit/"][title^="https://"], [title])
 hoyolab.com##+js(set-local-storage-item, APMPLUS1000165, $remove$)
+hoyolab.com,~www.hoyolab.com##+js(trusted-set-cookie, DEVICEFP, 00000000000, , , domain, .hoyolab.com)
+hoyolab.com,~www.hoyolab.com##+js(trusted-set-cookie, DEVICEFP_SEED_ID, , 0, , domain, .hoyolab.com)
+hoyolab.com,~www.hoyolab.com##+js(trusted-set-cookie, DEVICEFP_SEED_TIME, , 0, , domain, .hoyolab.com)
+hoyoverse.com,~www.hoyoverse.com##+js(trusted-set-cookie, DEVICEFP, 00000000000, , , domain, .hoyoverse.com)
+hoyoverse.com,~www.hoyoverse.com##+js(trusted-set-cookie, DEVICEFP_SEED_ID, , 0, , domain, .hoyoverse.com)
+hoyoverse.com,~www.hoyoverse.com##+js(trusted-set-cookie, DEVICEFP_SEED_TIME, , 0, , domain, .hoyoverse.com)
 hpplus.jp##+js(set-local-storage-item, /^fw_/, $remove$)
 hpplus.jp##+js(trusted-set-cookie, fw_se, , 0, , domain, .hpplus.jp)
 hpplus.jp##+js(trusted-set-cookie, fw_uid, , 0, , domain, .hpplus.jp)
@@ -6582,6 +6768,7 @@ sport-passion.fr##+js(href-sanitizer, body a[rel="sponsored nofollow"][href*=".t
 sport-passion.fr##+js(href-sanitizer, body a[rel="sponsored nofollow"][href^="https://fsx.i-run.fr/?"][href*="redir=http"], ?redir)
 spotifydown.com##.semi-transparent:has(ins.adsbygoogle[data-ad-slot])
 spreaker.com##+js(href-sanitizer, body a[href^="https://spreaker.onelink.me/"][href*="&af_web_dp=http"], ?af_web_dp)
+sproutgigs.com##+js(fingerprint2)
 sspai.com##+js(href-sanitizer, body a[href^="https://sspai.com/link?target=http"], ?target)
 standard.co.uk##+js(nano-stb, 'i||(e(),i=!0)', 2500, 0.001)
 standard.co.uk##+js(nano-stb, [native code], 3000, 0.001)
@@ -6763,10 +6950,11 @@ www.reddit.com,sh.reddit.com###main-content:has(>shreddit-title[title$="r/uBlock
 www.reddit.com,sh.reddit.com##in-feed-community-recommendations:is([subreddit-name="uBlockOrigin"],[subreddit-id="t5_37z6i"])
 www.reddit.com,sh.reddit.com##shreddit-title[title$="r/uBlockOrigin"]~:is([id^="comment-tree-content-anchor-"],shreddit-comment-tree)~div:has(>[id^="answers-suggested-queries"])
 x.com##+js(no-fetch-if, method:/POST/i timeline.json)
+x.com##+js(no-fetch-if, viewer.json)
 x.com##+js(no-fetch-if, viewer_context.json)
-x.com##+js(no-xhr-if, /api/1.1/flow/viewer.json)
 x.com##+js(no-xhr-if, /i/api/1.1/flow/viewer.json)
 x.com##+js(no-xhr-if, method:/POST/i timeline.json)
+x.com##+js(no-xhr-if, viewer.json)
 x.com##+js(no-xhr-if, viewer_context.json)
 xda-developers.com##+js(href-sanitizer, a[href^="https://redirect.viglink.com/?"][href*="ourl=http"], ?ourl)
 xda-developers.com##+js(href-sanitizer, a[href^="https://shop-links.co/link/?"][href*="&url=http"], ?url)
@@ -6930,6 +7118,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||2gis.ru/_/metrics
 ||2l6ddsmnm.de^
 ||2m.ma/tracking/
+||2mdn.net/instream/video/client.js$script,redirect=noopjs,domain=video.foxnews.com
 ||2o7.net^$third-party
 ||2parale.ro^$third-party
 ||2performant.com^$third-party
@@ -7016,6 +7205,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||5gtb.com^
 ||5jgwflo4y935b8udrp.www.pmn-nerez.cz^
 ||5mc92su06suu.www.abhijith.page^
+||5newsonline.com/assets/*/comscore.min.js$script,1p,redirect=noopjs
 ||6068372.huckleberry-labs.com^
 ||63-217-112-145.static.pccwglobal.net.iberostar.com^
 ||6519114.automated.almosafer.com^
@@ -10960,6 +11150,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||aazfby.auto.de^
 ||aazmiw.reisenthel.com^
 ||ab-machine.forbes.com^
+||ab.blogs.es/abtest.png^$image,3p,domain=xataka.com|trendencias.com,redirect=1x1.gif,important
 ||ab.blogs.es^
 ||ab.dns-finder.com^
 ||ab.fanatical.com^
@@ -11386,6 +11577,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ad-ebis.mynavi-job20s.jp^
 ||ad-ebis.toysub.jp^
 ||ad-fam.com^$third-party
+||ad-link.jp/sugoroku64/static/img/promotion_5/spacer.gif$image,redirect=1x1.gif,domain=sugoroku64.ad-link.jp
 ||ad-log.dable.io^
 ||ad-manager.matsukiyococokara-online.com^
 ||ad-platform.jmty.jp^
@@ -11641,6 +11833,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||adlog.com.com^
 ||adm.adminstrumentengineering.com.au^
 ||adm24.de/hp_counter/$third-party
+||adman.gr^$media,domain=antenna.gr,redirect=noopmp3-0.1s
 ||admantx.com^$third-party
 ||admaster.cc^$third-party
 ||admaster.com.cn^$third-party
@@ -11707,6 +11900,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||adobe.autoscout24.se^
 ||adobe.bupaglobal.com^
 ||adobe.com/gtg/
+||adobe.com/newrelic.js$script,redirect=noopjs,1p
 ||adobe.dynamic.ca^
 ||adobe.falabella.com.ar^
 ||adobe.falabella.com.co^
@@ -11747,6 +11941,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||adobeanalytics.vice.com^
 ||adobedc.net/collector/
 ||adobedtm.com^$important,domain=aamulehti.fi
+||adobedtm.com^$script,redirect=noopjs,domain=euronews.com
 ||adobedtm.com^$third-party,domain=~adobe.com|~costco.com
 ||adobedtm.com^*/satelliteLib-$script,domain=poweredbycovermore.com,important
 ||adobeedge.morganstanley.com^
@@ -11802,8 +11997,10 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||adsave.co^$third-party
 ||adschoom.com^$third-party
 ||adscore.com^
+||adsdk.microsoft.com/ast/ast.js$script,redirect=noopjs,domain=prisjakt.no,important
 ||adsdk.yandex.ru^
 ||adsensedetective.com^$third-party
+||adservex.media.net/videoAds.js$script,redirect=noopjs,domain=forbes.com
 ||adservice.google.
 ||adsettings.com^$third-party
 ||adshrink.it^$3p
@@ -11861,6 +12058,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||adtd.parfumdreams.pt^
 ||adtd.parfumdreams.se^
 ||adtech-events.bookmyshow.com^
+||adtech.redventures.io/lib/*/bidbarrel-techrepublic-$script,important,redirect=noop.js,domain=techrepublic.com|zdnet.com
 ||adtector.com^$third-party
 ||adtelligence.de^$third-party
 ||adten.eu^$third-party
@@ -12346,6 +12544,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||amavalet.com^$third-party
 ||amazingcounters.com^$third-party
 ||amazinglea.com^
+||amazon-adsystem.com/*apstag.js^$redirect=amazon_apstag.js:5,domain=~republicbharat.com|~thelallantop.com
+||amazon-adsystem.com/aax2/amzn_ads.js$script,redirect=amazon-adsystem.com/aax2/amzn_ads.js
+||amazon-adsystem.com/aax2/amzn_ads.js$script,redirect=noopjs,domain=player.performgroup.com
 ||amazon-email.branch.rocks^
 ||amazon.*/stores/page/*?pageViewLogging
 ||amazon.com/1/action-impressions/
@@ -12457,6 +12658,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||an.sny.tv^
 ||an.theblaze.com^
 ||an.xavierrosee.com^
+||an.yandex.ru^$script,redirect=noopjs,domain=moyaposylka.ru
 ||an.yesnetwork.com^
 ||ana.3751chat.com^
 ||ana.chat.shalove.net^
@@ -13007,6 +13209,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||analytics.sixtcarsales.de^
 ||analytics.sixtmiddleeast.com^
 ||analytics.skinit.com^
+||analytics.skroutz.gr/analytics.min.js^$script,1p,redirect=noop.js
 ||analytics.skroutz.gr^
 ||analytics.skyscanner.net^
 ||analytics.slashdotmedia.com^
@@ -13074,6 +13277,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||analytics.turk.pro^$third-party
 ||analytics.turnertv.com^
 ||analytics.tver.jp^
+||analytics.twitter.com^
 ||analytics.ubs.com^
 ||analytics.uhhospitals.org^
 ||analytics.underarmour.com^
@@ -13378,6 +13582,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||api.digitalpiloten.org^
 ||api.doctolib.fr/nr_insert_
 ||api.doodle.com/data-layer/track
+||api.doubtnut.com/v2/web-landing/web-ads-info$xhr,redirect=nooptext
 ||api.ea3w.com/hits.js
 ||api.elliehuxtable.com^
 ||api.fanmatics.com/event
@@ -13433,6 +13638,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||api.sided.co/embed/registerDebateEvent
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
+||api.stopad.io/link/*/pixel$image,1p,redirect=1x1.gif
 ||api.streamelements.com/science/
 ||api.tacotax.fr/v2/amplitude_trackers
 ||api.takealot.com^$ping
@@ -14324,6 +14530,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||app2.220cordncode.com^
 ||appanalysis.banggood.com^
 ||apparound.actonservice.com^
+||appboycdn.com^$script,3p,redirect=noopjs,domain=animates.co.nz
 ||appboycdn.com^$third-party
 ||appcast.io^$third-party
 ||appcloud.appyreward.com^
@@ -14510,6 +14717,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||arc.msn.com^
 ||arc.pub/clavis/training/events
 ||arcadeweb.com^$third-party
+||arcgis.com/apps/instant/node_modules/templates-common-library/structuralFunctionality/telemetry/AppMeasurement.js^$script,1p,redirect=noopjs
 ||arch.net.jumia.ug^
 ||arch.onjoyri.de^
 ||archiv.promatis.de^
@@ -14560,12 +14768,14 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||artefact.is^$third-party
 ||artemis-cdn.ocdn.eu^
 ||artfulsavage.com^
+||artfut.com/static/tagtag.$script,3p,redirect=noop.js
 ||artfut.com^$third-party
 ||arthustler.net^
 ||articledemon.com^
 ||artisan.actonservice.com^
 ||artistchristinacarmel.ericksonbuilt.com^
 ||artistdid.com^
+||artstation.com/*/views_tracking/$xhr,1p,redirect=nooptext
 ||arttrk.com/pixel/
 ||aruba.it/servlet/counterserver?
 ||arubahello.com^
@@ -14648,6 +14858,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ask.wearelistening.co.nz^
 ||askdoctors.jp/assets/packs/js/impression_tracker-
 ||askdriver.com^
+||askdriver.com^$redirect=noopjs,script
 ||asnjih.apatchy.co.uk^
 ||asoewk.jaanuu.com^
 ||aspa8.ozmall.co.jp^
@@ -14659,6 +14870,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||asset.d5techs.com/script/track.min.js
 ||asset.d5techs.com/script/utm.min.js
 ||assets.9gtb.com^
+||assets.adobedtm.com/*/satelliteLib$script,redirect=noopjs,domain=8world.com
 ||assets.adobedtm.com/*source.min.js$script,domain=accounts.o2.co.uk,important
 ||assets.adobedtm.com/extensions/*/AppMeasurement$script,domain=medscape.com|skinny.co.nz
 ||assets.adobedtm.com/launch-$script,important,domain=bellinghamherald.com|bnd.com|bradenton.com|centredaily.com|charlotteobserver.com|elnuevoherald.com|fresnobee.com|heraldonline.com|heraldsun.com|idahostatesman.com|islandpacket.com|kansas.com|kansascity.com|kentucky.com|ledger-enquirer.com|macon.com|mcclatchydc.com|mercedsunstar.com|miamiherald.com|modbee.com|myrtlebeachonline.com|newsobserver.com|sacbee.com|sanluisobispo.com|star-telegram.com|sunherald.com|theolympian.com|thenewstribune.com|thestate.com|tri-cityherald.com
@@ -14677,6 +14889,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||assets.garron.me^
 ||assets.hearstapps.com/commerce/release/affiliate-bundle.
 ||assets.jimstatic.com/at.js
+||assets.mailerlite.com/jsonp/*/track-view
 ||assets.market-storefront.envato-static.com/storefront/assets/gtm_measurements-
 ||assets.mikeroulston.com^
 ||assets.minutemediacdn.com/mm-cwv-tracker/
@@ -14691,6 +14904,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||assets.s-bol.com/AppMeasurement-
 ||assets.sb-cd.com/static/dist/desktop/js/analytics.
 ||assets.spectrumhealthlakeland.org^
+||assets.springserve.com^$media,domain=app.plex.tv,redirect=noopmp3-0.1s
 ||assets.sprocket.bz/trackers/
 ||assets.trendii.com/pixel/main.js
 ||assets.yumpu.com/release/*/tracking.js
@@ -15278,6 +15492,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||backlink-test.de^$third-party
 ||backlinkdino.de^$third-party
 ||backoffice.verintsystemsinc.com^
+||backtension.com^$redirect=noopjs,script
 ||backupcat.com^
 ||baconbags.com^
 ||badgeboat.com^
@@ -15293,6 +15508,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||bahamashello.com^
 ||bahrpo.dint.co.kr^
 ||bahyei.himaraya.co.jp^
+||baidu.com/*/track.gif?$image,redirect=1x1.gif,important,domain=jump2.bdimg.com
 ||baidu.com/api/bidder/
 ||baidu.com/cpro/ui/c.js
 ||baidu.com/cpro/ui/f.js
@@ -15342,6 +15558,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||banner.appsflyersdk.com^
 ||bannerave.com^
 ||banstat.nadavi.net^
+||banyanweb.com^
 ||bapages.carte-gr.total.fr^
 ||baptisttop1000.com^$third-party
 ||baqend.com/v1/rum/
@@ -15382,6 +15599,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||battleburst.com^
 ||battlekite.com^
 ||battlenet.openapp.link^
+||bauersecure.com/dist/js/prebid/$script,redirect=noopjs,important
 ||bavvgo.zingat.com^
 ||bawdybalance.com^
 ||baynote.net^$third-party
@@ -15396,6 +15614,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||bbbb.blackboard.com^
 ||bbbb.goace.jp^
 ||bbbihe.vertbaudet.es^
+||bbci.co.uk^*/analytics.js$script,redirect=noopjs,domain=bbc.co.uk
 ||bbk.pnc.com^
 ||bbl.k.dk/tracking/
 ||bbs.theacademyforconsciousleadership.com^
@@ -15654,6 +15873,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||bhxemw.charleskeith.com^
 ||bi-events-collector.spot.im^
 ||bi-metrics.aramuz.net^
+||bi-tracker-cn.rivergame.net/event/tracker$xhr,redirect=noop.txt
 ||bi.banggood.com^
 ||bi.concordesolutions.com^
 ||bi.heyloyalty.com^
@@ -15846,6 +16066,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||blog-webkatalog.de^$third-party
 ||blog.b2lead.com^
 ||blog.myomnipod.com^
+||blog.skk.moe/_next/data/*/post/*.json$method=post,xhr,redirect=nooptext
 ||blog.tagcentral.fr^
 ||blog.trinityconsultants.com^
 ||blog104.com^$third-party
@@ -15871,6 +16092,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||bloomreach.co^
 ||bloomreach.com/js/brweb.min.js
 ||bloomsend.com^
+||bloomsfair.com^
 ||blozoo.info/js/inouttool/
 ||blozoo.info/js/ranktool/
 ||blozoo.info/js/reversetool/
@@ -15966,6 +16188,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||boei.help/pageview/
 ||boelsl.lastijerasmagicas.com^
 ||boewzj.meiji-jisho.com^
+||bogusreality.com^
 ||boiledegglabs.com^
 ||boilingbeetle.com^
 ||boilingcredit.com^
@@ -16020,6 +16243,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||boomtrain.com/identify/resolve?
 ||boostbehavior.com^
 ||booster.osnova.io^
+||boosterfunnel.com^
 ||bopmkf.lolahome.es^
 ||boqufs.2nn.jp^
 ||boredcrown.com^
@@ -16714,6 +16938,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||calvinklein.us/n8ANl15k/init.js
 ||calypsocapsule.com^
 ||camagess.carte-gr.total.fr^
+||camel*/lib/exposure.min.js$redirect=noopjs
+||camel*/lib/sensorsdata.full.min.js$redirect=sensors-analytics.js
 ||camel.headfarming.com^
 ||camelsfestival.com^
 ||camelspark.com^
@@ -16780,6 +17006,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||campaigns.wordandbrown.com^
 ||campaigns.xactware.com^
 ||campcounselor.net^
+||camping.info/*/fingerprint2.min.js$script,1p,redirect=noopjs
 ||campsaver.com/nelmio-js-logger/
 ||cams.aebn.com/api/metrics
 ||camxpress.com/api/metrics
@@ -16830,6 +17057,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||caradonna.actonservice.com^
 ||carambo.la/analytics/
 ||carambo.la/logging/
+||carambo.la^*/getAngularLayer$script,redirect=noopjs,domain=imleagues.com
 ||caramel.press^$third-party
 ||carbon38.com/A44kxi5a/init.js
 ||carbongarden.net^
@@ -16918,6 +17146,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cattlecommittee.com^
 ||cauldronfest.com^
 ||causecherry.com^
+||causeguru.com^
 ||cautiouscherries.com^
 ||cautiouscrate.com^
 ||cautiouscredit.com^
@@ -16986,6 +17215,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdn.9gtb.com^
 ||cdn.app.cfigroup.com/webmon/$script
 ||cdn.arcstudiopro.com^
+||cdn.auth0.com/*/analytics.min.js$script,redirect=noopjs,domain=tomsguide.com
 ||cdn.branch.io/branch-latest.min.js$important,domain=nbc.com|pac-12.com
 ||cdn.brevo.com/js/sdk-loader.js
 ||cdn.c-i.as^$script,third-party
@@ -17003,6 +17233,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdn.dsmcdn.com/sfx/mergen/
 ||cdn.eaec.fpfis.tech.ec.europa.eu^
 ||cdn.fonts.net/t/1.css?
+||cdn.getblueshift.com/blueshift.js^$script,3p,redirect=noopjs,domain=rentcafe.com,important
 ||cdn.gff.network/rum.js
 ||cdn.gov.cfigroup.com/webmon/s/source/webmon/$domain=weather.gov
 ||cdn.jp1media.com/js/v1/dmp.min.js
@@ -17010,6 +17241,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget$script,domain=bg-gledai.video
 ||cdn.jsdelivr.net/npm/@adshield/
 ||cdn.jsdelivr.net/npm/statsig-js
+||cdn.krxd.net^$script,redirect=noopjs,domain=video.foxnews.com
 ||cdn.lesnumeriques.com/assets/*/js/eventsTracker-
 ||cdn.lesnumeriques.com/assets/*/js/offer-tracking-
 ||cdn.lesnumeriques.com/assets/*/js/tracking-
@@ -17021,6 +17253,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdn.onetag.co.kr/0/tcs.js
 ||cdn.optimizely.com/js/$important,domain=fandom.com
 ||cdn.optimizely.com/public/*.json/tag.js$domain=mobile.de,important
+||cdn.parsely.com/keys/nfl.com/p.js$script,important,redirect=noop.js,domain=nfl.com
 ||cdn.pmweb.com.br/df/tag.js
 ||cdn.polarbyte.com^
 ||cdn.prod.euid.eu^
@@ -17029,6 +17262,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdn.rvohealth.com/cohesion/
 ||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.seonintelligence.com^
+||cdn.shopify.com/*assets/pixel.gif$image,redirect=1x1.gif,domain=metrovac.com,important
 ||cdn.shopify.com/extensions/*/ba_tracking.js$domain=ridge.com,important
 ||cdn.signalfx.com/o11y-gdi-rum/
 ||cdn.skypack.dev/uuid
@@ -17063,6 +17297,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cdnral.com^
 ||cdns.brsrvr.com^
 ||cdnweb.aoscdn.com/wxhawk.js
+||cdnwebonplay.gviet.vn/public/js/player/ads/ima3.js$script,3p,redirect=google-ima.js,domain=vtvcab.vn,important
 ||cdnwidget.com^
 ||cdp.cifinancial.com^
 ||cdp.howtotrade.com^
@@ -17618,6 +17853,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||cloudflare-analiytics.pages.dev/analytics.js
 ||cloudflare-quic.com/cdn-cgi/trace
 ||cloudflare.com/_cf/analytics.js
+||cloudflare.com/ajax/libs/fingerprintjs2/$script,redirect=fingerprint2.js,important,domain=gamebox.gesoten.com
 ||cloudflare.com/cdn-cgi/trace$third-party,domain=~isbgpsafeyet.com|~wyndhamdestinations.com
 ||cloudflare.com/go9u/
 ||cloudflareinsights.com^$third-party
@@ -17705,6 +17941,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||clumsycar.com^
 ||clustrmaps.com/counter/$third-party
 ||clustrmaps.com^$3p
+||clustrmaps.com^$image,redirect=32x32.png,domain=motls.blogspot.com
 ||clutchcourses.com^
 ||clyexf.decathlon.ie^
 ||cm-exchange.toast.com^
@@ -18122,6 +18359,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||community.fusesource.com^
 ||community.keeperz.app^
 ||community.netweather.tv/4p9v/
+||commzen.com^
 ||company-target.com^$third-party
 ||compare-static.flightconnections.com/tag.js
 ||compare.easyviaggio.com^
@@ -18869,6 +19107,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||crimsonmeadow.com^
 ||criteo.com^$domain=spiegel.de
 ||criteo.com^$third-party
+||criteo.com^$xhr,redirect=noop.txt,from=makro.plazavea.com.pe
 ||criteo.gap.ae^
 ||criteo.net^$third-party
 ||critictruck.com^
@@ -19067,12 +19306,14 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||curated.fieldtest.cc^
 ||curatedtea.com^
 ||curbminers.com^
+||curbneon.com^$redirect=noopjs,script
 ||cure.trueface.org^
 ||curious.cognyte.com^
 ||curiouschalk.com^
 ||curiousmetal.com^
 ||curioussuccess.com^
 ||curlycannon.com^
+||curos.ca/res/*/resources/scripts/lib/fingerprint.js$important,redirect=fingerprint2.js,script
 ||currentcollar.com^
 ||cursor.com/an/5NFOPZQoiC99Q/
 ||cursor.com/analytics/
@@ -19333,12 +19574,15 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||d1vg5xiq7qffdj.cloudfront.net^
 ||d1xfq2052q7thw.cloudfront.net^
 ||d1yz9u4jf6oqub.cloudfront.net^
+||d1z2jf7jlzjs58.cloudfront.net/p.js$script,redirect=noopjs,domain=voici.fr
+||d1z2jf7jlzjs58.cloudfront.net^$rewrite=abp-resource:blank-js,domain=voici.fr
 ||d1z3r0i09bwium.cloudfront.net^
 ||d1z9vm58yath60.cloudfront.net^
 ||d2-apps.net^$third-party
 ||d20kffh39acpue.cloudfront.net^
 ||d20vwa69zln1wj.cloudfront.net^
 ||d21o24qxwf7uku.cloudfront.net^
+||d21y75miwcfqoq.cloudfront.net/436f3341$image,redirect=nooptext
 ||d21y75miwcfqoq.cloudfront.net^
 ||d22v2nmahyeg2a.cloudfront.net^
 ||d23p9gffjvre9v.cloudfront.net^
@@ -19346,6 +19590,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||d24cze5sab2jwg.cloudfront.net^
 ||d24luoisenoi7j.cloudfront.net^
 ||d24rtvkqjwgutp.cloudfront.net^
+||d26b395fwzu5fz.cloudfront.net/keen-tracking-$script,redirect=noopjs,domain=campaign.stickr.co
 ||d276.ourmidland.com^
 ||d27623md02evp.cloudfront.net^
 ||d2badvwg0mti9p.cloudfront.net/script.js
@@ -19373,7 +19618,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||d2oh4tlt9mrke9.cloudfront.net^
 ||d2pozfvrp52dk4.cloudfront.net^
 ||d2pt12ct4kmq21.cloudfront.net^
+||d2r1yp2w7bby2u.cloudfront.net/js/localforage.min.js$script,redirect=noopjs,domain=sonyliv.com
 ||d2r1yp2w7bby2u.cloudfront.net^
+||d2r1yp2w7bby2u.cloudfront.net^$script,redirect=noopjs,domain=lionsgateplay.com
 ||d2rnkf2kqy5m6h.cloudfront.net^
 ||d2t77mnxyo7adj.cloudfront.net^
 ||d2tgfbvjf3q6hn.cloudfront.net^
@@ -19385,6 +19632,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||d2zd0wa1vpt7j9.cloudfront.net^
 ||d31bfnnwekbny6.cloudfront.net/customers/
 ||d31y97ze264gaa.cloudfront.net^
+||d347cldnsmtg5x.cloudfront.net/util/1x1.gif$image,domain=aplaceforeverything.co.uk,redirect=1x1.gif,important
 ||d34ko97cxuv4p7.cloudfront.net^
 ||d34r8q7sht0t9k.cloudfront.net^
 ||d35u1vg1q28b3w.cloudfront.net^
@@ -20340,6 +20588,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||delidatax.net^$third-party
 ||delikoko.openapp.link^
 ||deliveroo.com^*/events
+||delivery.consentmanager.net/delivery/consent.php?id=$image
 ||delivery.email-pepipost.branch.rocks^
 ||delivery.lululemon.com^
 ||delivery.marketing.boutiqaat.com^
@@ -20812,6 +21061,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||directavenue.tech^
 ||directcounter.de^$third-party
 ||directcrm.ru^$third-party
+||directg.jp/js/fingerprint2.js$script,redirect=fingerprint2.js,important
 ||directions.mdanderson.org^
 ||directnews.co.uk/feedtrack/
 ||directprimal.com^$third-party
@@ -20854,6 +21104,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||discovery.evvnt.com/prd/evvnt_discovery_plugin-latest.min.js
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dispatchunique.com^
 ||dispeldesign.com^
 ||displaymarketplace.com^$third-party
@@ -21059,6 +21310,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||doda.jp/resources/dcfront/js/usrclkTracking.js
 ||dodgebugs.com^
 ||doeeyeddear.com^
+||dogbedscentral.com^$redirect=noopjs,script
 ||dogcollarfavourbluff.com^
 ||doh.cq0.co^
 ||dohmen.actonservice.com^
@@ -21108,6 +21360,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||dotmetrics.net^$third-party
 ||dotshellmain.com^
 ||dotvox.actonservice.com^
+||doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices_gpt.js,domain=aristeguinoticias.com
+||doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices_gpt.js,domain=usnews.com
 ||doubleclick.uk.net^
 ||doublestat.info^
 ||doubtdrawer.com^
@@ -21285,6 +21539,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||duckduckgo.com/t/
 ||duckshelf.com^
 ||duetcode.com^
+||duetcode.com^$redirect=noopjs,script
 ||dugout.co/das2.js
 ||dujgiq.trendhim.pl^
 ||dumpster.cam4.com^
@@ -21347,6 +21602,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||dynamicyield.com/var?
 ||dynatrace-managed.com^$third-party
 ||dynatrace.att.com^
+||dynatrace.com^$script,redirect=noopjs,domain=bcbstx.com
+||dynatrace.com^$script,redirect=noopjs,domain=statefarm.com
 ||dynatrace.com^$third-party,domain=~dynatracelabs.com
 ||dyntrk.com^$third-party
 ||dyqebg.aboutyou.hr^
@@ -21802,6 +22059,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||education.ricoh.ch^
 ||education.ricoh.fr^
 ||education.velocify.com^
+||educationbyte.com^
 ||educationcar.com^
 ||educationlink.clear360.com^
 ||educontinua.javeriana.edu.co^
@@ -21998,6 +22256,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||eloquatracking.iqvia.com^
 ||eloquatracking.mindbody.io^
 ||elpais.com/t.gif
+||elpais.com/t.gif$image,1p,redirect=1x1.gif,important
 ||elq-tracking.genomes.atcc.org^
 ||elq-trk.fullsail.edu^
 ||elq.accuity.com^
@@ -22452,6 +22711,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||enablis.actonservice.com^
 ||enbazj.ilbianconero.com^
 ||enc-90128738.b-cdn.net^
+||encar.com/js/*/analytics.js$script,1p,redirect=noop.js
 ||enchantedrock.actonservice.com^
 ||enchantedskyline.com^
 ||enchantingdiscovery.com^
@@ -22462,6 +22722,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||encuestas.billeteramango.com^
 ||endeavorbusinessmedia.actonservice.com^
 ||endhairfall.com^
+||endhairfall.com^$redirect=noopjson,xmlhttprequest
 ||endlesstrust.com^
 ||endljp.168chasa.bg^
 ||endljp.abv.bg^
@@ -23081,6 +23342,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||events.oddo-bhf.com^
 ||events.onet.pl^
 ||events.paramount.tech^
+||events.paramount.tech^$redirect=nooptext,domain=nickjr.com
 ||events.pella.com^
 ||events.pickrr.com^
 ||events.plus.yandex.net^
@@ -23197,6 +23459,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||exhibition.edm.globalsources.com^
 ||exhibitsneeze.com^
 ||eximius.epoise.com^
+||existholistic.com^
 ||exitachieve.myre.io^
 ||exitblocked.com^
 ||exitintel.com/log/$third-party
@@ -23393,6 +23656,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fahmta.polishexpress.co.uk^
 ||fahmta.racefans.net^
 ||fahmta.theaa.com^
+||fahorro.com/static/*/new-relic.min.js$1p,redirect=noopjs
 ||faibl.org^$third-party
 ||fairanalytics.de^$third-party
 ||fairdatacenter.de^
@@ -23442,6 +23706,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||farfetch.net/v1/marketing/trackings
 ||farmergoldfish.com^
 ||farmersjournal.ie/js/detectIncognito.min.js
+||farnell.com/*tracking.js$script,1p,redirect=noopjs
 ||faro-collector-*.grafana-ops.net^
 ||faro-collector-prod-*.grafana.net^
 ||faro.mgmt.hancom.io/collect
@@ -23708,6 +23973,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fishing.daigostudio.com^
 ||fishingheart.com^
 ||fishingrodsgalore.com^
+||fishingtoolsbox.com^$redirect=noopjs,script
 ||fishki.net/counter/
 ||fishspies.com^
 ||fitanalytics.com/metrics/
@@ -23731,6 +23997,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fjighz.armaniexchange.com^
 ||fjkjaj.peterhahn.nl^
 ||fjordsand.com^
+||fjordsand.com^$redirect=noopjs,script
 ||fjortk.braun-hamburg.com^
 ||fjuccm.uktsc.com^
 ||fkdaik.lightinthebox.com^
@@ -23876,6 +24143,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fontanka.ru/api/metrics/
 ||fontlike.com^
 ||fontserif.com^
+||fontserif.com^$redirect=noopjs,script
 ||food.informaengage.com^
 ||food.pentonmarketingsvcs.com^
 ||foodbrochure.advancedtech.com^
@@ -24019,6 +24287,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||foursquare.com/v2/private/logactions
 ||fourtimessmelly.com^
 ||fout.jp^$third-party
+||fox43.com/assets/js-libs/comscore/comscore.min.js$script,redirect=noop.js,1p
 ||foxlagoon.com^
 ||foxpush.com^$third-party
 ||foxpush.net^$third-party
@@ -24220,6 +24489,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||friends.hyll.com^
 ||frodx.com^$third-party
 ||frog.editorx.com^
+||frog.wix.com/da-client$image,redirect=1x1.gif,domain=deviantart.com
 ||frog.wix.com/da-client?
 ||frog.wix.com/fed?
 ||frog.wix.com/hls2?
@@ -24331,6 +24601,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||funoverflow.com^
 ||funstage.com^$third-party
 ||funtoyplanet.com^
+||funtoyplanet.com^$redirect=noopjs,script
 ||fuooms.aetrex.com^
 ||furiousvinyl.com^
 ||furlhp.kango.mynavi.jp^
@@ -24368,6 +24639,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||fuzzyerror.com^
 ||fvalid.appsflyersdk.com^
 ||fvc.alcatel-lucent.com^
+||fvrd.ca/*/AppMeasurement.js$redirect=noopjs
 ||fvuitt.alibabuy.com^
 ||fvvyjd.jtv.com^
 ||fw-ad.jp^$third-party
@@ -24415,7 +24687,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||g.doubleclick.net/gampad/ads?env=$xmlhttprequest,domain=wunderground.com,important
 ||g.doubleclick.net/gpt/pubads_impl_$domain=cornwalllive.com,important
 ||g.doubleclick.net/pagead/managed/js/gpt/$script,domain=kino.de,important
+||g.doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices_gpt.js:5,domain=euronews.com,important
 ||g.doubleclick.net/tag/js/gpt.js$script,xhr,domain=cornwalllive.com,important
+||g.doubleclick.net/tag/js/gpt.js$script,xhr,redirect=googletagservices_gpt.js:5,domain=wralsportsfan.com,important
 ||g.getsimpler.me^
 ||g.ign.com^
 ||g.jwpsrv.com/g/gcid-*?notrack$frame
@@ -24508,6 +24782,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||gamemonetize.com/account/event.php?
 ||gamemonetize.com/account/eventvideo.php?
 ||gameplanfinancial.actonservice.com^
+||gamerch.com/s3-assets/library/js/fingerprint2.min.js$script,redirect=fingerprint2.js,important
 ||gamergen.com/ajax/actualites/addVue
 ||gamerhunk.com^
 ||gamerone.net^
@@ -24566,6 +24841,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||gccmembershiprewards.americanexpress.de^
 ||gccmembershiprewards.americanexpress.it^
 ||gcion.com/gcion.ashx?
+||gcmgames.com.br/*/google.analytics.trackingcode.js$script,1p,redirect=noopjs
 ||gcn.tuv.com^
 ||gcoiys.cutsclothing.com^
 ||gcowhi.thesalarycalculator.co.uk^
@@ -24941,6 +25217,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||giraff.io^$third-party
 ||giraffepiano.com^
 ||girlsofdesire.org/images/girlsofdesire.org/analytics.js
+||gis.railbaltica.org/*/AppMeasurement.js$redirect=noopjs
 ||gistbecause.com^
 ||gitbook.com/v1/integrations/googleanalytics/
 ||gitcrumbs.com^
@@ -24984,6 +25261,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||glassboxcdn.com^$third-party
 ||glassboxdigital.io^$third-party
 ||glasscoyote.com^
+||glasscoyote.com^$redirect=noopjs,script
 ||glassdoor.*/geb/events/
 ||glassguide-au.autovistagroup.com^
 ||glassmoni.researchgate.net^
@@ -25085,6 +25363,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||go-dev.qantaswellbeing.com^
 ||go-elqau.oracle.com^
 ||go-marketing.comed.com^
+||go-mpulse.net/boomerang/$script,redirect=noopjs,domain=bradescoseguros.com.br
 ||go-mpulse.net^
 ||go-response.thermofisher.com^
 ||go-stage.oracle.com^
@@ -25632,10 +25911,12 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||gocuxy.baycrews.jp^
 ||god.vsee.me^
 ||godaddy.com/js/gdwebbeacon.js
+||goddesslamps.com^$redirect=noopjs,script
 ||godev.steps.me^
 ||godhat.com^$third-party
 ||godiciardstia.com^
 ||godseedband.com^
+||goducks.com/components/js/analytics.js$script,1p,redirect=noopjs
 ||gofundme.com/track
 ||gog-statics.com/js/frontpagelogintracking-$script,domain=gog.com
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
@@ -25678,6 +25959,11 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||google-analyticals.com^
 ||google-analytics-cn.com^
 ||google-analytics.com/analytics.js$domain=spiegel.de
+||google-analytics.com/analytics.js$important,script,redirect=google-analytics.com/analytics.js,domain=support.amd.com
+||google-analytics.com/analytics.js$script,redirect=noopjs,domain=hudsonvalleypost.com|seacoastcurrent.com|popcrush.com,important
+||google-analytics.com/analytics.js$script,xhr,redirect=google-analytics_analytics.js:5
+||google-analytics.com/cx/api.js$script,redirect=google-analytics.com/cx/api.js:5
+||google-analytics.com/ga.js$script,redirect=google-analytics.com/ga.js:5
 ||google-analytics.com^$script,third-party,xmlhttprequest
 ||google.*/url?$ping
 ||google.com/ads/measurement/
@@ -25692,6 +25978,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||google.com/log^$domain=~accounts.google.com
 ||google.com/measurement/
 ||google.com/pagead/1p-conversion/
+||googleadservices.com/pagead/conversion.js$script,redirect=noop.js,domain=ncsoft.jp,important
 ||googleadservices.com^$third-party
 ||googleapis.com/aam.js
 ||googleapis.com/gadasource/gada.js
@@ -25702,15 +25989,27 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||googleoptimize.com/optimize.js$domain=grasshopper.com,important
 ||googleoptimize.com^
 ||googlerank.info^$third-party
+||googlesyndication.com/safeframe/*/container.html$frame,redirect=noop.html,domain=los40.com
 ||googletagmanager-cn.com^
 ||googletagmanager.com/gtag/js$domain=starblast.io,important
+||googletagmanager.com/gtag/js$important,redirect=googletagmanager_gtm.js,script,xmlhttprequest,domain=redstoneonline.jp
+||googletagmanager.com/gtag/js$script,redirect=noop.js,domain=video.isilive.ca
+||googletagmanager.com/gtag/js$script,redirect=noop.js:10,domain=scobel.pasaz24.pl
+||googletagmanager.com/gtag/js$script,xhr,redirect=googletagmanager_gtm.js:5
 ||googletagmanager.com/gtm.js$important,domain=mustar.meitetsu.co.jp
+||googletagmanager.com/gtm.js$important,script,redirect=googletagmanager.com/gtm.js,domain=support.amd.com
 ||googletagmanager.com/gtm.js$script,domain=oxylabs.io,important
+||googletagmanager.com/gtm.js$script,redirect=googletagmanager_gtm.js:5,domain=~nerc.com
+||googletagmanager.com/gtm.js$script,redirect=noopjs,domain=hudsonvalleypost.com|seacoastcurrent.com|popcrush.com,important
 ||googletagmanager.com/gtm.js?$domain=autobild.de
 ||googletagmanager.com^
 ||googletagmanager.com^$domain=9to5google.com|9to5mac.com,important
+||googletagservices.com/tag/js/gpt.js$script,redirect=noopjs,domain=ladbible.com
+||googletagservices.com/tag/js/gpt.js$script,xhr,redirect=googletagservices.com/gpt.js:5
 ||googleusercontent.com/*/wf/open?upn=$image
 ||googleusercontent.com/tracker/
+||googlevideo.com/videoplayback?$media,redirect=noop-1s.mp4,domain=safeframe.googlesyndication.com
+||googlevideo.com^$media,redirect=noopmp4-1s,domain=mlb.com
 ||gooo.al^$third-party
 ||gopay.sh/collect
 ||gopjn.com^$third-party
@@ -25804,6 +26103,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||grassrootsunwired.actonservice.com^
 ||gratis-besucherzaehler.de^$third-party
 ||gratis-counter-gratis.de^$third-party
+||gratis.com/file/*/global/gtm.min.js$script,1p,redirect=noopjs
 ||gravitec.net^$third-party
 ||gravity4.com^$third-party
 ||gravitygive.com^
@@ -26353,6 +26653,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||hits.getelevar.com^
 ||hits.gokwik.co^
 ||hits.guardian.co.uk^
+||hits.informer.com/log.php$image,domain=funny.pho.to,redirect=1x1.gif
 ||hits.informer.com^
 ||hits.letras.mus.br^
 ||hits.porn.fr^
@@ -26626,6 +26927,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||htm1.ch^$third-party
 ||htmgrl.jollyroom.no^
 ||html-load.com^$domain=manta.com|tportal.hr|tvtropes.org|convertcase.net|zeta-ai.io
+||html-load.com^$redirect=noopjs,domain=aikatu.jp|ark-unity.com|cool-style.com.tw|doanhnghiepvn.vn|mynet.com
 ||html5games.com/event/
 ||htplayground.com^
 ||htqfxh.vuch.cz^
@@ -27499,6 +27801,94 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||imap.happ.social^
 ||imap1.carte-gr.total.fr^
 ||imap2.carte-gr.total.fr^
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=aryplus.tv
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=cnews.cz
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=cwtv.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=damndelicious.net
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=digi24.ro,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=ekstrabladet.dk
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=mnetplus.world
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=google-ima.js,domain=root.cz
+||imasdk.googleapis.com/js/sdkloader/ima3.js$redirect=noopjs,domain=minishort.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=20min.ch
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=4gtv.tv,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=etonline.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=fox5sandiego.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=infiny.live
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=kraloyun.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=ktla.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=pilipinaslive.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima.js,domain=thethings.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,3p,redirect=google-ima3,domain=humix.com|mistergadget.tech,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=airtelxstream.in,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=cargames.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=cnnbrasil.com.br,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=doubtnut.com,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=espn.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=fastcompany.com,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=formulapassion.it,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=france24.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=gizmodo.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=gospodari.com,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=imsa.com|nascar.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=mathgames.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=rotana.net,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=spiele.heise.de,redirect=google-ima.js,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=tunegenie.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=ultimedia.com,redirect=noopjs
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=video.gazzetta.it,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=viu.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=vtvgiaitri.vn,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=yaktrinews.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,domain=zee5.com,redirect=google-ima.js
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,important,redirect=google-ima.js,domain=atv.at|autobild.de|chip.de|computerbild.de|gentside.de|kibagames.com|ohmymag.de|phonostar.de|schwaebische.de|spielaffe.de|sport.sky.de|wetteronline.de
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,important,redirect=google-ima.js:5,domain=animezone.pl|chillizet.pl|claudia.pl|echirurgia.pl|elevensports.pl|elle.pl|elleman.pl|fm.tuba.pl|focusnauka.pl|games.cdn.famobi.com|glamour.pl|grydladzieci.pl|ipla.tv|ipla.tv|kobieta.pl|meloradio.pl|mojegotowanie.pl|mojpieknyogrod.pl|national-geographic.pl|partner.redefine.pl|playpuls.pl|pluscdn.pl|polsatgo.pl|polsatnews.pl|polsatsport.pl|przyslijprzepis.pl|radioplus.pl|sadeczanin.info|tvokazje.pl|tvp.pl|twojapogoda.pl|video.onnetwork.tv|videotarget.pl|wtk.pl|interia.pl|www.polsatnews.pl
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=247sports.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=3bmeteo.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=abcnyheter.no|antena3.ro|kxan.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=canvids.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=cbc.ca|~gem.cbc.ca,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=click2houston.com|clickondetroit.com|clickorlando.com|ksat.com|local10.com|news4jax.com|wsls.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=dailymotion.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=dashboard.videograph.ai,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=discoveryplus.in
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=eitb.eus
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=gameplayneo.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=iheartradio.ca
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=kcra.com|wcvb.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=larena.it
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=linetv.tw
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=maxpreps.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=memurlar.net
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=moviesandtv.myvi.in
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=myspace.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=news8000.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=noticiascaracol.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=oasport.it
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=olympics.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=pac-12.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=player.amperwave.net,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=qds.it
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=sportskeeda.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=startrek.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=stirr.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=thecw.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=typingtest.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=ufc.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=univtec.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=virginmediatelevision.ie
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=vk.sportsbull.jp,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=vrsicilia.it,important
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,important,domain=player.earthtv.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js:5,domain=abcya.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=noopjs,domain=8world.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=noopjs,domain=ilmeteo.it
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=noopjs,domain=weather.com
+||imasdk.googleapis.com/js/sdkloader/ima3.js$script,xhr,redirect=google-ima.js,domain=nhl.com
+||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$redirect=noopjs,domain=digi24.ro,important
+||imasdk.googleapis.com/js/sdkloader/ima3_debug.js$redirect=google-ima.js,domain=embed.sportsline.com,important
+||imasdk.googleapis.com/js/sdkloader/ima3_debug.js$script,redirect=google-ima.js,domain=mais.sbt.com.br,important
+||imasdk.googleapis.com/pal/sdkloader/pal.js$script,3p,redirect=noopjs,domain=fox5sandiego.com
 ||imasdk.googleapis.com^$frame,domain=kotaku.com,important
 ||imbhdu.housedo.co.jp^
 ||imcht.net^$third-party
@@ -27597,6 +27987,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||impulsejewel.com^
 ||imrk.net^$third-party
 ||imrtrack.com^$third-party
+||imrworldwide.com/conf/$script,3p,redirect=noopjs,domain=nbcolympics.com,important
 ||imrworldwide.com^
 ||imtwjwoasak.com^$third-party
 ||imzahrwl.xyz^
@@ -28809,6 +29200,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ipaddresslabs.com^$third-party
 ||ipcatch.com^$third-party
 ||ipcfgw.pieces.com^
+||ipcheck.blogsys.jp^$redirect=noop.js,script
 ||ipcount.net^$third-party
 ||ipdmlm.yoriso.com^
 ||iper2.com^$third-party
@@ -29344,6 +29736,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||jsdelivr.net/npm/navigator.sendbeacon
 ||jsdelivr.net/npm/skx@*/optical.js
 ||jsdelivr.net^*/fp.min.js
+||jsdelivr.net^*/fp.min.js$script,redirect=fingerprint3.js:10
 ||jsecoin.com^$third-party
 ||jshkyh.29cm.co.kr^
 ||jslog.post.cz^
@@ -29421,6 +29814,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||jwlvlo.icaniwill.dk^
 ||jwmhqs.fsk.ru^
 ||jwmstats.com^$third-party
+||jwpcdn.com/player/plugins/googima/*/googima.js^$script,redirect=google-ima.js,domain=dailystar.co.uk
 ||jwpepper.actonsoftware.com^
 ||jwtnmo.promovacances.com^
 ||jwvazl.mansurgavriel.com^
@@ -29610,6 +30004,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||kimberlyspa.actonservice.com^
 ||kimonix.com/analytics/
 ||kindhush.com^
+||kindhush.com^$redirect=noopjs,script
 ||kindlereunion.com^
 ||kinesis.us-east-1.analytics.edmentum.com^
 ||kingnews.burgerking.co.za^
@@ -29956,6 +30351,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||lacinfo.motorolasolutions.com^
 ||lacoccinelle.net/tools.js
 ||ladghy.jcb.co.jp^
+||ladsp.com/script-sf/$script,redirect=noop.js,domain=str.toyokeizai.net,important
 ||ladsp.com^
 ||ladxxr.sonovente.com^
 ||laferia.cr^$third-party
@@ -29970,6 +30366,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||lammico.actonservice.com^
 ||lamoda.ru/z?
 ||lamplow.com^
+||lamycosphere.com/cdn/shop/*/assets/pixel.gif$image,1p,redirect=1x1.gif,important
 ||lan.landing.ni.com^
 ||lancenet.com.br/pw.js
 ||lancome-usa.com/IZ/PXq99AlOxk/init.js
@@ -30033,6 +30430,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||lastminute.com/ose/tracking/
 ||lastminute.com/s/hdp/hotel-details/api/logs
 ||lastminute.com/s/hdp/hotel-details/api/metrics
+||lastpass.com/assets/js/analyticsjs.js$script,redirect=google-analytics.com/analytics.js,important
 ||lastpass.com/lpapi/content/pixels
 ||lastpass.com/m.php/proxy_tracker
 ||lasttaco.com^
@@ -30261,6 +30659,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||lewis.gct.com^
 ||lexity.com^$third-party
 ||lexology.com/pd.js
+||lexus.com/lexus-share/js/tracking_omn/s_code.js$script,important,1p,redirect=noopjs
 ||lexvek.gap.ae^
 ||leynqj.newport.se^
 ||lezntf.heydudeshoesusa.com^
@@ -32183,6 +32582,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mailtracking.tf1.com^
 ||mailx.carte-gr.total.fr^
 ||mailx.happ.social^
+||main.govpilot.com/jet/js/newrelic.js$1p,redirect=noopjs,important
 ||mairdumont.com^$third-party
 ||majdmw.gigasport.at^
 ||majesticwaterscape.com^
@@ -32232,6 +32632,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mapp.peacocks.co.uk^
 ||mapp.yesstyle.com^
 ||mapquest.com/logger
+||maps.arcgis.com/apps/*/AppMeasurement.js^$1p,redirect=noopjs,important
+||maps.arcgis.com/apps/instant/lookup/app/utilites/telemetry/appmeasurement.js$1p,redirect=noopjs,important
 ||maptensor.com^
 ||maptrackpro.com/track/
 ||marblediscussion.com^
@@ -35520,6 +35922,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||metrics.stockhead.com.au^
 ||metrics.store.irobot.com^
 ||metrics.strategiccoach.com^
+||metrics.streaks.jp^$redirect=noop.txt,xmlhttprequest
 ||metrics.striderite.com^
 ||metrics.strokeawareness.com^
 ||metrics.stubhub.co.uk^
@@ -35650,6 +36053,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||metrics.trendmicro.co.jp^
 ||metrics.trendmicro.com^
 ||metrics.trendyol.com^
+||metrics.tresorit.com^
 ||metrics.trovix.com^
 ||metrics.trucker.com^
 ||metrics.tryg.dk^
@@ -35932,6 +36336,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mini-site.larksuite-marketing.com^
 ||minibilling.com^
 ||mininghub.club^$third-party
+||miniusa.com/etc/designs/mini/js/vendor/tracking/*$script,1p,redirect=noopjs
 ||minkatu.com^$third-party
 ||minorcattle.com^
 ||minsk-in.net/counter.php?
@@ -35948,6 +36353,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mis.ig.com/tracking/
 ||miscjewelry.com^
 ||miscreantmoon.com^
+||missav78.top/sample/placeholder.jpg$image,redirect=1x1.gif
 ||missionrewards.com^
 ||missionrs.actonservice.com^
 ||missvent.com^
@@ -36336,6 +36742,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||msa-uki.secureforms.partnermcafee.com^
 ||msadsscale.azureedge.net^
 ||msafoy.eyebuydirect.com^
+||msavideo-a.akamaihd.net^$media,redirect=noopmp3-0.1s,domain=msn.com
 ||msbainfo.fbe.hku.hk^
 ||msboul.gruenwelt.de^
 ||msecnd.net/jscripts/HA-$script
@@ -36430,7 +36837,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||multicounter.de^$third-party
 ||multimedia.netplusentremont.ch^
 ||multiup.us/cdn-cgi/trace
+||munchkin.marketo.net/munchkin.js$script,important,redirect=noop.js,domain=st.com
 ||munchkin.marketo.net^
+||munchkin.marketo.net^$script,redirect=noopjs,domain=developer.arm.com
 ||mundanenail.com^
 ||mundodesconocido.com/tracker/
 ||munnin.hicsuntdra.co^
@@ -36512,6 +36921,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||my.fbird.co^
 ||my.fynd.com^
 ||my.gaius.app^
+||my.goabode.com/assets/js/fp2.min.js$script,domain=my.goabode.com,redirect=fingerprint2.js,important
 ||my.igrafx.com^
 ||my.iheart.com^
 ||my.internationalsos.com^
@@ -36533,6 +36943,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||my.xactware.com^
 ||my8yyx7wcyyt.dev.monumentmetals-pwa.stgin.com^
 ||mya.actonservice.com^
+||myaccount.chicagotribune.com/assets/scripts/tag-manager/googleTag.js$script,redirect=googletagmanager.com/gtm.js,important
 ||myaffiliateprogram.com^$third-party
 ||myakiu.trendhim.ch^
 ||myanalytic.net^$3p
@@ -36546,6 +36957,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||mycomm2.hackensackmeridian.org^
 ||mycounter.com.ua^$third-party
 ||mycounter.ua^$third-party
+||mycourses.pearson.com/shared/static/*/component/ga.min.js$script,1p,redirect=google-analytics.com/analytics.js,important
 ||mydario.actonservice.com^
 ||mydirtyhobby.de/tracker
 ||myevents.thalesgroup.com^
@@ -36778,6 +37190,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||nelioabtesting.com^$third-party
 ||nelonenmedia.fi/hitcounter$image
 ||nelonenmedia.fi/logger/
+||neo.btrl.ro/Scripts/services/fingerprint2.min.js^$script,redirect=fingerprint2.js,important
 ||neocounter.neoworx-blog-tools.net^
 ||neon-lab.com/neonbctracker.js
 ||neoncsr21.net.anwalt.de^
@@ -37183,6 +37596,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||nostalgicknot.com^
 ||nostalgicneed.com^
 ||nosto.com/analytics/
+||nostv.pt/Scripts/fingerprint2.min.js$script,redirect=noopjs,1p
 ||nosubapp.com/api/heartbeat
 ||notcardboard.com^
 ||note.com/api/v3/trackings/
@@ -37253,6 +37667,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||npsopu.clearly.ca^
 ||npteptptaexam.quantresear.ch^
 ||nptkpt.vangraaf.com^
+||npttech.com/advertising.js$xhr,domain=the-independent.com,redirect=noop.js,important
 ||npvbjv.yourroom.ru^
 ||nqacsh.boosted.dk^
 ||nqcbgz.cocopanda.se^
@@ -37299,6 +37714,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||nscmetrics.shell.com^
 ||nsedgj.bonprix.de^
 ||nsfocus.actonservice.com^
+||nsfw.xxx/vendor/fingerprint/fingerprint2.min.js$script,redirect=fingerprint2.js,important
 ||nsg.symantec.com^$third-party
 ||nslookup.io/pl.js
 ||nsm.dell.com^
@@ -37442,6 +37858,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||oafishobservation.com^
 ||oahu.shakaguide.com^
 ||oaizwm.zox.la^
+||oakley.com/_ui/dist/scripts/vendor/tealium.js$script,1p,redirect=noopjs,important
+||oakleysi.com/_ui/dist/scripts/vendor/tealium.js$redirect=noopjs,important
 ||oal2.destinia.co.uk^
 ||oasisadvantage.actonservice.com^
 ||oasismarketing.oasisadvantage.com^
@@ -37484,6 +37902,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||occidente.ubmmexico.com^
 ||oceanair.actonservice.com^
 ||oceanautomotive.actonservice.com^
+||oceancloudhosts.com^$redirect=noopjson,xmlhttprequest
 ||oceancloudhosts.com^$~xmlhttprequest
 ||ochre-app.hotdoc.com.au^
 ||oci.dyn.com^
@@ -38137,6 +38556,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||organizations.stratfor.com^
 ||orgbackups.com^
 ||orhdev.com^
+||oriahcontracting.ca/?local_ga_js=1$script,1p,redirect=noopjs
 ||oribi.io^$third-party
 ||orientedargument.com^
 ||origami-web-visitors.com^$third-party
@@ -38389,6 +38809,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||p.teamily.ai^
 ||p.tencentmind.com^
 ||p.tryretool.com^
+||p.typekit.net/p.css^$css,domain=athleticpropulsionlabs.com|browserstack.com|bungie.net|petsafe.com|robertsspaceindustries.com,redirect=noop.css,important
+||p.typekit.net/p.css^$css,redirect=noop.css
 ||p.typekit.net^
 ||p.versacommerce.de^
 ||p.victoria.dev^
@@ -38460,6 +38882,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||page1solutions.actonservice.com^
 ||pagead2.googlesyndication.com/pagead/managed/js/gpt/*/pubads_impl.js?$script,domain=wunderground.com,important
 ||pagead2.googlesyndication.com/tag/js/gpt.js$script,domain=wunderground.com,important
+||pagead2.googlesyndication.com/tag/js/gpt.js$script,redirect=googletagservices_gpt.js:5
 ||pagecloud.com/event
 ||pagedot.deutschepost.de^
 ||pagefair.com^$third-party
@@ -38728,6 +39151,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||pcmag.com/js/z0WVjCBSEeGLoxIxOQVEwQ.min.js
 ||pcmweb.nl/track/
 ||pcnphysio-com.ca-eulerian.net^
+||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$important,redirect=noop.js,script
+||pcoptimizedsettings.com/wp-content/uploads/breeze/google/gtag.js$important,redirect=noop.js,script
 ||pcoptimizedsettings.com/wp-json/caos/v1/proxy/stealth*page_view
 ||pcp.coupert.com^
 ||pcrl.co/js/jstracker.min.js
@@ -39240,7 +39665,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||plausible.hopecanebay.com^
 ||plausible.io/js/p.js
 ||plausible.io/js/plausible.
+||plausible.io/js/plausible.js$script,redirect=noopjs,important
 ||plausible.io^$third-party
+||plausible.io^$xhr,3p,redirect=nooptext,domain=you.com
 ||plausible.ionicelements.dev^
 ||plausible.jeroenvandenboorn.nl^
 ||plausible.joinself.com^
@@ -39329,6 +39756,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||player.instaread.co/js/inarticle-metrics.js
 ||player.javboys.cam/cdn-cgi/trace
 ||player.mangomolo.com/stats/
+||player.ooyala.com/*/ad-plugin/pulse.min.js$script,redirect=noopjs,domain=lpga.com
+||player.ooyala.com/*/analytics-plugin/$script,redirect=noopjs
 ||player.ooyala.com/errors/report?
 ||player.target-video.com/player/build/plugins/googleanalytics/
 ||player.videasy.to/scripts/ab.js
@@ -39905,9 +40334,11 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ptw-i.actonservice.com^
 ||ptztvpremium.com^$third-party
 ||pu.pretunique.fr^
+||pub.doubleverify.com/dvtag/*/pub.js$script,domain=bbc.com,redirect=noop.js
 ||pub.pixels.ai/metrics-lib.js
 ||pub.servidoresge.com^
 ||pub.sheknows.com^
+||pubads.g.doubleclick.net/gampad/ads?*www.worldsurfleague.com$xhr,redirect=noop-vmap1.xml:5,domain=imasdk.googleapis.com
 ||pubbug.com^
 ||pubdream.com^$third-party
 ||pubexchange.com^$third-party
@@ -39933,9 +40364,11 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||publish-int.se^$third-party
 ||publish.tagstorm.com^
 ||publisher-services.amazon.dev/v1/recordVendorsLoaded
+||publisher.caroda.io/videoPlayer/$script,redirect=noopjs,domain=online.evropa2.cz,important
 ||publytics.net^$third-party
 ||pubperf.com^$third-party
 ||pubplus.com^$third-party
+||pubscholar.cn/static/common/fingerprint.js^$script,1p,redirect=fingerprint2.js,important
 ||pubstack.io^$third-party
 ||pubstr.acs.org^
 ||pubstr.acspubs.org^
@@ -40045,6 +40478,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||px.effirst.com^
 ||px.f4pz.com^
 ||px.marchex.io^
+||px.moatads.com/pixel.gif$image,domain=abcya.com,redirect=1x1.gif
 ||px.mountain.com^
 ||px.owneriq.net^
 ||px.pandora.com^
@@ -40139,6 +40573,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||qdkaky.rikilovesriki.com^
 ||qdnxys.cotswoldco.com^
 ||qdqdfp.toitsutest-koukou.com^
+||qds.it/wp-content/plugins/digistream/digiplayer/js/videojs.ga.js?$script,1p,redirect=noopjs,important
 ||qdvavs.trademax.se^
 ||qedlai.restplatzboerse.com^
 ||qejrwy.lazienkaplus.pl^
@@ -40439,6 +40874,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||r.wdfl.co/rw.js
 ||r.winf.site^
 ||r.wz.de^
+||r10s.jp/com/img/home/t.gif?$image,important,redirect=1x1.gif,domain=24.rakuten.co.jp
 ||r1ztni.oui.sncf^
 ||r2b2.cz/events.php?
 ||r2r.utas.edu.au^
@@ -40510,6 +40946,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||rampanel.com^$third-party
 ||rampjs-cdn.system1.com^
 ||rampmetrics.com^$third-party
+||randisphotos.com^$redirect=noopjs,script
 ||randstad.epoise.com^
 ||randstadtest.epoise.com^
 ||rangecake.com^
@@ -41340,6 +41777,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||rollbar.actonservice.com^
 ||rollbar.com^$third-party
 ||rollconnection.com^
+||rollercoin.com/static/img/referral_160-600.png$image,redirect=1x1.gif,important
 ||rolt7it2lhml5rxa.edge41.testandtarget.omniture.com^
 ||rome.api.flipkart.com/api/1/fdp
 ||romotur.actonservice.com^
@@ -41441,6 +41879,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||rtek-link.shares.social^
 ||rtg-adroute.focas.jp^
 ||rtgvwr.com^
+||rtl.de/pf/resources/js/videotracking.min.js$script,redirect=noopjs,1p
 ||rtl.hu/_stat/
 ||rtl.nl/system/track/
 ||rtm-tracking.zozo.jp^
@@ -41464,6 +41903,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ru-ru.siemensplmevents.com^
 ||ru.net^$third-party
 ||ru4.com^$third-party
+||ruamupr.com^$script,redirect=noopjs,domain=thegatewaypundit.com
 ||rubiconredirect.com^$third-party
 ||rubouthunger.com^
 ||rubwonders.com^
@@ -42096,6 +42536,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||samestretch.com^
 ||sametrics.finn.no^
 ||samia.net.anwalt.de^
+||sammobile.com^*/newrelic.js$script,1p,redirect=noop.js,important
 ||samplesamba.com^
 ||sams.11freunde.de^
 ||sams.com.mx/px/PX87wpO5aK/init.js
@@ -42532,6 +42973,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||scoot.co.uk/ajax/log_
 ||scoreaisle.com^
 ||scorebuddy.actonservice.com^
+||scorecardresearch.com/*/plugins/$script,redirect=noopjs,domain=8world.com
+||scorecardresearch.com/beacon.js$script,redirect=scorecardresearch.com/beacon.js:5
+||scorecardresearch.com/plugins/streaming-jwplayer/$script,redirect=noopjs,domain=newstak.in
 ||scorecardresearch.com^$third-party
 ||scorecardresearch.com^*/streamingtag_plugin_jwplayer.js$important,domain=glasgowlive.co.uk
 ||scounter.rambler.ru^
@@ -43208,6 +43652,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||securemetrics.nbnco.com.au^
 ||securepaths.com^$third-party
 ||secureprovide1.com/*=tracking$image
+||securepubads.g.doubleclick.net/tag/js/gpt.js$script,important,redirect=noop.js,domain=indy100.com
+||securepubads.g.doubleclick.net/tag/js/gpt.js$script,redirect=googletagservices_gpt.js:5
 ||secureserver.net/t/
 ||securestats.callawaygolf.com^
 ||securestats.odysseygolf.com^
@@ -43283,6 +43729,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||segmetrics.io^$third-party
 ||segra.actonservice.com^
 ||segs.jp^$third-party
+||seguridad.compensar.com/lib/js/fingerprint2.js$script,1p,redirect=fingerprint2.js,important
 ||seismic.com/playerservice/api/v1/log?
 ||seitwert.de^$third-party
 ||sejdfu.coeur.de^
@@ -43436,6 +43883,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||sepyra.com^$third-party
 ||seraphichorizon.com^
 ||seraphicjubilee.com^
+||serasaexperian.com.br/dist/scripts/fingerprint2.js^$redirect=fingerprint2.js,script,important
 ||serendipityecho.com^
 ||serenecascade.com^
 ||serenepebble.com^
@@ -43746,6 +44194,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||shiveringspot.com^
 ||shiverscissors.com^
 ||shjwhv.falsepeti.com^
+||sho.com/www/sho/lib/omniture/AppMeasurement.js$xhr,1p,redirect=noop.js
 ||shobiddak.com/logging/
 ||shockinggrass.com^
 ||shockingship.com^
@@ -43758,6 +44207,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||shop.app/pay/hop?analytics_trace_id=
 ||shop.iwantclips.com^
 ||shop.lids.ca^
+||shop.motorolasolutions.com/msi-files/libs/dynatrace.js$script,redirect=noopjs,from=shop.motorolasolutions.com
+||shop.motorolasolutions.com/msi-files/page-tags/head/dynatrace-loader.js$script,redirect=noopjs,from=shop.motorolasolutions.com
 ||shop.myaeon2go.com^
 ||shop.rewe.de/api/xrd/web-vitals
 ||shopch.jp/com/js/analytics.js
@@ -43813,6 +44264,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||shutterstock.com/blog/wp-content/themes/sstk/assets/js/parsely-tracking.min.js
 ||shydinosaurs.com^
 ||siazlw.cetroloja.com.br^
+||sibautomation.com^$frame,redirect=noopframe
 ||sibautomation.com^$third-party
 ||siberiantimes.com/counter/
 ||sibnet.ru/counter.php?
@@ -44087,6 +44539,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||sli-spark.com/b.png$third-party
 ||slickcontent.com^
 ||slickdeals.net/ajax/stats/
+||slickdeals.net/scripts/*/SD_Analytics.js$script,1p,redirect=noop.js
+||slickdeals.net/scripts/*/js-campaign-tracking.js$script,1p,redirect=noop.js
 ||slidedeck.com^$image,third-party
 ||slimesupplies.net^
 ||slimsense.net^
@@ -47372,6 +47826,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||sogoucdn.com/hhytrace/
 ||sohiuc.sheego.de^
 ||sohu.com/adgtr/
+||sohu.com/cityjson$script,domain=netac.com,redirect=noopjs,important
 ||sohu.com/count/
 ||sohu.com/ip/$script
 ||sohu.com/pccollector
@@ -47984,6 +48439,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||src.ebay-us.com/*=usllpic$script,domain=ebay.com
 ||src.freshmarketer.in^
 ||src.fwusercontent.com^
+||src.litix.io/core/*/mux.js$script,redirect=noopjs,domain=kanald.com.tr
 ||srchoffer.com/tracking/
 ||srcip.com^$third-party
 ||srd1-pdx.net.jumia.ci^
@@ -48420,6 +48876,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||sstats.bbt.com^
 ||sstats.belgiantrain.be^
 ||sstats.bever.nl^
+||sstats.bitdefender.com^$important,redirect=noop.txt,xmlhttprequest
 ||sstats.bnpparibasfortis.be^
 ||sstats.bonappetit.com^
 ||sstats.bookhostels.com^
@@ -48966,8 +49423,15 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||static-sb.com^$third-party
 ||static-tracking.klaviyo.com^
 ||static.accesstrade.vn/js/atsmarttag.min.js
+||static.adsafeprotected.com/vans-adapter-google-ima.js$script,redirect=noopjs,domain=forbes.com
+||static.adsafeprotected.com/vans-adapter-google-ima.js^$script,redirect=noopjs,domain=tyla.com
+||static.bbc.co.uk/bbcdotcom/*/adverts.js$script,1p,important,redirect=noopjs
+||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
+||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 ||static.chotot.com/storage/js/prebid-ads.js$script,important
+||static.clmbtech.com^$script,redirect=noopjs,domain=businessinsider.in
 ||static.cloud.sbs.co.kr/common/js/*/sbs_log_module.min.js
+||static.eclick.vn^$image,redirect=1x1.gif
 ||static.fengkongcloud.com^
 ||static.foxnews.com/static/leap/sites/fnc/metrics.js
 ||static.funshion.com/*/common/log/
@@ -48982,6 +49446,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||static.rebelboost.com/tracking/
 ||static.republika.co.id/js/tracker.js
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.tblcontent.com/*/loader.privacy.js$redirect=noop.js,domain=israelnationalnews.com
 ||static.whatsapp.net.iberostar.com^
 ||static.ws.126.net/utf8/3g/util/antanalysis.min.js$domain=163.com
 ||static.znews.vn/releases/*/js/analytic.min.js
@@ -50155,6 +50620,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||streamtapeadblockuser.monster/stat/
 ||streamtapeadblockuser.xyz/stat/
 ||streamtheworld.com/imp?
+||streamtheworld.com/ondemand/creative?cat=cm-preroll$xhr,redirect=nooptext,domain=los40.com
 ||streem.com.au^$third-party
 ||streeteasy.com/cZdhF737/init.js
 ||streetmetrics.io^$third-party
@@ -51208,6 +51674,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||tag.minimaid.co.jp^
 ||tag.mtrcs.samba.tv^
 ||tag.myplay.com^
+||tag.navdmp.com/$script,redirect=noopjs,domain=globoesporte.globo.com
 ||tag.pearldiver.io^
 ||tag.rightmessage.com^
 ||tag.rmp.rakuten.com^
@@ -51246,6 +51713,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||tags.aljazeera.com^
 ||tags.aljazeera.net^
 ||tags.barrons.com^
+||tags.bluekai.com/$script,redirect=noopjs,domain=6abc.com|abc30.com|abc7.com|abc7chicago.com|abc7news.com|abc7ny.com|abc11.com|abc13.com
 ||tags.catapultx.com^
 ||tags.cmp.tail.digital^
 ||tags.dxmdp.com^
@@ -51259,6 +51727,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||tags.johnlewis.com^
 ||tags.klove.com^
 ||tags.master-perf-tools.com^
+||tags.news.com.au/prod/heartbeat/*/MediaSDK.min.js$script,redirect=noop.js,important
 ||tags.news.com.au^$script
 ||tags.op-palvelut.fi^
 ||tags.premiumads.com.br^
@@ -51278,6 +51747,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||tahoe.com/imp
 ||tailoredcopy.com^
 ||tailscale.com/api/rudderstack-proxy/
+||tailtarget.com/profiles.js$script,redirect=noopjs,domain=superesportes.com.br,important
 ||tailtarget.com^$third-party
 ||taiwanplus.com/api/video/startVideo
 ||takigx.tourneau.com^
@@ -51568,6 +52038,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||targetab.metrobyt-mobile.com^
 ||targetads.io^$third-party
 ||targetemsecure.blob.core.windows.net^
+||targetfax.com^$redirect=noopjs,script
 ||targetfuel.com^$third-party
 ||targeting.focas.jp^
 ||targeting.voxus.tv^
@@ -52004,6 +52475,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||thanks.tsubaki-musicschool.com^
 ||thaqyl.mediamarkt.nl^
 ||the-group.net/aether/
+||the-japan-news.com/modules/js/lib/fgp/fingerprint2.js$script,redirect=fingerprint2.js,important
 ||theactivetag.com^$third-party
 ||theadex.com^$third-party
 ||theagency.com^$third-party
@@ -52567,6 +53039,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||torbit.com^$third-party
 ||torbobit.net/js/analytics/
 ||torhosting.net^
+||torimochi.line-apps.com^$image,redirect=1x1.gif
 ||toronto-content.cresa.com^
 ||torropinto.viessmann.es^
 ||tortoisepage.com^
@@ -55793,6 +56266,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||ubertags.com^$third-party
 ||ubertracking.info^$third-party
 ||ubiquitoussea.com^
+||ubiquitoussea.com^$redirect=noopjs,script
 ||ubm.docu.info^
 ||ubmdob.connection.com^
 ||ubmups.houseofindya.com^
@@ -55996,6 +56470,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||unifilabs.actonservice.com^
 ||unifybots.com^$domain=tweaktown.com
 ||unifyintent.com/analytics/
+||unileversolutions.com/*/config/analytics.js$script,3p,important,redirect=noopjs
 ||uninterestedquarter.com^
 ||uniqodo.com^$third-party
 ||uniqueness.greenmangaming.com^
@@ -56017,6 +56492,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||unleash.livepix.gg^
 ||unleash.zenchef.com/api/frontend/client/metrics
 ||unloadyourself.com^
+||unloadyourself.com^$redirect=noopjs,script
 ||unlockedforward.com^
 ||unm.emol.com^
 ||unpkg.com/@topsort/analytics.js
@@ -56900,6 +57376,8 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||vidsrc.icu/js/script-custom.js
 ||vidstream.pro/log/
 ||vidstream.pro/ping/
+||vidtech.cbsinteractive.com/*/tracking/comscore/comscore.streaming.$script,redirect=noopjs,domain=zdnet.com
+||vidtech.cbsinteractive.com^*/tracking/$script,redirect=noop.js,important
 ||vidyard.com/api/metrics
 ||view.americanbuildings.com^
 ||view.aon.com^
@@ -57434,6 +57912,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||wct-2.com^
 ||wddnff.bonprix.cz^
 ||wdnyom.faces.com^
+||wdr.de/*/tracker/tracker.min.js$script,redirect=noop.js,domain=sportschau.de
 ||wdsgpy.lekarna.cz^
 ||wdsvc.net^$third-party
 ||wdukge.midwayusa.com^
@@ -57653,6 +58132,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||webanalytics.proff.no^
 ||webanalyticsssl.websense.com^
 ||webapi.3cx.com^
+||webapi.tresorit.com/v1/weblogformdata/
 ||webapp.e-post.smn.no^
 ||webbff.eu.4game.com/api/exporter/events
 ||webbff.ru.4game.ru/api/exporter/events
@@ -57994,6 +58474,9 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||widgetbox.com/syndication/track/
 ||widgethost.com/pax/counter.js?
 ||widgethouse.com^
+||widgets.outbrain.com/outbrain.js$script,redirect=noopjs,domain=bongino.com
+||widgets.outbrain.com/outbrain.js$script,redirect=noopjs,domain=newsbreak.com
+||widgets.outbrain.com/outbrain.js$script,redirect=outbrain-widget.js:5,domain=~vice.com
 ||widgets.outbrain.com/widgetMonitor/
 ||widgets.solutions^$third-party
 ||widgets.sprinklecontent.com/v2/sprinkle.js
@@ -58192,6 +58675,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||wpauvu.obuvki.bg^
 ||wpdstat.com^$third-party
 ||wpe-client02-vm4.net.mydays.de^
+||wpfc.ml^$image,redirect=1x1.gif,domain=ht-instruments.de
 ||wpfc.ml^$third-party
 ||wpgobx.feber.se^
 ||wpgobx.marcusoscarsson.se^
@@ -58296,6 +58780,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||wunderloop.net^$third-party
 ||wup-185a61e7.bendigobank.com.au^
 ||wup-2ffe60ee.westpac.com.au^
+||wurfl.io/wurfl.js$script,redirect=noopjs,domain=smartcharts.net,important
 ||wvlirb.lexoffice.de^
 ||wvoudw.magaseek.com^
 ||wvrukp.globalcyclingnetwork.com^
@@ -59351,6 +59836,7 @@ zillow.com##+js(set, DD_RUM.addError, noopFunc)
 ||yeti.com/T1p5rBaN/init.js
 ||yetiminis.com^
 ||yewrcd.govoyages.com^
+||yext-pixel.com/store_pagespixel^$xhr,3p,redirect=1x1.gif
 ||yext-pixel.com^$third-party
 ||yext.com/plpixel?
 ||yextevents.com^$third-party
