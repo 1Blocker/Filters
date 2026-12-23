@@ -243,6 +243,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 .com/zqapp.apk|$document
 .fun/v2/check|$document
 .icu/*.jp/|$document
+.icu/lp/$subdocument,third-party
 .icu/redirect.php?token=$document
 .icu/v1/check|$document
 .icu/verify|$document
@@ -1174,7 +1175,6 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||r10s.jp/img/*/468_60_$image,domain=rakuten.co.jp
 @@||radsport-news.com/ad/adframe.js
 @@||rakuten-static.com/*_468x60.$image,domain=rakuten.co.jp
-@@||rangerboard.com^$generichide
 @@||ratel-ad.com/file/box/HuriwakeHeigu.js$domain=h1g.jp
 @@||rcm-fe.amazon-adsystem.com/e/cm?*&asins=$domain=doitsuiroiro.blog.fc2.com|haseakio.hatenablog.com|norimune.net|tottemoyasashiibitcoin.net
 @@||rcm-jp.amazon.co.jp/e/cm?*&asins=$domain=disneymaniax.com|yayoi-meister.com
@@ -2436,7 +2436,6 @@ blog.livedoor.jp##.kiji .menu_title3:has(+  .menu_cont3[style="text-align:center
 blog.livedoor.jp##.kiji > .article_main > div.krb-amzlt-box
 blog.livedoor.jp##.kiji > .article_main a[href^="https://www.amazon.co.jp/dp/"]
 blog.livedoor.jp##.kijiadleft2
-blog.livedoor.jp##.kiziue > #product-container
 blog.livedoor.jp##.left-container > div.plugin-memo:has(> div.side > div.amakuri-undertext)
 blog.livedoor.jp##.nls_product_box
 blog.livedoor.jp##.plugin-memo > .side > center > a[href^="https://pc.moppy.jp/entry/invite.php"]
@@ -2495,7 +2494,6 @@ blog.livedoor.jp##div[class*="-outer"] div[class^="article-body"] > a[style^="wo
 blog.livedoor.jp##div[class*="-outer"] div[class^="article-body"] [style="font-family: \"MS PGothic\";"] a[href^="https://www.dlsite.com/"][rel="noopener sponsored"]
 blog.livedoor.jp##div[class*="-outer"] div[class^="article-body"] span[style="font-family: \"MS PGothic\";"] a[href^="https://al."][href*="/?lurl="]
 blog.livedoor.jp##div[class^="amastep0"]
-blog.livedoor.jp##div[class^="article"] > div[class^="article-"] ~ div[class^="article-"] > dl + div[style^="margin:"][style*="#f"]
 blog.livedoor.jp##div[class^="article-body"] > div > span[style="font-family: \"MS PGothic\";"] ~ div:not([class]) a[rel="noopener sponsored"][href^="https://www.dlsite.com/"]
 blog.livedoor.jp##div[class^="article-body"] > div:not([class]):not([id]) > a[style="font-family: \"MS PGothic\";"][target="_blank"][rel="noopener sponsored"]
 blog.livedoor.jp##div[class^="article-body"] > div[style="border-top:1px dashed #c0c0c0; margin-top:30px; padding:10px;"] ~ a[href^="http://www.amazon.co.jp/exec/"][target="_blank"][rel="nofollow"]
@@ -2510,7 +2508,6 @@ blog.livedoor.jp#$?#.plugin-memo > div.side > div.ad-center:upward(2) { visibili
 blog.livedoor.jp#$?#.plugin-memo > div.side > div.gad-fixed:upward(2) { display: none !important; }
 blog.livedoor.jp#%#//scriptlet('abort-current-inline-script', 'document.write', 'sitejack')
 blog.livedoor.jp#%#//scriptlet('abort-current-inline-script', 'jmp', 'Math')
-blog.livedoor.jp#%#//scriptlet('remove-node-text', 'script', 'selectRandomProduct')
 blog.livedoor.jp#?##left_wrapper > div.area01 > p[style="”font-size:5pt;"] + center:contains(スポンサードリンク)
 blog.livedoor.jp#?#.entry-content > link[href$="/default.css"] + span[style="font-size:12px;"]:contains(スポンサード)
 blog.livedoor.jp#?#.first-article > div[align="center"] > p:contains(/^スポンサードリンク$/)
@@ -4856,6 +4853,9 @@ goguynet.jp##.bnrBox01
 goguynet.jp##.jboxbottom
 goisu.net##.adD
 goisu.net##.adM
+goldennews.blog.jp##div.article-main2 > div.reprint + div[style^="margin: "]:has(> div > div > div > a[href^="https://www.amazon.co.jp/dp/"])
+goldennews.blog.jp##div[class$="sale-wrapper"]
+goldennews.blog.jp#%#//scriptlet('remove-node-text', 'script', 'selectRandomProduct')
 golfdigest.co.jp###adsYahoo
 golfdigest.co.jp##.allyanceAd
 golfdigest.co.jp##.side_special
@@ -9908,7 +9908,7 @@ tver.jp##iframe[src^="https://tead.tver.jp/web/TEAD_banner"]
 tver.jp#$?#.vjs-text-track-display > div:matches-css(background-color: rgb(0, 0, 0)) { background: none !important; }
 tver.jp#%#//scriptlet('adjust-setTimeout', '/nrWrapper\(\)|n\.setTimeoutIds_\.has\(i\)/', '10000')
 tver.jp#%#//scriptlet('google-ima3')
-tver.jp#%#//scriptlet('json-prune', 'ads', 'name sources')
+tver.jp#%#//scriptlet('json-prune', 'ads')
 tver.jp#%#//scriptlet('json-prune', 'data.adData')
 tver.jp#%#//scriptlet('prevent-fetch', 'd.socdm.com')
 tver.jp#%#//scriptlet('prevent-setTimeout', 'null===document.getElementById', '1000')
@@ -11163,8 +11163,6 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||blog.livedoor.jp/diet2channel/js/adarea.js
 ||blog.livedoor.jp/diet2channel/js/adtop.js
 ||blog.livedoor.jp/geinoujin_dougazou/geinou_topad01.html
-||blog.livedoor.jp/goldennews/article_top_info.js
-||blog.livedoor.jp/goldennews/js/article_top_info.js
 ||blog.livedoor.jp/js/infeed-articles.js
 ||blog.livedoor.jp/moegalog/taikenad1.html
 ||blog.livedoor.jp/news4wide123/$subdocument,~third-party
@@ -11586,6 +11584,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||glssp.net/GL_AD/
 ||glssp.net/GL_AD/$script,redirect=noopjs,domain=xn--u9j5h1btf1ez99qnszei5c8ws.com
 ||gmossp-sp.jp^
+||goldennews.blog.jp/js/article_top_
 ||goldenssp.com^$third-party
 ||googleads.g.doubleclick.net/pagead/ads?$subdocument,redirect=noopframe,domain=realtime-chart.info|sekai-kabuka.com
 ||googleads.g.doubleclick.net/pagead/id$xmlhttprequest,redirect=nooptext,domain=ib-game.jp
