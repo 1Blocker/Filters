@@ -252,8 +252,8 @@ $third-party,script,domain=mangatigre.com
 3djuegos.com#$#.ad-lat2 { height: 0 !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; visibility: collapse !important; }
 3djuegos.com,3djuegosguias.com,3djuegospc.com,applesfera.com,compradiccion.com,directoalpaladar.com,elblogsalmon.com,espinof.com,genbeta.com,mundoxiaomi.com,trendencias.com,trendenciashombre.com,vidaextra.com,vitonica.com,xataka.com,xatakaciencia.com,xatakafoto.com,xatakahome.com,xatakamovil.com,xatakandroid.com,xatakawindows.com#%#//scriptlet('set-constant', 'hasAdblocker', 'false')
 3xyaoi.com#%#//scriptlet('abort-current-inline-script', 'Math.random', '/_adbTrigger|_lockScreen|bloqueador/')
-3xyaoi.com#%#//scriptlet('abort-current-inline-script', 'RegExp.prototype.test', '/detect/i')
 3xyaoi.com#%#//scriptlet('remove-node-text', 'script', '/_adBlockDetectorExecuted|checkForbiddenBrowsers/')
+3xyaoi.com#%#//scriptlet('remove-node-text', 'script', 'offsetHeight===0')
 3xyaoi.com#%#//scriptlet('set-constant', 'initPopunder', 'noopFunc')
 4gnews.pt##.affiliate-wrap
 4gnews.pt##.banner-deals
@@ -713,7 +713,6 @@ $third-party,script,domain=mangatigre.com
 @@||primamedia.ru/media/js/reklama.js
 @@||prisacom.com/RealMedia/ads/*/eplayer/$domain=as.com
 @@||progamingstudio.com/js/siropu/am/ads.min.js
-@@||programiz.com/imads.js
 @@||projetomotog.blogspot.com^$generichide
 @@||pubads.g.doubleclick.net/ondemand/hls/content/*/vid/*/streams$domain=app.prende.tv
 @@||pubads.g.doubleclick.net/ssai/event/*/streams$domain=vmf.edge-apps.net
@@ -3322,6 +3321,7 @@ marca.com##.modulo_orbyt
 marca.com##.news-item ~ section.row-layout:empty
 marca.com##.publi-resultados
 marca.com##.publi_630_noticia
+marca.com##.ue-c-ad
 marca.com#?#.news-item > div.row-layout:has(> aside > div[id^="taboola-"])
 marca.com#?#.ue-l-article__secondary-column > div.ue-l-article__secondary-column-item:has(> div.ue-c-ad)
 marca.com#?#main > div.ue-l-article + div.ue-l-article:has(> div.ue-l-article__inner > div.ue-l-article__row > div.ue-l-article__secondary-column-extra > div.ue-l-article__secondary-column-item > div.ue-c-ad)

@@ -301,6 +301,8 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 /?wt=*&adv=$document
 /DxOoykKhIT/api?token=$xmlhttprequest
 /PrintAd?$domain=3751chat.com|chat.shalove.net|chat.luvul.net|skypemeet.net
+/\.com\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z]?[0-9a-z]?\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]\.jpg/$image,~third-party,domain=matomeantena.com|nullpoantenna.com
+/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~third-party,match-case,domain=matomeantena.com|nullpoantenna.com
 /^https:\/\/[-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z]*\.com\/item-[0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z]\.html$/$document,match-case
 /^https:\/\/[0-9a-z][-0-9a-z][-0-9a-z]+\.[a-z][a-z][a-z][a-z][a-z]+\.[a-z][a-z][a-z]+\/product\/\[0-9][0-9][0-9][0-9][0-9]?[0-9]?[0-9]?\.html$/$domain=baby|blog|boats|bond|cam|casa|club|fun|homes|online|rest|sbs|shop|surf|top|website|yoga
 /^https:\/\/[0-9a-z][-0-9a-z][-0-9a-z][0-9a-z]+\.[a-z][a-z][a-z][a-z][a-z]+\.org\/product\/\[0-9][0-9][0-9][0-9][0-9]?[0-9]?[0-9]?\.html$/$domain=~openfoodfacts.org
@@ -1145,6 +1147,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||platform.twitter.com/js/tweet.$script,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
 @@||platform.twitter.com/widgets.js$domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
 @@||platform.x.com/widgets.js$domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
+@@||plicy.net^$generichide
 @@||pm-siken.com^$generichide
 @@||point-g.rakuten.co.jp/pg_assets/item/contets/*/300_250_$~third-party
 @@||point-g.rakuten.co.jp/pg_assets/item/contets/*_300x250$image,~third-party
@@ -1163,7 +1166,6 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||pretravel.kawasaki-create.com^$generichide
 @@||prf.hn/source/$image,domain=moppy.jp
 @@||primamedia.ru/media/js/reklama.js
-@@||programiz.com/imads.js
 @@||proto2ad.durasite.net/A-affiliate2/mobile$script,domain=ok.goo-net.com
 @@||ptj.jp/*.cgi
 @@||pubads.g.doubleclick.net/gampad/ads?*&url=https%3A%2F%2Fvk.sportsbull.jp$domain=imasdk.googleapis.com
@@ -6867,10 +6869,11 @@ matome-tarou.ldblog.jp#?#.article-body-inner > table:has(> tbody div[class^="goo
 matome.f-book.net##.ad_waku
 matome.f-book.net##.section_ad:not(.kiji + .section_ad)
 matome.f-book.net##.section_adbox
-matomeantena.com###ranking_ad1
-matomeantena.com###ranking_ad2
-matomeantena.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
-matomeantena.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
+matomeantena.com,nullpoantenna.com###ranking_ad1
+matomeantena.com,nullpoantenna.com###ranking_ad2
+matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
+matomeantena.com,nullpoantenna.com##li[data-exposure]
+matomeantena.com,nullpoantenna.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
 matomeantennahub.com###banner_popup
 matomeblade.com,gundamlog.com,ge-sewa-news.blog.jp,sunri2525.blog.jp##.plugin-memo:last-of-type
 matomecup.com##.ently_text > table[style]
@@ -7897,7 +7900,6 @@ nukieroge.com##.widget_custom_html:has(> div > ins.dmm-widget-placement)
 nukieroge.com,taisy0.com###custom_html-52
 nukiez.tv#$?#.grid > div[id^=div_fam_async_]:upward(1) { remove: true; }
 nukiez.tv#$?#li.large.grid { remove: true; }
-nullpoantenna.com,matomeantena.com##li[data-exposure]
 numa2.jp##.partner_button
 numan.tokyo##.note-common-styles__textnote-body > figure[data-src^="https://amzn.to"]
 numan.tokyo##.sw-Ad
@@ -9710,7 +9712,7 @@ tokyoupdate.jp##.side-topad > .side-widgets.widget_text
 tomari.org##a[href="https://tomari.org/uri/amazon.html"]
 tomonite.com##div[class*="style_ad_"]
 tomoyuki65.com##.post-list-card > div[class="post-list cf"]:has(> ins.adsbygoogle)
-tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('abort-on-stack-trace', 'AbortController', 'probeFetchResult')
+tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('abort-on-stack-trace', 'Promise.all', 'detectAdBlock')
 tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('set-constant', 'navigator.brave', 'undefined')
 tool-taro.com##.bnr_block
 tool.e-medi.info##.h-amazon
@@ -11359,6 +11361,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||digiket.com/xml/api/manager.php$third-party
 ||digiket.net/blog/$script,third-party
 ||digiket.net^*/banner/
+||digimart.net/app/public/js/widgets.js$domain=snrec.jp
 ||digimart.net/common/img/*_728px90px.png
 ||discoveryplus.popin.cc/popin_discovery/ad?
 ||divscripty.net^
@@ -11592,6 +11595,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=nihongo-pro.com
 ||googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=real-sports.jp
 ||googlesyndication.com/safeframe/$subdocument,redirect=noopframe,domain=rocketnews24.com|youpouch.com
+||googletagmanager.com/gtm.js$domain=ejje.weblio.jp
 ||goonews.jp/common/img/header/beforward_bnr.gif
 ||gorillawiki.jp/img/ads/
 ||goxfile.net/pc-runtime/*/insight/bnctag.js
@@ -12015,6 +12019,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||nissen.co.jp/BtoB/other.html
 ||nkis.nikkei.com^
 ||ntunhs.net/ad/
+||nullpoantenna.com/*.json|$xmlhttprequest
 ||nullpoantenna.com/w/$script
 ||nyanko.org/js/fc2contents_
 ||nyanko.org/js/recommend_fc2_live_ids.js
@@ -12084,7 +12089,6 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||pixelarchivenow.com/image/$third-party
 ||play.gamepix.com/player/ads/
 ||player.daznservices.com^$domain=chunichi.co.jp|kahoku.news|mainichi.jp
-||plicy.net/Js/pw-guard.js
 ||ploud-crew.net^
 ||pluginlibery.com/queryjs
 ||plus.xcity.jp/data.php?
