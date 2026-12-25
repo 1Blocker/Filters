@@ -421,6 +421,7 @@ aviasales.*#%#//scriptlet('set-cookie', 'mobile_app_redirect', '1')
 avito.ru##.banner-apps
 avito.ru##.common-banner
 avito.ru##div[class^="apps-banner-"]
+avito.ru##div[data-marker="profile-sidebar"] > div:has(> div[class] > div > a[href="https://www.avito.ru/apps"])
 avito.ru##div[data-marker="top-notification/warning/landing-entrypoint-ios"]
 avtodor-tr.ru##.ios-smart-banner
 axiom.trade#?#body > .bg-backgroundSecondary:has(> h3:contains(Install WebApp))
@@ -606,6 +607,7 @@ bip.ru###osago-mobile-app
 biquuge.com##.layui-row > div:has(> a[href*=".apk"])
 biquwo.com###content > div[style="padding:15px;"]
 bird.rent#%#//scriptlet('trusted-click-element', 'div.redirector > dialog.modal button.svelte-ccmpno')
+birgun.net##.mx-auto > section[data-section="app-download"]
 bisnis.com##.download-disini
 bisnis.com##.epaper_side
 bisnis.com##.wrapper__ads-download
@@ -4507,6 +4509,7 @@ stratege.ru##.alelt_el_social_box .alelt_el_social_title:has(+ .alelt_el_social_
 streamfree.top##.app-notice
 streamo.st,streamo.*##a[aria-label="Download Android app"]
 stremio.com##section[id^="stremio-on-tv"]
+stroyparkdiy.ru#%#//scriptlet('trusted-click-element', '.is-mobile-app-popup button.mobapp_popup__cancel')
 studentbeans.com##._12nlxqp
 studysite.org##.layout-header > span[style^="float:left; vertical-align: middle;"]
 studysmarter.*##.bottom-blue-gradient
@@ -5371,6 +5374,7 @@ x.com##div[class^="css-"]:has(> div[class^="css-"][style] > a[href^="https://app
 x.com##main > div[class] > div[class] > div[style^="background-color:"]:has(> a[href^="https://apps.apple.com/app/"])
 x.com#%#//scriptlet('trusted-click-element', 'div[data-interaction="app-store-obstruction"] > button[data-slot="xds-button"]', '', '2500')
 x.com#%#//scriptlet('trusted-click-element', 'div[role="group"] > div[data-testid="mask"] + div button[role="button"][class^="css-"][style^="background-color:"]', '', '1000')
+x.com#%#//scriptlet('trusted-click-element', 'main > div[role="dialog"]:has(a[href^="https://m.x.com/"][href*="?launch_app_store=true"]) > button[data-dismiss-before-hydration]')
 x.com#%#//scriptlet('trusted-click-element', 'main div[data-testid="primaryColumn"] div[aria-label="Home timeline"] a[href^="https://apps.apple.com/app/apple-store/"] + button[aria-label="Dismiss"]')
 x.com#%#//scriptlet('trusted-click-element', 'main div[data-testid="primaryColumn"] div[aria-label="Home timeline"] a[href^="market://details?id=com.twitter.android"] + button[aria-label="Dismiss"]')
 x2twitter.com,savetik.co##.section-app-download
@@ -5580,6 +5584,7 @@ zybang.com##.firstBanner
 ||banki.ru/static/common/vendor-libs/jquery.smartbanner/
 ||baycrews.jp/src/feature/seo/*_app/*-app-bana.jpg
 ||bbc.com/*/manifest.json
+||birgun.net/assets/js/uygulama-popup.min.js
 ||booklog.jp/img/device/pc-app-banner.png
 ||br.app.link^$third-party
 ||buy-eu.piano.io/checkout/template/cacheableShow.html*&offerId=fakeOfferId&experienceId=$subdocument,domain=kathimerini.gr
