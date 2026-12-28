@@ -877,6 +877,8 @@ $script,third-party,domain=lafa-site.com
 /adfactory.
 /adfarm.
 /adfox.asyn.code.ver3.js
+/adfox/*/event?$xmlhttprequest
+/adfox/*/getCode/?$xmlhttprequest
 /adhandler/*
 /adjs.php?
 /adland.php
@@ -8351,7 +8353,6 @@ mskd-ru.net###content > table[width="600px"]
 mskd-ru.net##table[onmouseover^="this.style.backgroundColor="]
 mstrok.ru##.ms_banner
 mt.today##.bigbeautifulbutton
-mt.today##a[href^="https://clck.ru/"]
 mt.today##a[href^="https://market.yandex.ru/search"]
 mt.today#$#body { margin-top: 0 !important; }
 mtsoft.borda.ru###ad-head
@@ -12369,6 +12370,8 @@ uapress.info##.jq_roll_banner
 ucheba.ru##.advBlock
 uchi.ru##a[class*="HeaderBanner"]
 uchi.ru##a[href^="https://www.tbank.ru/cards/"]
+uchi.ru#%#//scriptlet('json-prune', 'otvety_top_banner otvety_side_banners')
+uchi.ru,mt.today,torrents-club.org##a[href^="https://clck.ru/"]
 uchim.org###rec
 uchords.net###stranitsa > aside[class^="blok"]
 ucoz.ru/informer/
@@ -13486,6 +13489,7 @@ youla.ru##div[data-test-component="ProductOrAdCard"]:empty
 youla.ru##div[data-test-component="ProductSimilar"] a[title][href^="https://t.mail.ru/redir/"]
 youla.ru#$#div[data-test-component="ProductOrAdCard"] > span[data-debug-info] { background-color: transparent!important; }
 youla.ru#$#div[data-test-component="ProductOrAdCard"] > span[data-debug-info]::before { content: none!important; }
+youla.ru#%#//scriptlet('trusted-set-local-storage-item', 'youla_ny_lottery_popups', '{"v":1,"ivi":{"shows":1,"lastShownAt":$now$,"outcome":"dismiss"}}')
 youpartner.pro##body > [onclick^="window.open"]
 youpicture.org##section[id^="advert_"]
 yourcinema.tv##body > div[style="height: 405px;"]
@@ -18295,6 +18299,8 @@ zz.te.ua##div[class^="advads"]
 ||xyya.net/sha*.js
 ||xyz0k4gfs.xyz^$third-party
 ||y8lsyibocd.ru^$third-party
+||ya.ru./adfox/
+||ya.ru./ads/adfox/
 ||ya.ru/adfox/
 ||ya.ru/ads/adfox/
 ||yabs.yandex.*/show/$third-party
