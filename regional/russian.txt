@@ -2368,7 +2368,6 @@ $script,third-party,domain=lafa-site.com
 @@||olx.*/static/olx*/*/static/js/advertising.js
 @@||olx.kz/i2/ajax/
 @@||oneman.gr^$generichide
-@@||online-fix.me/templates/FixLand/$script,image
 @@||online.citi.com/GFC/branding/
 @@||onlinehashcrack.com/js/adsense-ads.js
 @@||onlinetv.ru/*.js
@@ -2669,7 +2668,6 @@ $script,third-party,domain=lafa-site.com
 @@||videoclick.ru/crossdomain.xml
 @@||videoprobki.ua/sites/default/files/banners/googleplay.png
 @@||videoprobki.ua/themes/videoprobki/ext_baners/*.flv
-@@||videoroll.net/js/vid_vpaut_script.js$domain=online-fix.me
 @@||vk.com/ads?adslogger=$script,domain=vk.com
 @@||vk.com^$generichide
 @@||vkontakte.ru/login.php$document
@@ -5703,6 +5701,8 @@ gazeta-misto.te.ua##.sidebarr:not([style]) > div.widget_text
 gazeta-misto.te.ua##.wp-image-56992
 gazeta-misto.te.ua##div[class="a-single a-14"]
 gazeta-unp.ru,dirklinik.ru##.topAdvertize
+gazeta.press##.b_fonbet
+gazeta.press##.m_is_adv
 gazeta.press##div[id^="gazeta-adv-counter"]
 gazeta.ru###_id_rightcol > div[style]:not([class]):has(.banner)
 gazeta.ru###article_pants
@@ -9162,10 +9162,7 @@ ongab.ru##.bgad
 onlain-seks.net##iframe[src="/teaser.php"]
 online##.ai-rotate
 online-buhuchet.ru##.stb-bottom-left-container
-online-fix.me##.informer-sidebar-block[style="padding: 10px 5px;"]
-online-fix.me##.site-team
-online-fix.me#$#img[src*=";base64"] { visibility: hidden !important; height: 20px !important; }
-online-fix.me#%#//scriptlet('trusted-replace-node-text', '#text', 'РЕКЛАМНЫЙ БЛОК:', 'РЕКЛАМНЫЙ БЛОК:', '')
+online-fix.me##.sidebar > div.sidebar-block:has(> script#aclib)
 online-journal.net###container > div#right > div.right_bloc:nth-child(3)
 online-life.cc##body > div[class$="bleft"]
 online-life.cc##body > div[class$="bright"]
@@ -10090,6 +10087,7 @@ rabota.vse42.ru##.srcform-ad
 rabota66.ru##.cc-top-banner
 rabota66.ru##div[id^="banner-place-"]
 racurs.ua##.content > div.fll > hr + br + p
+racurs.ua##a[rel="sponsored noopener"]
 racurs.ua#?#main > div.inner-page-container:has(> section.block_section > div.container > header a:contains(Новости партнеров))
 radar-map.ru#%#//scriptlet('abort-on-stack-trace', 'document.getElementById', 'readLivePaid')
 radio1.news,officelife.media##.a-banner
@@ -10192,6 +10190,7 @@ rbc.ru##article > div.stroke-y:has(> div[data-name="VideoShowcase"])
 rbc.ru##div.central-publisher-item:has(> div.content-cards > div.commercial-slider div.commercial-slider-descriptor > p)
 rbc.ru##div[class*="PartnersNews_wrapper__"]
 rbc.ru##div[class^="styles_okko"]
+rbc.ru##div[class^="styles_showcase_"]
 rbc.ru##div[data-name="SimplePromoCard"]
 rbc.ru##div[data-rm-block^="main_central_column_"] > div[data-publisher-index]:has(> div.js-index-doscroll div.showcase-card__action > a[href^="https://giga.chat/"])
 rbc.ru#$#.js-news-feed > div.news-feed { position: inherit !important; }
@@ -16710,7 +16709,6 @@ zz.te.ua##div[class^="advads"]
 ||playep.pro/pl/vendor/vpaid2.min.js
 ||player.panda.video/loadCluster.js$domain=mirtesen.aif.ru|mirtesen.profile.ru|mirtesen.sovsport.ru|mirtesen.spletnik.ru|mirtesen.sputnik.ru|mirtesen.tsargrad.tv|mt.argumenti.ru|mt.karelinform.ru|mt.korolevriamo.ru|mt.riamobalashiha.ru|mt.subscribe.ru|social.iz.ru|social.primechaniya.ru|social.radioromantika.ru|social.sport.ru|social.steaklovers.menu|mirtesen.ru
 ||player.smotrim.ru/js/A.js
-||player.twitch.tv/js/embed/$domain=online-fix.me
 ||player.twitch.tv^$domain=hdkino.biz|animedia.pro
 ||playground.ru/download/bg/wot-*.mp4
 ||playground.ru/img/pg-bonus-promo.mp4
@@ -18420,7 +18418,6 @@ zz.te.ua##div[class^="advads"]
 ~absoluteradio.co.uk###ad3
 ~academics.de###ad_container
 ~accuweather.com,~flickr.com###banner-wrap
-~airpano.com,~airpano.ru###banner_container
 ~amnestyusa.org,~drownedinsound.com###ad_wrapper
 ~assetbar.com##.ad-button
 ~backpage.com##.AdInfo
@@ -18463,6 +18460,7 @@ zz.te.ua##div[class^="advads"]
 ~letidor.ru,~uscbookstore.com###advertising
 ~linux.com##.adframe
 ~love.mail.ru,~mamba.ru##.BannerTop
+~lyyweb.top,~airpano.com,~airpano.ru###banner_container
 ~macwelt.de,~redmondpie.com##.advertisment
 ~markt.de###adverts
 ~marktplaats.nl##.adSummary
