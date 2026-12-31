@@ -158,6 +158,7 @@
 ##img[src^="//i.moshimo.com/af/i/impression?"]
 $script,third-party,denyallow=cdn77.org|fc2.com|googleapis.com|llnwd.net,domain=motimoti3d.jp
 $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf.site|xn--o9j0bk1l6d1bnv1as45bb2j.com|yamiisoku.com
+$third-party,domain=matomeantena.com|nullpoantenna.com
 &p=*&_mi|$document,domain=top
 *$script,third-party,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|doodcdn.io|intensedebate.com|vixcloud.co|cdn.plyr.io|rsc.cdn77.org|linkvertise.com|fastly.net|statically.io|sharecast.ws|b-cdn.net|bunnycdn.ru|bootstrapcdn.com|cdn.ampproject.org|cloudflare.com|cdn.staticfile.org|disqus.com|disquscdn.com|dmca.com|ebacdn.com|facebook.net|fastlylb.net|fbcdn.net|fluidplayer.com|fontawesome.com|github.io|google.com|googleapis.com|googletagmanager.com|gstatic.com|jquery.com|jsdelivr.net|jwpcdn.com|jwplatform.com|recaptcha.net|shrink.pe|twitter.com|ulogin.ru|unpkg.com|userapi.com|vidazoo.com|vk.com|yastatic.net|ytimg.com|zencdn.net|youtube.com|cackle.me|googleoptimize.com|vuukle.com|chatango.com|twimg.com|google-analytics.com|hcaptcha.com|media-imdb.com|blogger.com|hwcdn.net|instagram.com|wp.com|fastcomments.com|plyr.io|imgsmail.ru|cloudflare.net|rabbitstream.net|x.com|alicdn.com|zeala.link,_____,domain=viki.ja-jp.nina.az|rawkuma.net|rawjx.net|rawmiu.net|rawkuro.net|momon-ga.la|klmanga.dev|spoilerplus.sc
 *ad.durasite.net^$third-party
@@ -302,8 +303,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 /?wt=*&adv=$document
 /DxOoykKhIT/api?token=$xmlhttprequest
 /PrintAd?$domain=3751chat.com|chat.shalove.net|chat.luvul.net|skypemeet.net
-/\.com\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z]?[0-9a-z]?\/[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]\.jpg/$image,~third-party,domain=matomeantena.com|nullpoantenna.com
-/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~third-party,match-case,domain=matomeantena.com|nullpoantenna.com
+/\.com\/[0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z][0-9a-z]+\.jpg/$image,~third-party,domain=matomeantena.com|nullpoantenna.com
 /^https:\/\/[-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z][-0-9a-z]*\.com\/item-[0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z][0-9A-Za-z]\.html$/$document,match-case
 /^https:\/\/[0-9a-z][-0-9a-z][-0-9a-z]+\.[a-z][a-z][a-z][a-z][a-z]+\.[a-z][a-z][a-z]+\/product\/\[0-9][0-9][0-9][0-9][0-9]?[0-9]?[0-9]?\.html$/$domain=baby|blog|boats|bond|cam|casa|club|fun|homes|online|rest|sbs|shop|surf|top|website|yoga
 /^https:\/\/[0-9a-z][-0-9a-z][-0-9a-z][0-9a-z]+\.[a-z][a-z][a-z][a-z][a-z]+\.org\/product\/\[0-9][0-9][0-9][0-9][0-9]?[0-9]?[0-9]?\.html$/$domain=~openfoodfacts.org
@@ -501,6 +501,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 2chblog.jp##.plugin-memo:has(> div.side > div > div[id^="gad-fixed"])
 2chblog.jp#?##sidebar-inner > div.plugin-memo:contains(スポンサードリンク)
 2chblog.jp,kijyokatu.com,kijyomatome-ch.com,paranormal-ch.com,nadarenews.com##.plugin-memo:has(> div.side > script[src*="//p.permalink-system.com"])
+2chcopipe.com###pc-footer-ad
 2chcopipe.com###sub > div.column-inner > div.column-inner-2 > div.plugin-memo:nth-of-type(n+4)
 2chcopipe.com##.article-body-inner > div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"]
 2chcopipe.com##.entry_box3
@@ -943,6 +944,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||geo.de^$generichide
 @@||gfinityesports.com/js/googleadsense.js
 @@||givee.club/adsense.js$domain=givee.club
+@@||go.septaent.com/favicon.ico?$xmlhttprequest,domain=matomeantena.com|nullpoantenna.com
 @@||google-analytics.com/analytics.js$domain=webupd8.org
 @@||googleads.g.doubleclick.net/pagead/ads$domain=next-episode.net
 @@||googleads.g.doubleclick.net/pagead/id$xmlhttprequest,domain=slorepo.com
@@ -1018,6 +1020,7 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||impact-ad.jp/ul_cb/ad?$domain=cosme.net
 @@||inforum.com^$generichide
 @@||intaa.net^$generichide
+@@||iphoned.nl/wp-content/themes/bigspark/scripts/ads-frontend.min.js
 @@||iphonesoft.fr^$generichide
 @@||itpassportsiken.com^$generichide
 @@||j-a-net.jp^$image,domain=chance.com|chobirich.com|ecnavi.jp|gendama.jp|gpoint.co.jp|hapitas.jp|lifemedia.jp|moppy.jp|netmile.co.jp|point.i2i.jp|pointi.jp|pointtown.com|ponta.gamefactory.jp|t-mall.cmnw.jp|t-mall.tsite.jp|warau.jp|yomipo.yomiuri.co.jp
@@ -1071,6 +1074,14 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||majorgeeks.com/b/advertisement.js
 @@||mangahub.io/adsbygoogle.js
 @@||marca.com^$generichide
+@@||matomeantena.com/api/antenna/updates|$xmlhttprequest,~third-party
+@@||matomeantena.com/apple-touch-icon.png|$image,~third-party
+@@||matomeantena.com/assets/matomeantena/img/parts/*.png|$image,~third-party
+@@||matomeantena.com/caches/img/capture/*.jpg?v=$image,~third-party
+@@||matomeantena.com/caches/img/favicon/*.png|$image,~third-party
+@@||matomeantena.com/caches/img/p/matomeantena/*/*.gif|$image,~third-party
+@@||matomeantena.com/favicon.ico|$image,~third-party
+@@||matomeantena.com/favicon.png|$image,~third-party
 @@||media.trafficjunky.net/delivery/js/abp/js*.js
 @@||mediamsmbsoftbank.genieesspv.jp/yie/ld/nad$domain=www.ohk.co.jp
 @@||medicalonline.jp/ad_img/$image,~third-party
@@ -1113,6 +1124,14 @@ $script,xmlhttprequest,domain=genshin-soku.com|monhan-soku.com|xn--gckdevd5myivf
 @@||niuhuskies.com/components/js/analytics.js$domain=niuhuskies.com
 @@||npttech.com/advertising.js$domain=thelocal.se
 @@||npttech.com/advertising.js^$domain=thehindu.com|insider.com
+@@||nullpoantenna.com/api/antenna/updates|$xmlhttprequest,~third-party
+@@||nullpoantenna.com/apple-touch-icon.png|$image,~third-party
+@@||nullpoantenna.com/assets/nullpoantenna/img/parts/*.png|$image,~third-party
+@@||nullpoantenna.com/caches/img/capture/*.jpg?v=$image,~third-party
+@@||nullpoantenna.com/caches/img/favicon/*.png|$image,~third-party
+@@||nullpoantenna.com/caches/img/p/nullpoantenna/*/*.gif|$image,~third-party
+@@||nullpoantenna.com/favicon.ico|$image,~third-party
+@@||nullpoantenna.com/favicon.png|$image,~third-party
 @@||nw-siken.com^$generichide
 @@||observador.pt^$generichide
 @@||ogjs.infoglobo.com.br/*/js/*advertisement.js
@@ -2126,7 +2145,6 @@ baseballchannel.jp##.post-adv-text
 baseballchannel.jp##div[style^="padding:"][style*="margin-bottom:"][style*="5px double #333333;"][style*="border-radius:"]
 baseballchannel.jp##p > a[href^="https://cl.link-ag.net/click/"]
 baseballchannel.jp#$#body :is(#main_content, article#omc-full-article) div[style^="width: 100%; min-height: 3"]:has(> div[id^="ats_news"]):not(#style_important) { min-height: 0 !important; }
-baseballking.jp##.bnr-box
 baseballking.jp##.kakomi
 baseballking.jp,volleyballking.jp##.entry-content > div.addArea
 baseballking.jp,volleyballking.jp##.entry-content-main > div.addArea
@@ -2314,7 +2332,6 @@ blog.domesoccer.jp###sp-link
 blog.domesoccer.jp##.box-center
 blog.domesoccer.jp##div.side-box:has(> div[id^="div-gpt-ad-"])
 blog.esuteru.com##.ad-aside > a[target="_blank"]
-blog.esuteru.com##.amz-card
 blog.esuteru.com##.quote_area.article_detail_margin > table[cellpadding="5"][style="border-collapse:separate;border-spacing:5px;border:none 0"]:has(a[href*="amazon.co.jp"][target="_blank"] > img)
 blog.esuteru.com##.siteAside > div.ad-aside:nth-child(-n+2)
 blog.esuteru.com##blockquote:last-of-type:has(> table[style] a[href^="https://www.amazon.co.jp/"])
@@ -2826,6 +2843,7 @@ cherio199.blog.fc2.com##.mainEntryBody > center > a[href^="https://amzn.to"][tar
 cherio199.blog.fc2.com##.mainEntryBody > center > strong:has(+ br + a[href^="https://amzn.to"][target="_blank"])
 cherio199.blog.fc2.com##.menu1BlockBase:has(> div > div > div.plugin-freearea > a[href^="https://www.amazon.co.jp"][target="_blank"])
 cherio199.blog.fc2.com##.menu1BlockBase:has(> div > div > div.plugin-freearea > div.AMvertical)
+cherio199.blog.fc2.com##center > a[href^="https://link.amazon/"]
 cherio199.blog.fc2.com##center > a[href^="https://www.amazon.co.jp"][target="_blank"] > img
 chibanippo.co.jp###block-member-adtagcontenttitlebottom
 chibanippo.co.jp##.advertisement2[style="clear: both;"]:has(+ div.block-block)
@@ -3209,6 +3227,8 @@ corp.rakuten.co.jp#$#@media (min-width: 769px) { html:not(.ipad):not(.android) .
 corp.rakuten.co.jp#$#@media (min-width: 769px) { html:not(.ipad):not(.android) .rf-header { height: 130px !important; } }
 corriente.top##div[style="width: 970px; margin: 0 auto 30px;"]
 coslife.net,gjgd.net,satsumablog.com###content1 > .articles:has(#ninja-blog-inactive)
+cosme.net###i-rb-pr_wrap
+cosme.net###pr-banner
 cosme.net##.atcosme-HeaderAdContent
 cosme.net##.bnr_sec
 cosp.jp##td[width="840"][bgcolor="#ffffff"] > span.black_mui12180
@@ -3672,7 +3692,6 @@ eiga.com###subBtmBar-sticky-wrapper
 eiga.com##.amazon-item
 eiga.com##.article-wrap__powered
 eiga.com##.aside-box > a[href^="https://screeningmaster.jp/"]
-eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
 eigachannel.jp###main_content > div[style^="width:100%; min-height:3"]:has(> div[id^="ats_"])
 eigachannel.jp###video_wrap
 eigajoho.com###custom_html-61
@@ -5059,21 +5078,12 @@ hattatu-matome.ldblog.jp##div[style="text-align:center; font-size:12px;"]
 hattatu-matome.ldblog.jp,monhan-soku.com,neko-dan.net,doorblog.jp##.plugin-memo:has(> div.side > a[href*="px.a8.net/svt/ejp?"])
 hattatu-matome.ldblog.jp,taikankyohou.com,matomelotte.com##.plugin-memo:has(> div.side > div > a[href^="https://amzn.to"][target="_blank"])
 have-fun.blog,re-doing.com###st_custom_html_widget-8
-hayamimi-gunpla.com###rakuten-ranking-container
-hayamimi-gunpla.com##.ranking-wrapper
-hayamimi-gunpla.com##.rk-new-arrival-target
+hayamimi-gunpla.com##.merch-row
+hayamimi-gunpla.com##.mini-sticky-zone
+hayamimi-gunpla.com##section.card:has(> .hm-wg)
+hayamimi-gunpla.com##section[id^="merch"]
 hayamimi-gunpla.com#?##p5tittle:contains(/人気ランキング|商品|予約開始|発売|在庫/)
-hayamimi-hobby.com##.banner-id
-hayamimi-hobby.com##.box-article > .wrap
-hayamimi-hobby.com##.col-md-2.sidebar-mobile
-hayamimi-hobby.com##.flex-row.align-items-center.mt-2
-hayamimi-hobby.com##.height-300
-hayamimi-hobby.com##.height-350.px-1.col-md-4
-hayamimi-hobby.com##.list-product
-hayamimi-hobby.com##.mt-2.pb-1
-hayamimi-hobby.com##.p-1.position-relative[style="width: 50%"]
-hayamimi-hobby.com#?#.box-article > div.border-ao.text-center:contains(関連商品)
-hayamimi-hobby.com#?#.page-desktop > div.text-dark:contains(/プレバン|楽天/)
+hayamimi-gunpla.com,eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
 hb-nippon.com###JP_HBN_pc_all_billboard
 hb-nippon.com###videoAds
 hb-plaza.com,marushin-magazine.com,tousatu-club.com,volx.jp,nuki-dokoro.com,4thsight.xyz,kisslog2.com,matome.eternalcollegest.com,smartparty.jp,erogamemod.com###custom_html-15
@@ -6142,7 +6152,11 @@ kasegeru.blog.jp##.article-body-inner > a[href^="https://www.amazon.co.jp/gp/"]
 kasegeru.blog.jp##a[rel="sponsored noopener"]
 kasegeru.blog.jp##div[style^="border: 1px solid #ddd; padding: 15px; margin: 15px 0; border-radius: 8px; max-width: 500px;"]
 kasegeru.blog.jp#%#//scriptlet('remove-node-text', '#text', '/スポンサードリンク：?|楽天広告：/')
+kasemato.net###kznbb2frame
+kasemato.net##.ad-fallback-unit
+kasemato.net##.ad-widget-unit
 kasemato.net##.box-deals
+kasemato.net##.plugin-memo:has(> div.side > center > a[rel="sponsored noopener"])
 kasemato.net##.side > div.box:has(> div > a.dcard)
 kasemato.net##.sidewrapper:has(> .side > center > a[rel~="sponsored"])
 kasemato.net##.yf-as
@@ -6329,7 +6343,6 @@ koro-pokemon.com#?##side > h2.h2s:contains(スポンサーリンク)
 kosoch.com##.plugin-freearea:has(> div > div > div[id^="gad-fixed"])
 kosoch.com#$##plugin2[style^="position: fixed"] { position: static !important; }
 kosoch.com#?##plugin2 > div.sub-container > div.plugin-freearea:has(> div > div >ins.adsbygoogle)
-kotaro269.com###pc-footer-ad
 kotobank.jp###myPaymentModal
 kotobank.jp##div[class$="iframe-ad"]
 kotobank.jp##div[class$="word-ad"]
@@ -6528,6 +6541,7 @@ lifehack2ch.livedoor.biz##.elsebody
 lifehack2ch.livedoor.biz##.p_img
 lifehack2ch.livedoor.biz##.r2 > a[href^="https://www.amazon.co.jp/"]
 lifehack2ch.livedoor.biz##.yahoo-ad1b
+lifehack2ch.livedoor.biz,blog.esuteru.com##.amz-card
 lifehacker.jp###js-gtmAmazonSale
 lifehacker.jp##.amazon-product-widget
 lifehacker.jp##a[class^="articles_pArticles_HeroLink"]:not([href])
@@ -6592,6 +6606,7 @@ livecombs.com#?#div.text-center:contains(Sponsored Link):upward(1)
 livedoor.biz,blog.livedoor.jp,blog.jp,2chblog.jp,doorblog.jp,youblog.jp#?#.plugin-memo > div.side > div[id^="i2i"]:upward(2)
 livedoor.blog##.plugin-memo:has(> div.side > a[href^="https://daimaoh.co.jp"])
 livedoor.blog##.plugin-memo:has(> div.side > center > a[href^="https://hb.afl.rakuten.co.jp"][target="_blank"][rel^="nofollow sponsored"])
+livedoor.blog##.plugin-memo:has(> div.side > div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"] > a[href^="https://al.dmm.co.jp"][rel="nofollow"])
 livedoor.blog#?#.plugin-memo:has(> div.side > div[style="margin:0;padding:5px;font-size:14px;word-break: break-all;"] > a[href^="https://al.dmm.co"][rel="nofollow"] > img)
 livedoor.blog,doorblog.jp,blog.jp,blog.livedoor.jp#?#.plugin-memo > div.side > script[src*="//adm.shinobi.jp/"]:upward(2)
 livedoor.blog,livedoor.jp##.google-user-ad
@@ -6879,12 +6894,19 @@ matome-tarou.ldblog.jp#?#.article-body-inner > table:has(> tbody div[class^="goo
 matome.f-book.net##.ad_waku
 matome.f-book.net##.section_ad:not(.kiji + .section_ad)
 matome.f-book.net##.section_adbox
-matomeantena.com,nullpoantenna.com###footer ~ div[data-u]
 matomeantena.com,nullpoantenna.com###ranking_ad1
 matomeantena.com,nullpoantenna.com###ranking_ad2
-matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
-matomeantena.com,nullpoantenna.com##li[data-exposure]
+matomeantena.com,nullpoantenna.com##.bnr-box
+matomeantena.com,nullpoantenna.com##.list-group-item[id]
+matomeantena.com,nullpoantenna.com##[data-view-url]
+matomeantena.com,nullpoantenna.com##a[referrerpolicy]
+matomeantena.com,nullpoantenna.com##a[rel*="sponsored"]
+matomeantena.com,nullpoantenna.com##li[data-text-view]
+matomeantena.com,nullpoantenna.com##video
 matomeantena.com,nullpoantenna.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
+matomeantena.com,nullpoantenna.com#%#//scriptlet('prevent-addEventListener', '', 'offsetHeight')
+matomeantena.com,nullpoantenna.com#%#//scriptlet('prevent-fetch', 'mode:no-cors')
+matomeantena.com,nullpoantenna.com#?#body *:not([data-count-query],[data-discover],[data-icons],[data-path],[data-updates],[data-visit-link]):matches-attr("/^data-/")
 matomeantennahub.com###banner_popup
 matomeblade.com,gundamlog.com,ge-sewa-news.blog.jp,sunri2525.blog.jp##.plugin-memo:last-of-type
 matomecup.com##.ently_text > table[style]
@@ -7205,7 +7227,6 @@ motimoti3d.jp##.entry_body > p.ichiran
 motimoti3d.jp##.fc2_footer2 + script + div[id]
 motimoti3d.jp##a:not([href]):not([class="lb-cancel"]:empty):not([class="lb-close"]:empty)
 motimoti3d.jp##a[href*="://www.dlsite.com"]
-motimoti3d.jp##a[rel*="sponsored"]
 motimoti3d.jp#%#//scriptlet('prevent-window-open')
 motimoti3d.jp#?#dl.sidemenu_body:has(dt.plg_title:contains(スポンサー))
 moto-neta.com##.category_tab div[id^="text-8"] > div.textwidget
@@ -7756,7 +7777,7 @@ niikei.jp##.ad_under_article
 nijie.info###header_bar_wrapper
 nijie.info###tieup_column
 nijie.info###view_center_ad
-nijie.info##._banner_view
+nijie.info##._banner_view:not(#ti_bar ._banner_view)
 nijie.info##.bar_rand_block
 nijie.info##.view_top_bar
 nijie.info##a[ad_id]
@@ -7810,7 +7831,7 @@ nikkei.com##div[class^="bottomContainer_"] > div[class^="container_"]:has(> h2 +
 nikkei.com##div[class^="default_"]:has(> div > div[class^="ad"])
 nikkinonline.com##.ad-slot--image:not(:has(> a[href*="nikkin.co.jp"]))
 nikonikona.blog.2nt.com#?#center > table > tbody > tr > td > center > a.overwhite[target="_blank"]:upward(3)
-ninomiyasports.com,gossip-i.com,nicola.jp,city.saku.nagano.jp,pachinkovillage.com,movie.golfdigest.co.jp,oggi.jp,money.smt.docomo.ne.jp,supari.jp,adaman-ero.com,city.muroran.lg.jp,storie.jp,city.yokkaichi.lg.jp,kabuyoho.jp,ichi-up.net,hayamimi-hobby.com,getchu.com,kitimama-matome.net,terakoya.asahi.com,newswitch.jp,demonition.com,fantage.co.jp,classmethod.jp,city.unnan.shimane.jp,pref.shiga.lg.jp,asajikan.jp,tanoshiiosake.jp,library.mitaka.tokyo.jp,climbing-net.com,tripnote.jp,allreviews.jp,smart-flash.jp,pakutaso.com,qoly.jp,ascii2d.net,hoikuen-ranking.com,wiki.seesaa.jp##.banner
+ninomiyasports.com,gossip-i.com,nicola.jp,city.saku.nagano.jp,pachinkovillage.com,movie.golfdigest.co.jp,oggi.jp,money.smt.docomo.ne.jp,supari.jp,adaman-ero.com,city.muroran.lg.jp,storie.jp,city.yokkaichi.lg.jp,kabuyoho.jp,ichi-up.net,getchu.com,kitimama-matome.net,terakoya.asahi.com,newswitch.jp,demonition.com,fantage.co.jp,classmethod.jp,city.unnan.shimane.jp,pref.shiga.lg.jp,asajikan.jp,tanoshiiosake.jp,library.mitaka.tokyo.jp,climbing-net.com,tripnote.jp,allreviews.jp,smart-flash.jp,pakutaso.com,qoly.jp,ascii2d.net,hoikuen-ranking.com,wiki.seesaa.jp##.banner
 nintendoevery.com##.notice-area-link[href^="https://x.com/nintendoevery/status/1789294462038122577"]
 nintendoevery.com,gfoodd.com##.amagetti-tabs-container + .container
 nipc.jp,nikkansports.com###headerAdBnr2022
@@ -8236,6 +8257,8 @@ pachinkolist.com###container > center
 pachinkolist.com###container > hr
 pachinkolist.com##.main-container center
 pachinkolist.com##.main-container hr
+pages.dev###adpair
+pages.dev##.adpair
 pakutaso.com#?#.is-12 > div.block__content:has(> div ins.adsbygoogle)
 pan-pan.co##.demo_url_replacer > div.widget_area
 pan-pan.co##.pani-detail ~ div.detail-cont
@@ -8474,6 +8497,8 @@ portal.circle.ms##.side-menu-top:has(> ul.ad-list)
 portal.connectedgamestore.com###subHeader_leaderboard
 portal.game.success-corp.jp#%#//scriptlet('adjust-setInterval', 'skipcnt', '1000', '0.001')
 portal.game.sycasualgames.com#%#//scriptlet('adjust-setInterval', 'timerId', '1000')
+posfie.com##div[data-index]:not([class]):has(> div.type_markdown > p > strong):has(+ div[data-index]:not([class]) + figure.list_box.type_amazon)
+posfie.com##div[data-index]:not([class]):has(> div.type_markdown > p > strong):has(+ figure.list_box.type_amazon)
 posfie.com,togetter.com##.ad_custom
 posfie.com,togetter.com##.ad_list_top
 posfie.com,togetter.com##.amazon_bulk_box
@@ -10516,6 +10541,7 @@ www.ohk.co.jp#%#//scriptlet('remove-attr', 'onmousedown', 'a[onmousedown^="this.
 www.yahoo.co.jp#%#//scriptlet('href-sanitizer', 'a[href^="https://app.adjust.com/"]', '?redirect')
 x-shadowban-checker.fia-s.com##div[style="font-size: 13px;"]
 x.fc2.com##center > center > table[width="478"][height="70"]
+x.gd##div[data-label="広告"]
 xbbs.jp,ime2.jp,kbbs.jp##div[style="margin-top:7px; height: 260px;"]
 xenospectrum.com##.xs-ad-slot
 xenospectrum.com##.xs-amazon-products
@@ -11312,7 +11338,6 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||coincheck.com/images/affiliates/
 ||colorfulbox.jp/common/img/bnr/$third-party
 ||colossal.jp^$third-party
-||com/assets/mv/*$image,media,domain=matomeantena.com|nullpoantenna.com
 ||comedydouga.com/temu_ads2.png
 ||compass-fit.jp^$third-party
 ||coneti.net/post_image/mt_20220623211055_jF696njUWbNW.jpg$third-party
@@ -11404,7 +11429,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||dmm.co.jp/images/affiliate_banner/$third-party
 ||dmm.co.jp/litevideo/-/part/=/affi_id=$domain=av-danyu.com|okinny.heypo.net|geinoukame.com
 ||dmm.co.jp/live/api/-/online-banner/$third-party,domain=~dmm.com
-||dmm.co.jp^$domain=exploader.net
+||dmm.co.jp^$domain=exploader.net|matomeantena.com|nullpoantenna.com
 ||dmm.co.jp^$popup,domain=exploader.net
 ||dmm.com/affiliate/$third-party,domain=~dmm.co.jp
 ||doga.hikakujoho.com/assets/common/img/brand/banner/
@@ -11809,6 +11834,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||kasegeru.blog.jp/adframe/
 ||kasegeru.blog.jp/adlink/
 ||kasegeru.blog.jp/blogframe/contents/$subdocument
+||kasemato.net/blogframe/contents/content_bestbuy.html
 ||kasemato.net/myframe/$domain=kasemato.net
 ||kashi-mo.com/media/wp-content/themes/kashimo/img/recruit/intern_300-250.jpg
 ||kazokuchannel.doorblog.jp/ads/
@@ -11921,6 +11947,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||matome.response.jp/uploads/image_manager/
 ||matomeantena.com/*.json|$xmlhttprequest
 ||matomeantena.com/w/$script
+||matomeantena.com^$image,media,xmlhttprequest
 ||matomedane.jp/js/adv/
 ||mbada.nan.co.jp^
 ||mbadv.nan.co.jp^
@@ -12043,6 +12070,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||ntunhs.net/ad/
 ||nullpoantenna.com/*.json|$xmlhttprequest
 ||nullpoantenna.com/w/$script
+||nullpoantenna.com^$image,media,xmlhttprequest
 ||nyanko.org/js/fc2contents_
 ||nyanko.org/js/recommend_fc2_live_ids.js
 ||o16.co/1/tokubetsu/image/AF234x60.gif
@@ -12087,6 +12115,7 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,domain=playai.nu,important
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,redirect=googlesyndication-adsbygoogle,important,domain=freemen.jp
 ||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,xmlhttprequest,redirect=googlesyndication-adsbygoogle,domain=egotter.com
+||pages.dev/ads/$image,~third-party
 ||palpis.net/js/blogparts/$third-party
 ||pampi.jp/images/common/banner.jpg$third-party
 ||paradise1972.com^$all
@@ -12178,7 +12207,6 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||s3.ap-southeast-1.amazonaws.com/*.html.html|$document
 ||s3.goodpic.com/jquery/blog.ajaxamazon.js
 ||saitamarket.com/wp-content/uploads/*/add_
-||sakura.ne.jp/widgets/amazon/
 ||samuraiclick.com^$third-party
 ||sankei.com/module/apis/ad/
 ||save-editor.com/b/in/ad/
@@ -12480,12 +12508,12 @@ zyuken.net,syosetu.org,erogamescape.org,golfdigest.co.jp,nosweb.jp,freefielder.j
 ||x-value.net^$third-party
 ||x5.jougennotuki.com^$third-party
 ||xfolio.jp/lu_assets/ad.$script
+||xml.affiliate.rakuten.co.jp^$domain=kasemato.net
 ||xml.affiliate.rakuten.co.jp^$third-party
 ||xn--jx2a33n.com/nnn.js
 ||xn--tckxa5c423yemxd.shop/dt/$subdocument,third-party
 ||xn--y8j8gq48f5heu33c.jp/images/PD26_CCM_004_LUDO_Paid_yahoo_dtmb_640x360.jpg
 ||xrea.com/banner
-||xsrv.jp/widgets/rakuten/
 ||xvideo-jp.com^$subdocument,~third-party
 ||xxxblog.jp/kokoku$subdocument
 ||xxxxxxxx.jp^$third-party
